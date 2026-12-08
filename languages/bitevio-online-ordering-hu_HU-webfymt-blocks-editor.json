@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "hu_HU",
+				"plural-forms": "nplurals=2; plural=(n != 1);"
+			},
+			"Add to order": [
+				"Hozzáadás a rendeléshez"
+			],
+			"Alignment": [
+				"Igazítás"
+			],
+			"Allergens and nutrition": [
+				"Allergének és tápérték"
+			],
+			"As set in bitevio Ordering": [
+				"A bitevio Ordering beállításai szerint"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"A bitevio Ordering beállításai szerint > Étlap megjelenítése"
+			],
+			"Automatic (on for your menu page)": [
+				"Automatikus (az étlapoldaladon bekapcsolva)"
+			],
+			"Banner": [
+				"Banner"
+			],
+			"Black": [
+				"Fekete"
+			],
+			"Book a table": [
+				"Asztalfoglalás"
+			],
+			"Button": [
+				"Gomb"
+			],
+			"Button text": [
+				"Gomb szövege"
+			],
+			"Categories": [
+				"Kategóriák"
+			],
+			"Category layout": [
+				"Kategóriák elrendezése"
+			],
+			"Centre": [
+				"Középre"
+			],
+			"Charcoal": [
+				"Grafitszürke"
+			],
+			"Choose a dish": [
+				"Válassz ételt"
+			],
+			"Choose your restaurant": [
+				"Válaszd ki az éttermet"
+			],
+			"Colour": [
+				"Szín"
+			],
+			"Columns on wide screens": [
+				"Oszlopok széles képernyőn"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Előbb kapcsold össze az éttermedet: bitevio Ordering az adminmenüben."
+			],
+			"Dark brown": [
+				"Sötétbarna"
+			],
+			"Dark grey": [
+				"Sötétszürke"
+			],
+			"Dish": [
+				"Étel"
+			],
+			"Dishes": [
+				"Ételek"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Széltől szélig a teljes képernyőn. Elementorban használj teljes szélességű szekciót."
+			],
+			"Font": [
+				"Betűtípus"
+			],
+			"Forest green": [
+				"Erdőzöld"
+			],
+			"Full width": [
+				"Teljes szélesség"
+			],
+			"Gift cards": [
+				"Ajándékkártyák"
+			],
+			"Grid": [
+				"Rács"
+			],
+			"Guest links": [
+				"Linkek a vendégeknek"
+			],
+			"Large": [
+				"Nagy"
+			],
+			"Layout": [
+				"Elrendezés"
+			],
+			"Left": [
+				"Balra"
+			],
+			"List": [
+				"Lista"
+			],
+			"Medium": [
+				"Közepes"
+			],
+			"Most popular dishes (photo cards)": [
+				"Legnépszerűbb ételek (fotós kártyák)"
+			],
+			"No photos": [
+				"Nincs fotó"
+			],
+			"None ticked = all categories.": [
+				"Nincs bejelölve = minden kategória."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Nincs bejelölve = minden étel a kiválasztott kategóriákban."
+			],
+			"Ocean blue": [
+				"Óceánkék"
+			],
+			"Off": [
+				"Ki"
+			],
+			"Offer banner": [
+				"Ajánlatbanner"
+			],
+			"On": [
+				"Be"
+			],
+			"One long list (old)": [
+				"Egy hosszú lista (régi)"
+			],
+			"Only the open/closed badge": [
+				"Csak a nyitva/zárva jelvény"
+			],
+			"Opening hours": [
+				"Nyitvatartás"
+			],
+			"Opens at": [
+				"Megnyitás itt"
+			],
+			"Order now": [
+				"Rendelj most"
+			],
+			"Order online": [
+				"Online rendelés"
+			],
+			"Photo above the text": [
+				"Fotó a szöveg fölött"
+			],
+			"Photo beside the text": [
+				"Fotó a szöveg mellett"
+			],
+			"Photo size": [
+				"Fotóméret"
+			],
+			"Plum": [
+				"Szilva"
+			],
+			"Right": [
+				"Jobbra"
+			],
+			"Roundness of corners": [
+				"Sarkok kerekítése"
+			],
+			"Show category names": [
+				"Kategórianevek megjelenítése"
+			],
+			"Show descriptions": [
+				"Leírások megjelenítése"
+			],
+			"Show photos": [
+				"Fotók megjelenítése"
+			],
+			"Show the order button": [
+				"Rendelés gomb megjelenítése"
+			],
+			"Show the title": [
+				"Cím megjelenítése"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Egy most bekapcsolt ajánlatot mutat (a bitevio-irányítópultodon készül, az Ajánlatok alatt). Ha nincs bekapcsolt ajánlat, a látogatók semmit sem látnak."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"A bitevio > Étlap a webhelyeden alatt kiválasztott ételeket mutatja, vagy a Népszerű jelölésűeket."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"A pecsétkártyádat mutatja, ha be van kapcsolva a bitevio-irányítópultodon. A vendégek csillagos értékelései itt soha nem jelennek meg: a vendégeknek azt mondtuk, hogy csak te látod őket."
+			],
+			"Small": [
+				"Kicsi"
+			],
+			"Stamp card": [
+				"Pecsétkártya"
+			],
+			"Style": [
+				"Stílus"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Fülek: az ételek helyben cserélődnek (új)"
+			],
+			"Teal": [
+				"Kékeszöld"
+			],
+			"Text": [
+				"Szöveg"
+			],
+			"Text colour": [
+				"Szöveg színe"
+			],
+			"The first one that is on": [
+				"Az első bekapcsolt"
+			],
+			"The second one": [
+				"A második"
+			],
+			"The theme's font": [
+				"A sablon betűtípusa"
+			],
+			"The third one": [
+				"A harmadik"
+			],
+			"Tomato red": [
+				"Paradicsompiros"
+			],
+			"Which offer": [
+				"Melyik ajánlat"
+			],
+			"Whole menu": [
+				"Teljes étlap"
+			],
+			"bitevio font (Poppins)": [
+				"bitevio-betűtípus (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Egy kattintás szűri ugyanazon az oldalon a Kategória termékeit, vagy megnyitja az étlapot annál a kategóriánál."
+			],
+			"A search box for your menu.": [
+				"Keresőmező az étlapodhoz."
+			],
+			"Allergens": [
+				"Allergének"
+			],
+			"App download buttons": [
+				"Alkalmazásletöltő gombok"
+			],
+			"Bold": [
+				"Félkövér"
+			],
+			"Border colour": [
+				"Keret színe"
+			],
+			"Border style": [
+				"Keret stílusa"
+			],
+			"Border width": [
+				"Keret vastagsága"
+			],
+			"Button colour": [
+				"Gomb színe"
+			],
+			"Button text colour": [
+				"Gomb szövegének színe"
+			],
+			"Card background": [
+				"Kártya háttere"
+			],
+			"Category list": [
+				"Kategórialista"
+			],
+			"Category products": [
+				"Kategória termékei"
+			],
+			"Chips": [
+				"Címkék"
+			],
+			"Columns on a computer": [
+				"Oszlopok számítógépen"
+			],
+			"Columns on a phone": [
+				"Oszlopok telefonon"
+			],
+			"Columns on a tablet": [
+				"Oszlopok táblagépen"
+			],
+			"Dashed": [
+				"Szaggatott"
+			],
+			"Deal of the day": [
+				"Napi ajánlat"
+			],
+			"Description": [
+				"Leírás"
+			],
+			"Design": [
+				"Kinézet"
+			],
+			"Dish search": [
+				"Ételkereső"
+			],
+			"Dish slider": [
+				"Ételcsúszka"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Oldalra csúszó ételek, nyilakkal."
+			],
+			"Dotted": [
+				"Pontozott"
+			],
+			"End": [
+				"Vége"
+			],
+			"Featured dishes": [
+				"Kiemelt ételek"
+			],
+			"Floating cart": [
+				"Lebegő kosár"
+			],
+			"Heading": [
+				"Címsor"
+			],
+			"Hide": [
+				"Elrejtés"
+			],
+			"How many dishes": [
+				"Hány étel"
+			],
+			"Left (right on right-to-left sites)": [
+				"Bal (jobb a jobbról balra író oldalakon)"
+			],
+			"Look": [
+				"Kinézet"
+			],
+			"None": [
+				"Nincs"
+			],
+			"Normal": [
+				"Normál"
+			],
+			"On click": [
+				"Kattintáskor"
+			],
+			"Open now badge": [
+				"„Most nyitva” jelvény"
+			],
+			"Open or closed, always up to date.": [
+				"Nyitva vagy zárva, mindig naprakészen."
+			],
+			"Open the bitevio ordering page": [
+				"A bitevio rendelési oldal megnyitása"
+			],
+			"Open the order popup with this dish": [
+				"A rendelési ablak megnyitása ezzel az étellel"
+			],
+			"Open this dish in the main menu": [
+				"Az étel megnyitása a fő étlapon"
+			],
+			"Order": [
+				"Rendelés"
+			],
+			"Phone and computer font": [
+				"A telefon és a számítógép betűtípusa"
+			],
+			"Photo": [
+				"Fotó"
+			],
+			"Photo shape": [
+				"Fotó alakja"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Válassz egy vagy több kategóriát, vagy a „Népszerű” elemet, és mutasd az ételeiket."
+			],
+			"Popular": [
+				"Népszerű"
+			],
+			"Price": [
+				"Ár"
+			],
+			"Price colour": [
+				"Ár színe"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Csak valódi értékelések, ha a vendégek beleegyeztek, és 5 értékeléstől."
+			],
+			"Reviews": [
+				"Vélemények"
+			],
+			"Right (left on right-to-left sites)": [
+				"Jobb (bal a jobbról balra író oldalakon)"
+			],
+			"Round": [
+				"Kerek"
+			],
+			"Search the menu": [
+				"Keresés az étlapon"
+			],
+			"Serif": [
+				"Talpas"
+			],
+			"Shadow": [
+				"Árnyék"
+			],
+			"Show": [
+				"Megjelenítés"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Akkor jelenik meg, ha beírtad az áruházlinkeket a bővítmény „Kinézet” oldalán."
+			],
+			"Side": [
+				"Oldal"
+			],
+			"Solid": [
+				"Folytonos"
+			],
+			"Space between cards": [
+				"Távolság a kártyák között"
+			],
+			"Square": [
+				"Négyzet"
+			],
+			"Start": [
+				"Eleje"
+			],
+			"Text in the search box": [
+				"Szöveg a keresőmezőben"
+			],
+			"Text size": [
+				"Szövegméret"
+			],
+			"Text weight": [
+				"Szövegvastagság"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"A „Népszerű” vagy „Kiemelt” jelölésű ételek."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Az ételek, amelyeket a bitevióban „Kiemelt”-nek jelöltél."
+			],
+			"The guest's basket, following them down the page.": [
+				"A vendég kosara, amely követi az oldalon lefelé."
+			],
+			"Theme default": [
+				"A téma alapértelmezése"
+			],
+			"Tiles": [
+				"Csempék"
+			],
+			"While the basket is empty": [
+				"Amíg a kosár üres"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"A napi ajánlatod visszaszámlálással. Rejtve, ha nincs futó ajánlat."
+			]
+		}
+	}
+}

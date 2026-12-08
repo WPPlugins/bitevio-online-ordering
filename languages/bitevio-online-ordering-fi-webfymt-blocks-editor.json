@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "fi",
+				"plural-forms": "nplurals=2; plural=(n != 1);"
+			},
+			"Add to order": [
+				"Lisää tilaukseen"
+			],
+			"Alignment": [
+				"Tasaus"
+			],
+			"Allergens and nutrition": [
+				"Allergeenit ja ravintosisältö"
+			],
+			"As set in bitevio Ordering": [
+				"Kuten bitevio Orderingin asetuksissa"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Kuten bitevio Orderingin asetuksissa > Ruokalistan näyttö"
+			],
+			"Automatic (on for your menu page)": [
+				"Automaattinen (päällä ruokalistasivullasi)"
+			],
+			"Banner": [
+				"Banneri"
+			],
+			"Black": [
+				"Musta"
+			],
+			"Book a table": [
+				"Varaa pöytä"
+			],
+			"Button": [
+				"Painike"
+			],
+			"Button text": [
+				"Painikkeen teksti"
+			],
+			"Categories": [
+				"Kategoriat"
+			],
+			"Category layout": [
+				"Kategorioiden asettelu"
+			],
+			"Centre": [
+				"Keskellä"
+			],
+			"Charcoal": [
+				"Hiilenharmaa"
+			],
+			"Choose a dish": [
+				"Valitse ruoka"
+			],
+			"Choose your restaurant": [
+				"Valitse ravintolasi"
+			],
+			"Colour": [
+				"Väri"
+			],
+			"Columns on wide screens": [
+				"Sarakkeet leveillä näytöillä"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Yhdistä ensin ravintolasi: bitevio Ordering hallintavalikossa."
+			],
+			"Dark brown": [
+				"Tummanruskea"
+			],
+			"Dark grey": [
+				"Tummanharmaa"
+			],
+			"Dish": [
+				"Ruoka"
+			],
+			"Dishes": [
+				"Ruoat"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Reunasta reunaan koko näytön leveydeltä. Käytä Elementorissa täysleveää osiota."
+			],
+			"Font": [
+				"Fontti"
+			],
+			"Forest green": [
+				"Metsänvihreä"
+			],
+			"Full width": [
+				"Täysi leveys"
+			],
+			"Gift cards": [
+				"Lahjakortit"
+			],
+			"Grid": [
+				"Ruudukko"
+			],
+			"Guest links": [
+				"Linkit asiakkaille"
+			],
+			"Large": [
+				"Suuret"
+			],
+			"Layout": [
+				"Asettelu"
+			],
+			"Left": [
+				"Vasen"
+			],
+			"List": [
+				"Luettelo"
+			],
+			"Medium": [
+				"Keskikokoiset"
+			],
+			"Most popular dishes (photo cards)": [
+				"Suosituimmat ruoat (kuvakortit)"
+			],
+			"No photos": [
+				"Ei kuvia"
+			],
+			"None ticked = all categories.": [
+				"Ei valintoja = kaikki kategoriat."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Ei valintoja = kaikki ruoat valituista kategorioista."
+			],
+			"Ocean blue": [
+				"Merensininen"
+			],
+			"Off": [
+				"Pois"
+			],
+			"Offer banner": [
+				"Tarjousbanneri"
+			],
+			"On": [
+				"Päällä"
+			],
+			"One long list (old)": [
+				"Yksi pitkä luettelo (vanha)"
+			],
+			"Only the open/closed badge": [
+				"Vain auki/suljettu-merkki"
+			],
+			"Opening hours": [
+				"Aukioloajat"
+			],
+			"Opens at": [
+				"Avautuu kohdasta"
+			],
+			"Order now": [
+				"Tilaa nyt"
+			],
+			"Order online": [
+				"Tilaa verkosta"
+			],
+			"Photo above the text": [
+				"Kuva tekstin yläpuolella"
+			],
+			"Photo beside the text": [
+				"Kuva tekstin vieressä"
+			],
+			"Photo size": [
+				"Kuvan koko"
+			],
+			"Plum": [
+				"Luumu"
+			],
+			"Right": [
+				"Oikea"
+			],
+			"Roundness of corners": [
+				"Kulmien pyöristys"
+			],
+			"Show category names": [
+				"Näytä kategorioiden nimet"
+			],
+			"Show descriptions": [
+				"Näytä kuvaukset"
+			],
+			"Show photos": [
+				"Näytä kuvat"
+			],
+			"Show the order button": [
+				"Näytä tilauspainike"
+			],
+			"Show the title": [
+				"Näytä otsikko"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Näyttää nyt käytössä olevan tarjouksen (tehty bitevio-hallintapaneelissa kohdassa Tarjoukset). Jos mikään tarjous ei ole käytössä, kävijät eivät näe mitään."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Näyttää ruoat, jotka on valittu kohdassa bitevio > Ruokalista sivustollasi, tai Suositut-merkityt."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Näyttää leimakorttisi, kun se on käytössä bitevio-hallintapaneelissa. Asiakkaiden tähtiarvioita ei koskaan näytetä täällä: asiakkaille on kerrottu, että vain sinä näet ne."
+			],
+			"Small": [
+				"Pienet"
+			],
+			"Stamp card": [
+				"Leimakortti"
+			],
+			"Style": [
+				"Tyyli"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Välilehdet: ruoat vaihtuvat paikallaan (uusi)"
+			],
+			"Teal": [
+				"Sinivihreä"
+			],
+			"Text": [
+				"Teksti"
+			],
+			"Text colour": [
+				"Tekstin väri"
+			],
+			"The first one that is on": [
+				"Ensimmäinen käytössä oleva"
+			],
+			"The second one": [
+				"Toinen"
+			],
+			"The theme's font": [
+				"Teeman fontti"
+			],
+			"The third one": [
+				"Kolmas"
+			],
+			"Tomato red": [
+				"Tomaatinpunainen"
+			],
+			"Which offer": [
+				"Mikä tarjous"
+			],
+			"Whole menu": [
+				"Koko ruokalista"
+			],
+			"bitevio font (Poppins)": [
+				"bitevio-fontti (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Napsautus suodattaa saman sivun Kategorian tuotteet tai avaa ruokalistan kyseisen kategorian kohdalta."
+			],
+			"A search box for your menu.": [
+				"Hakukenttä ruokalistallesi."
+			],
+			"Allergens": [
+				"Allergeenit"
+			],
+			"App download buttons": [
+				"Sovelluksen latauspainikkeet"
+			],
+			"Bold": [
+				"Lihavoitu"
+			],
+			"Border colour": [
+				"Reunan väri"
+			],
+			"Border style": [
+				"Reunan tyyli"
+			],
+			"Border width": [
+				"Reunan leveys"
+			],
+			"Button colour": [
+				"Painikkeen väri"
+			],
+			"Button text colour": [
+				"Painikkeen tekstin väri"
+			],
+			"Card background": [
+				"Kortin tausta"
+			],
+			"Category list": [
+				"Kategorialuettelo"
+			],
+			"Category products": [
+				"Kategorian tuotteet"
+			],
+			"Chips": [
+				"Merkit"
+			],
+			"Columns on a computer": [
+				"Sarakkeet tietokoneella"
+			],
+			"Columns on a phone": [
+				"Sarakkeet puhelimella"
+			],
+			"Columns on a tablet": [
+				"Sarakkeet tabletilla"
+			],
+			"Dashed": [
+				"Katkoviiva"
+			],
+			"Deal of the day": [
+				"Päivän tarjous"
+			],
+			"Description": [
+				"Kuvaus"
+			],
+			"Design": [
+				"Ulkoasu"
+			],
+			"Dish search": [
+				"Ruokahaku"
+			],
+			"Dish slider": [
+				"Ruokaliukusäädin"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Sivuttain liukuvat ruoat nuolilla."
+			],
+			"Dotted": [
+				"Pisteviiva"
+			],
+			"End": [
+				"Loppu"
+			],
+			"Featured dishes": [
+				"Suositellut ruoat"
+			],
+			"Floating cart": [
+				"Kelluva ostoskori"
+			],
+			"Heading": [
+				"Otsikko"
+			],
+			"Hide": [
+				"Piilota"
+			],
+			"How many dishes": [
+				"Montako ruokaa"
+			],
+			"Left (right on right-to-left sites)": [
+				"Vasen (oikea oikealta vasemmalle -sivustoilla)"
+			],
+			"Look": [
+				"Ulkonäkö"
+			],
+			"None": [
+				"Ei mitään"
+			],
+			"Normal": [
+				"Normaali"
+			],
+			"On click": [
+				"Napsautettaessa"
+			],
+			"Open now badge": [
+				"Merkki ”Avoinna nyt”"
+			],
+			"Open or closed, always up to date.": [
+				"Auki vai kiinni, aina ajan tasalla."
+			],
+			"Open the bitevio ordering page": [
+				"Avaa bitevion tilaussivu"
+			],
+			"Open the order popup with this dish": [
+				"Avaa tilausikkuna tällä ruoalla"
+			],
+			"Open this dish in the main menu": [
+				"Avaa tämä ruoka pääruokalistassa"
+			],
+			"Order": [
+				"Tilaa"
+			],
+			"Phone and computer font": [
+				"Puhelimen ja tietokoneen fontti"
+			],
+			"Photo": [
+				"Kuva"
+			],
+			"Photo shape": [
+				"Kuvan muoto"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Valitse yksi tai useampi kategoria tai ”Suositut” ja näytä niiden ruoat."
+			],
+			"Popular": [
+				"Suositut"
+			],
+			"Price": [
+				"Hinta"
+			],
+			"Price colour": [
+				"Hinnan väri"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Vain aitoja arvioita, näytetään kun vieraat suostuivat ja 5 arviosta alkaen."
+			],
+			"Reviews": [
+				"Arviot"
+			],
+			"Right (left on right-to-left sites)": [
+				"Oikea (vasen oikealta vasemmalle -sivustoilla)"
+			],
+			"Round": [
+				"Pyöreä"
+			],
+			"Search the menu": [
+				"Hae ruokalistasta"
+			],
+			"Serif": [
+				"Pääteviiva"
+			],
+			"Shadow": [
+				"Varjo"
+			],
+			"Show": [
+				"Näytä"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Näkyy, kun olet kirjoittanut kauppojen linkit tämän lisäosan Ulkonäkö-sivulle."
+			],
+			"Side": [
+				"Puoli"
+			],
+			"Solid": [
+				"Yhtenäinen"
+			],
+			"Space between cards": [
+				"Korttien väli"
+			],
+			"Square": [
+				"Neliö"
+			],
+			"Start": [
+				"Alku"
+			],
+			"Text in the search box": [
+				"Hakukentän teksti"
+			],
+			"Text size": [
+				"Tekstin koko"
+			],
+			"Text weight": [
+				"Tekstin paksuus"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Ruoat, joilla on merkintä ”Suosittu” tai ”Suositeltu”."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Ruoat, jotka merkitsit bitevioon ”Suositelluiksi”."
+			],
+			"The guest's basket, following them down the page.": [
+				"Vieraan ostoskori, joka seuraa sivulla alas."
+			],
+			"Theme default": [
+				"Teeman oletus"
+			],
+			"Tiles": [
+				"Laatat"
+			],
+			"While the basket is empty": [
+				"Kun ostoskori on tyhjä"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Päivän tarjous ja lähtölaskenta. Piilossa, kun tarjousta ei ole."
+			]
+		}
+	}
+}

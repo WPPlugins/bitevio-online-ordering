@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "ro_RO",
+				"plural-forms": "nplurals=3; plural=(n == 1) ? 0 : ((n == 0 || n % 100 >= 2 && n % 100 <= 19) ? 1 : 2);"
+			},
+			"Add to order": [
+				"Adaugă la comandă"
+			],
+			"Alignment": [
+				"Aliniere"
+			],
+			"Allergens and nutrition": [
+				"Alergeni și nutriție"
+			],
+			"As set in bitevio Ordering": [
+				"Conform setărilor bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Conform setărilor bitevio Ordering > Afișarea meniului"
+			],
+			"Automatic (on for your menu page)": [
+				"Automat (pornit pentru pagina de meniu)"
+			],
+			"Banner": [
+				"Banner"
+			],
+			"Black": [
+				"Negru"
+			],
+			"Book a table": [
+				"Rezervă o masă"
+			],
+			"Button": [
+				"Buton"
+			],
+			"Button text": [
+				"Textul butonului"
+			],
+			"Categories": [
+				"Categorii"
+			],
+			"Category layout": [
+				"Aranjarea categoriilor"
+			],
+			"Centre": [
+				"Centru"
+			],
+			"Charcoal": [
+				"Antracit"
+			],
+			"Choose a dish": [
+				"Alege un preparat"
+			],
+			"Choose your restaurant": [
+				"Alege restaurantul"
+			],
+			"Colour": [
+				"Culoare"
+			],
+			"Columns on wide screens": [
+				"Coloane pe ecrane late"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Conectează mai întâi restaurantul: bitevio Ordering în meniul de administrare."
+			],
+			"Dark brown": [
+				"Maro închis"
+			],
+			"Dark grey": [
+				"Gri închis"
+			],
+			"Dish": [
+				"Preparat"
+			],
+			"Dishes": [
+				"Preparate"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"De la o margine la alta pe tot ecranul. În Elementor, folosește o secțiune pe lățime completă."
+			],
+			"Font": [
+				"Font"
+			],
+			"Forest green": [
+				"Verde pădure"
+			],
+			"Full width": [
+				"Lățime completă"
+			],
+			"Gift cards": [
+				"Carduri cadou"
+			],
+			"Grid": [
+				"Grilă"
+			],
+			"Guest links": [
+				"Linkuri pentru oaspeți"
+			],
+			"Large": [
+				"Mari"
+			],
+			"Layout": [
+				"Aranjare"
+			],
+			"Left": [
+				"Stânga"
+			],
+			"List": [
+				"Listă"
+			],
+			"Medium": [
+				"Medii"
+			],
+			"Most popular dishes (photo cards)": [
+				"Cele mai populare preparate (carduri cu fotografii)"
+			],
+			"No photos": [
+				"Fără fotografii"
+			],
+			"None ticked = all categories.": [
+				"Nimic bifat = toate categoriile."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Nimic bifat = toate preparatele din categoriile alese."
+			],
+			"Ocean blue": [
+				"Albastru ocean"
+			],
+			"Off": [
+				"Oprit"
+			],
+			"Offer banner": [
+				"Banner de ofertă"
+			],
+			"On": [
+				"Pornit"
+			],
+			"One long list (old)": [
+				"O listă lungă (vechi)"
+			],
+			"Only the open/closed badge": [
+				"Doar insigna deschis/închis"
+			],
+			"Opening hours": [
+				"Program"
+			],
+			"Opens at": [
+				"Se deschide la"
+			],
+			"Order now": [
+				"Comandă acum"
+			],
+			"Order online": [
+				"Comandă online"
+			],
+			"Photo above the text": [
+				"Fotografie deasupra textului"
+			],
+			"Photo beside the text": [
+				"Fotografie lângă text"
+			],
+			"Photo size": [
+				"Mărimea fotografiilor"
+			],
+			"Plum": [
+				"Prună"
+			],
+			"Right": [
+				"Dreapta"
+			],
+			"Roundness of corners": [
+				"Rotunjirea colțurilor"
+			],
+			"Show category names": [
+				"Arată numele categoriilor"
+			],
+			"Show descriptions": [
+				"Arată descrierile"
+			],
+			"Show photos": [
+				"Arată fotografiile"
+			],
+			"Show the order button": [
+				"Arată butonul de comandă"
+			],
+			"Show the title": [
+				"Arată titlul"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Arată o ofertă pornită acum (creată în panoul bitevio la Oferte). Fără nicio ofertă pornită, vizitatorii nu văd nimic."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Arată preparatele alese în bitevio > Meniul pe site sau pe cele marcate Popular."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Arată cardul de fidelitate când este pornit în panoul bitevio. Notele cu stele ale oaspeților nu apar niciodată aici: oaspeților li s-a spus că doar tu le vezi."
+			],
+			"Small": [
+				"Mici"
+			],
+			"Stamp card": [
+				"Card de fidelitate"
+			],
+			"Style": [
+				"Stil"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"File: preparatele se schimbă pe loc (nou)"
+			],
+			"Teal": [
+				"Turcoaz"
+			],
+			"Text": [
+				"Text"
+			],
+			"Text colour": [
+				"Culoarea textului"
+			],
+			"The first one that is on": [
+				"Prima pornită"
+			],
+			"The second one": [
+				"A doua"
+			],
+			"The theme's font": [
+				"Fontul temei"
+			],
+			"The third one": [
+				"A treia"
+			],
+			"Tomato red": [
+				"Roșu tomată"
+			],
+			"Which offer": [
+				"Care ofertă"
+			],
+			"Whole menu": [
+				"Tot meniul"
+			],
+			"bitevio font (Poppins)": [
+				"Font bitevio (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Un clic filtrează Produsele categoriei de pe aceeași pagină sau deschide meniul la acea categorie."
+			],
+			"A search box for your menu.": [
+				"O casetă de căutare pentru meniul tău."
+			],
+			"Allergens": [
+				"Alergeni"
+			],
+			"App download buttons": [
+				"Butoane de descărcare a aplicației"
+			],
+			"Bold": [
+				"Aldin"
+			],
+			"Border colour": [
+				"Culoarea marginii"
+			],
+			"Border style": [
+				"Stilul marginii"
+			],
+			"Border width": [
+				"Grosimea marginii"
+			],
+			"Button colour": [
+				"Culoarea butonului"
+			],
+			"Button text colour": [
+				"Culoarea textului butonului"
+			],
+			"Card background": [
+				"Fundalul cardului"
+			],
+			"Category list": [
+				"Lista categoriilor"
+			],
+			"Category products": [
+				"Produsele categoriei"
+			],
+			"Chips": [
+				"Etichete"
+			],
+			"Columns on a computer": [
+				"Coloane pe calculator"
+			],
+			"Columns on a phone": [
+				"Coloane pe telefon"
+			],
+			"Columns on a tablet": [
+				"Coloane pe tabletă"
+			],
+			"Dashed": [
+				"Întrerupt"
+			],
+			"Deal of the day": [
+				"Oferta zilei"
+			],
+			"Description": [
+				"Descriere"
+			],
+			"Design": [
+				"Design"
+			],
+			"Dish search": [
+				"Căutare preparate"
+			],
+			"Dish slider": [
+				"Carusel de preparate"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Preparate care alunecă lateral, cu săgeți."
+			],
+			"Dotted": [
+				"Punctat"
+			],
+			"End": [
+				"Sfârșit"
+			],
+			"Featured dishes": [
+				"Preparate recomandate"
+			],
+			"Floating cart": [
+				"Coș plutitor"
+			],
+			"Heading": [
+				"Titlu"
+			],
+			"Hide": [
+				"Ascunde"
+			],
+			"How many dishes": [
+				"Câte preparate"
+			],
+			"Left (right on right-to-left sites)": [
+				"Stânga (dreapta pe site-urile de la dreapta la stânga)"
+			],
+			"Look": [
+				"Aspect"
+			],
+			"None": [
+				"Niciunul"
+			],
+			"Normal": [
+				"Normal"
+			],
+			"On click": [
+				"La clic"
+			],
+			"Open now badge": [
+				"Insignă „Deschis acum”"
+			],
+			"Open or closed, always up to date.": [
+				"Deschis sau închis, mereu la zi."
+			],
+			"Open the bitevio ordering page": [
+				"Deschide pagina de comenzi bitevio"
+			],
+			"Open the order popup with this dish": [
+				"Deschide fereastra de comandă cu acest preparat"
+			],
+			"Open this dish in the main menu": [
+				"Deschide acest preparat în meniul principal"
+			],
+			"Order": [
+				"Comandă"
+			],
+			"Phone and computer font": [
+				"Fontul telefonului și al calculatorului"
+			],
+			"Photo": [
+				"Fotografie"
+			],
+			"Photo shape": [
+				"Forma fotografiei"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Alege una sau mai multe categorii, sau „Populare”, și afișează preparatele lor."
+			],
+			"Popular": [
+				"Populare"
+			],
+			"Price": [
+				"Preț"
+			],
+			"Price colour": [
+				"Culoarea prețului"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Doar evaluări reale, afișate când oaspeții au fost de acord și de la 5 evaluări."
+			],
+			"Reviews": [
+				"Recenzii"
+			],
+			"Right (left on right-to-left sites)": [
+				"Dreapta (stânga pe site-urile de la dreapta la stânga)"
+			],
+			"Round": [
+				"Rotundă"
+			],
+			"Search the menu": [
+				"Caută în meniu"
+			],
+			"Serif": [
+				"Cu serife"
+			],
+			"Shadow": [
+				"Umbră"
+			],
+			"Show": [
+				"Afișează"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Apare după ce ai scris linkurile magazinelor pe pagina „Aspect” a acestui plugin."
+			],
+			"Side": [
+				"Parte"
+			],
+			"Solid": [
+				"Continuu"
+			],
+			"Space between cards": [
+				"Spațiu între carduri"
+			],
+			"Square": [
+				"Pătrată"
+			],
+			"Start": [
+				"Început"
+			],
+			"Text in the search box": [
+				"Textul din caseta de căutare"
+			],
+			"Text size": [
+				"Mărimea textului"
+			],
+			"Text weight": [
+				"Grosimea textului"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Preparatele marcate „Popular” sau „Recomandat”."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Preparatele pe care le-ai marcat „Recomandate” în bitevio."
+			],
+			"The guest's basket, following them down the page.": [
+				"Coșul oaspetelui, care îl urmează pe pagină."
+			],
+			"Theme default": [
+				"Implicit temei"
+			],
+			"Tiles": [
+				"Plăci"
+			],
+			"While the basket is empty": [
+				"Cât timp coșul e gol"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Oferta zilei cu numărătoare inversă. Ascunsă când nu e nicio ofertă."
+			]
+		}
+	}
+}

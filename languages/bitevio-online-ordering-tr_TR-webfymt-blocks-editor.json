@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "tr_TR",
+				"plural-forms": "nplurals=2; plural=(n > 1);"
+			},
+			"Add to order": [
+				"Siparişe ekle"
+			],
+			"Alignment": [
+				"Hizalama"
+			],
+			"Allergens and nutrition": [
+				"Alerjenler ve besin değerleri"
+			],
+			"As set in bitevio Ordering": [
+				"bitevio Ordering'deki ayara göre"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"bitevio Ordering'deki ayara göre > Menü görünümü"
+			],
+			"Automatic (on for your menu page)": [
+				"Otomatik (menü sayfanız için açık)"
+			],
+			"Banner": [
+				"Afiş"
+			],
+			"Black": [
+				"Siyah"
+			],
+			"Book a table": [
+				"Masa ayırtın"
+			],
+			"Button": [
+				"Buton"
+			],
+			"Button text": [
+				"Buton metni"
+			],
+			"Categories": [
+				"Kategoriler"
+			],
+			"Category layout": [
+				"Kategori düzeni"
+			],
+			"Centre": [
+				"Orta"
+			],
+			"Charcoal": [
+				"Antrasit"
+			],
+			"Choose a dish": [
+				"Bir yemek seçin"
+			],
+			"Choose your restaurant": [
+				"Restoranınızı seçin"
+			],
+			"Colour": [
+				"Renk"
+			],
+			"Columns on wide screens": [
+				"Geniş ekranlarda sütunlar"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Önce restoranınızı bağlayın: yönetim menüsünde bitevio Ordering."
+			],
+			"Dark brown": [
+				"Koyu kahverengi"
+			],
+			"Dark grey": [
+				"Koyu gri"
+			],
+			"Dish": [
+				"Yemek"
+			],
+			"Dishes": [
+				"Yemekler"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Tüm ekran boyunca kenardan kenara. Elementor'da tam genişlikte bir bölüm kullanın."
+			],
+			"Font": [
+				"Yazı tipi"
+			],
+			"Forest green": [
+				"Orman yeşili"
+			],
+			"Full width": [
+				"Tam genişlik"
+			],
+			"Gift cards": [
+				"Hediye kartları"
+			],
+			"Grid": [
+				"Izgara"
+			],
+			"Guest links": [
+				"Misafir bağlantıları"
+			],
+			"Large": [
+				"Büyük"
+			],
+			"Layout": [
+				"Düzen"
+			],
+			"Left": [
+				"Sol"
+			],
+			"List": [
+				"Liste"
+			],
+			"Medium": [
+				"Orta"
+			],
+			"Most popular dishes (photo cards)": [
+				"En popüler yemekler (fotoğraf kartları)"
+			],
+			"No photos": [
+				"Fotoğraf yok"
+			],
+			"None ticked = all categories.": [
+				"Hiçbiri işaretlenmedi = tüm kategoriler."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Hiçbiri işaretlenmedi = seçili kategorilerdeki tüm yemekler."
+			],
+			"Ocean blue": [
+				"Okyanus mavisi"
+			],
+			"Off": [
+				"Kapalı"
+			],
+			"Offer banner": [
+				"Kampanya afişi"
+			],
+			"On": [
+				"Açık"
+			],
+			"One long list (old)": [
+				"Tek uzun liste (eski)"
+			],
+			"Only the open/closed badge": [
+				"Yalnızca açık/kapalı rozeti"
+			],
+			"Opening hours": [
+				"Çalışma saatleri"
+			],
+			"Opens at": [
+				"Açılacağı yer"
+			],
+			"Order now": [
+				"Hemen sipariş ver"
+			],
+			"Order online": [
+				"Online sipariş ver"
+			],
+			"Photo above the text": [
+				"Fotoğraf metnin üstünde"
+			],
+			"Photo beside the text": [
+				"Fotoğraf metnin yanında"
+			],
+			"Photo size": [
+				"Fotoğraf boyutu"
+			],
+			"Plum": [
+				"Erik"
+			],
+			"Right": [
+				"Sağ"
+			],
+			"Roundness of corners": [
+				"Köşe yuvarlaklığı"
+			],
+			"Show category names": [
+				"Kategori adlarını göster"
+			],
+			"Show descriptions": [
+				"Açıklamaları göster"
+			],
+			"Show photos": [
+				"Fotoğrafları göster"
+			],
+			"Show the order button": [
+				"Sipariş butonunu göster"
+			],
+			"Show the title": [
+				"Başlığı göster"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Şu an açık olan bir kampanyayı gösterir (bitevio panelinizde Kampanyalar altında oluşturulur). Açık kampanya yoksa ziyaretçiler hiçbir şey görmez."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"bitevio > Sitenizdeki menü bölümünde seçilen yemekleri veya Popüler olarak işaretlenenleri gösterir."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"bitevio panelinizde açıkken damga kartınızı gösterir. Misafirlerin yıldız puanları burada asla gösterilmez: misafirlere bunları yalnızca sizin gördüğünüz söylendi."
+			],
+			"Small": [
+				"Küçük"
+			],
+			"Stamp card": [
+				"Damga kartı"
+			],
+			"Style": [
+				"Stil"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Sekmeler: yemekler yerinde değişir (yeni)"
+			],
+			"Teal": [
+				"Camgöbeği"
+			],
+			"Text": [
+				"Metin"
+			],
+			"Text colour": [
+				"Metin rengi"
+			],
+			"The first one that is on": [
+				"Açık olan ilk kampanya"
+			],
+			"The second one": [
+				"İkincisi"
+			],
+			"The theme's font": [
+				"Temanın yazı tipi"
+			],
+			"The third one": [
+				"Üçüncüsü"
+			],
+			"Tomato red": [
+				"Domates kırmızısı"
+			],
+			"Which offer": [
+				"Hangi kampanya"
+			],
+			"Whole menu": [
+				"Tüm menü"
+			],
+			"bitevio font (Poppins)": [
+				"bitevio yazı tipi (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Bir tıklama aynı sayfadaki Kategori ürünlerini filtreler veya menüyü o kategoride açar."
+			],
+			"A search box for your menu.": [
+				"Menünüz için bir arama kutusu."
+			],
+			"Allergens": [
+				"Alerjenler"
+			],
+			"App download buttons": [
+				"Uygulama indirme düğmeleri"
+			],
+			"Bold": [
+				"Kalın"
+			],
+			"Border colour": [
+				"Kenarlık rengi"
+			],
+			"Border style": [
+				"Kenarlık stili"
+			],
+			"Border width": [
+				"Kenarlık kalınlığı"
+			],
+			"Button colour": [
+				"Düğme rengi"
+			],
+			"Button text colour": [
+				"Düğme yazı rengi"
+			],
+			"Card background": [
+				"Kart arka planı"
+			],
+			"Category list": [
+				"Kategori listesi"
+			],
+			"Category products": [
+				"Kategori ürünleri"
+			],
+			"Chips": [
+				"Etiketler"
+			],
+			"Columns on a computer": [
+				"Bilgisayarda sütun sayısı"
+			],
+			"Columns on a phone": [
+				"Telefonda sütun sayısı"
+			],
+			"Columns on a tablet": [
+				"Tablette sütun sayısı"
+			],
+			"Dashed": [
+				"Kesik çizgili"
+			],
+			"Deal of the day": [
+				"Günün fırsatı"
+			],
+			"Description": [
+				"Açıklama"
+			],
+			"Design": [
+				"Tasarım"
+			],
+			"Dish search": [
+				"Yemek arama"
+			],
+			"Dish slider": [
+				"Yemek kaydırıcısı"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Yana kayan yemekler, oklarla."
+			],
+			"Dotted": [
+				"Noktalı"
+			],
+			"End": [
+				"Son"
+			],
+			"Featured dishes": [
+				"Öne çıkan yemekler"
+			],
+			"Floating cart": [
+				"Kayan sepet"
+			],
+			"Heading": [
+				"Başlık"
+			],
+			"Hide": [
+				"Gizle"
+			],
+			"How many dishes": [
+				"Kaç yemek"
+			],
+			"Left (right on right-to-left sites)": [
+				"Sol (sağdan sola sitelerde sağ)"
+			],
+			"Look": [
+				"Görünüm"
+			],
+			"None": [
+				"Hiçbiri"
+			],
+			"Normal": [
+				"Normal"
+			],
+			"On click": [
+				"Tıklayınca"
+			],
+			"Open now badge": [
+				"\"Şu an açık\" rozeti"
+			],
+			"Open or closed, always up to date.": [
+				"Açık mı kapalı mı, her zaman güncel."
+			],
+			"Open the bitevio ordering page": [
+				"bitevio sipariş sayfasını aç"
+			],
+			"Open the order popup with this dish": [
+				"Sipariş penceresini bu yemekle aç"
+			],
+			"Open this dish in the main menu": [
+				"Bu yemeği ana menüde aç"
+			],
+			"Order": [
+				"Sipariş ver"
+			],
+			"Phone and computer font": [
+				"Telefon ve bilgisayar yazı tipi"
+			],
+			"Photo": [
+				"Fotoğraf"
+			],
+			"Photo shape": [
+				"Fotoğraf şekli"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Bir veya daha fazla kategori ya da \"Popüler\" seçin ve yemeklerini gösterin."
+			],
+			"Popular": [
+				"Popüler"
+			],
+			"Price": [
+				"Fiyat"
+			],
+			"Price colour": [
+				"Fiyat rengi"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Yalnızca gerçek değerlendirmeler; misafirler onay verince ve 5 değerlendirmeden itibaren gösterilir."
+			],
+			"Reviews": [
+				"Yorumlar"
+			],
+			"Right (left on right-to-left sites)": [
+				"Sağ (sağdan sola sitelerde sol)"
+			],
+			"Round": [
+				"Yuvarlak"
+			],
+			"Search the menu": [
+				"Menüde ara"
+			],
+			"Serif": [
+				"Tırnaklı"
+			],
+			"Shadow": [
+				"Gölge"
+			],
+			"Show": [
+				"Göster"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Mağaza bağlantılarını bu eklentinin \"Görünüm\" sayfasına yazdığınızda görünür."
+			],
+			"Side": [
+				"Taraf"
+			],
+			"Solid": [
+				"Düz"
+			],
+			"Space between cards": [
+				"Kartlar arası boşluk"
+			],
+			"Square": [
+				"Kare"
+			],
+			"Start": [
+				"Başlangıç"
+			],
+			"Text in the search box": [
+				"Arama kutusundaki metin"
+			],
+			"Text size": [
+				"Yazı boyutu"
+			],
+			"Text weight": [
+				"Yazı kalınlığı"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"\"Popüler\" veya \"Öne çıkan\" olarak işaretlenmiş yemekler."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"bitevio'da \"Öne çıkan\" olarak işaretlediğiniz yemekler."
+			],
+			"The guest's basket, following them down the page.": [
+				"Misafirin sepeti, sayfa boyunca onu takip eder."
+			],
+			"Theme default": [
+				"Temanın varsayılanı"
+			],
+			"Tiles": [
+				"Kutucuklar"
+			],
+			"While the basket is empty": [
+				"Sepet boşken"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Geri sayımlı günün fırsatınız. Fırsat yokken gizlidir."
+			]
+		}
+	}
+}

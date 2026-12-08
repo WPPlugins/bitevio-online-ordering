@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "mk_MK",
+				"plural-forms": "nplurals=2; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : 1;"
+			},
+			"Add to order": [
+				"Додај во нарачката"
+			],
+			"Alignment": [
+				"Порамнување"
+			],
+			"Allergens and nutrition": [
+				"Алергени и хранливи вредности"
+			],
+			"As set in bitevio Ordering": [
+				"Според поставките на bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Според поставките на bitevio Ordering > Приказ на менито"
+			],
+			"Automatic (on for your menu page)": [
+				"Автоматски (вклучено за страницата со менито)"
+			],
+			"Banner": [
+				"Банер"
+			],
+			"Black": [
+				"Црна"
+			],
+			"Book a table": [
+				"Резервирај маса"
+			],
+			"Button": [
+				"Копче"
+			],
+			"Button text": [
+				"Текст на копчето"
+			],
+			"Categories": [
+				"Категории"
+			],
+			"Category layout": [
+				"Распоред на категориите"
+			],
+			"Centre": [
+				"Центар"
+			],
+			"Charcoal": [
+				"Антрацит"
+			],
+			"Choose a dish": [
+				"Избери јадење"
+			],
+			"Choose your restaurant": [
+				"Избери ресторан"
+			],
+			"Colour": [
+				"Боја"
+			],
+			"Columns on wide screens": [
+				"Колони на широки екрани"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Прво поврзи го ресторанот: bitevio Ordering во администраторското мени."
+			],
+			"Dark brown": [
+				"Темнокафеава"
+			],
+			"Dark grey": [
+				"Темносива"
+			],
+			"Dish": [
+				"Јадење"
+			],
+			"Dishes": [
+				"Јадења"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Од раб до раб низ целиот екран. Во Elementor користи секција со цела ширина."
+			],
+			"Font": [
+				"Фонт"
+			],
+			"Forest green": [
+				"Шумско зелена"
+			],
+			"Full width": [
+				"Цела ширина"
+			],
+			"Gift cards": [
+				"Ваучери за подарок"
+			],
+			"Grid": [
+				"Мрежа"
+			],
+			"Guest links": [
+				"Врски за гостите"
+			],
+			"Large": [
+				"Големи"
+			],
+			"Layout": [
+				"Распоред"
+			],
+			"Left": [
+				"Лево"
+			],
+			"List": [
+				"Список"
+			],
+			"Medium": [
+				"Средни"
+			],
+			"Most popular dishes (photo cards)": [
+				"Најпопуларни јадења (картички со фотографија)"
+			],
+			"No photos": [
+				"Без фотографии"
+			],
+			"None ticked = all categories.": [
+				"Ништо штиклирано = сите категории."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Ништо штиклирано = сите јадења во избраните категории."
+			],
+			"Ocean blue": [
+				"Океанско сина"
+			],
+			"Off": [
+				"Исклучено"
+			],
+			"Offer banner": [
+				"Банер со понуда"
+			],
+			"On": [
+				"Вклучено"
+			],
+			"One long list (old)": [
+				"Еден долг список (старо)"
+			],
+			"Only the open/closed badge": [
+				"Само ознаката отворено/затворено"
+			],
+			"Opening hours": [
+				"Работно време"
+			],
+			"Opens at": [
+				"Се отвора кај"
+			],
+			"Order now": [
+				"Нарачај сега"
+			],
+			"Order online": [
+				"Нарачај онлајн"
+			],
+			"Photo above the text": [
+				"Фотографија над текстот"
+			],
+			"Photo beside the text": [
+				"Фотографија покрај текстот"
+			],
+			"Photo size": [
+				"Големина на фотографиите"
+			],
+			"Plum": [
+				"Слива"
+			],
+			"Right": [
+				"Десно"
+			],
+			"Roundness of corners": [
+				"Заобленост на аглите"
+			],
+			"Show category names": [
+				"Прикажи ги имињата на категориите"
+			],
+			"Show descriptions": [
+				"Прикажи ги описите"
+			],
+			"Show photos": [
+				"Прикажи ги фотографиите"
+			],
+			"Show the order button": [
+				"Прикажи го копчето за нарачка"
+			],
+			"Show the title": [
+				"Прикажи го насловот"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Прикажува понуда што е моментално вклучена (создадена во контролната табла на bitevio под Понуди). Ако нема вклучена понуда, посетителите не гледаат ништо."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Ги прикажува јадењата избрани во bitevio > Мени на веб-страницата или означените како Популарно."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Ја прикажува картичката за лојалност кога е вклучена во контролната табла на bitevio. Оценките со ѕвездички од гостите никогаш не се прикажуваат тука: на гостите им е кажано дека ги гледаш само ти."
+			],
+			"Small": [
+				"Мали"
+			],
+			"Stamp card": [
+				"Картичка за лојалност"
+			],
+			"Style": [
+				"Стил"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Картички: јадењата се менуваат на место (ново)"
+			],
+			"Teal": [
+				"Сино-зелена"
+			],
+			"Text": [
+				"Текст"
+			],
+			"Text colour": [
+				"Боја на текстот"
+			],
+			"The first one that is on": [
+				"Првата вклучена"
+			],
+			"The second one": [
+				"Втората"
+			],
+			"The theme's font": [
+				"Фонтот на темата"
+			],
+			"The third one": [
+				"Третата"
+			],
+			"Tomato red": [
+				"Доматно црвена"
+			],
+			"Which offer": [
+				"Која понуда"
+			],
+			"Whole menu": [
+				"Целото мени"
+			],
+			"bitevio font (Poppins)": [
+				"Фонт на bitevio (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Клик ги филтрира Производите од категоријата на истата страница или го отвора менито кај таа категорија."
+			],
+			"A search box for your menu.": [
+				"Поле за пребарување на твоето мени."
+			],
+			"Allergens": [
+				"Алергени"
+			],
+			"App download buttons": [
+				"Копчиња за преземање на апликацијата"
+			],
+			"Bold": [
+				"Задебелено"
+			],
+			"Border colour": [
+				"Боја на рамката"
+			],
+			"Border style": [
+				"Стил на рамката"
+			],
+			"Border width": [
+				"Дебелина на рамката"
+			],
+			"Button colour": [
+				"Боја на копчето"
+			],
+			"Button text colour": [
+				"Боја на текстот на копчето"
+			],
+			"Card background": [
+				"Позадина на картичката"
+			],
+			"Category list": [
+				"Листа на категории"
+			],
+			"Category products": [
+				"Производи од категоријата"
+			],
+			"Chips": [
+				"Ознаки"
+			],
+			"Columns on a computer": [
+				"Колони на компјутер"
+			],
+			"Columns on a phone": [
+				"Колони на телефон"
+			],
+			"Columns on a tablet": [
+				"Колони на таблет"
+			],
+			"Dashed": [
+				"Испрекинато"
+			],
+			"Deal of the day": [
+				"Понуда на денот"
+			],
+			"Description": [
+				"Опис"
+			],
+			"Design": [
+				"Дизајн"
+			],
+			"Dish search": [
+				"Пребарување јадења"
+			],
+			"Dish slider": [
+				"Лизгач со јадења"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Јадења што се лизгаат настрана, со стрелки."
+			],
+			"Dotted": [
+				"Точкесто"
+			],
+			"End": [
+				"Крај"
+			],
+			"Featured dishes": [
+				"Истакнати јадења"
+			],
+			"Floating cart": [
+				"Лебдечка кошничка"
+			],
+			"Heading": [
+				"Наслов"
+			],
+			"Hide": [
+				"Скриј"
+			],
+			"How many dishes": [
+				"Колку јадења"
+			],
+			"Left (right on right-to-left sites)": [
+				"Лево (десно на страници оддесно налево)"
+			],
+			"Look": [
+				"Изглед"
+			],
+			"None": [
+				"Ниедно"
+			],
+			"Normal": [
+				"Нормално"
+			],
+			"On click": [
+				"При клик"
+			],
+			"Open now badge": [
+				"Ознака „Сега отворено“"
+			],
+			"Open or closed, always up to date.": [
+				"Отворено или затворено, секогаш ажурно."
+			],
+			"Open the bitevio ordering page": [
+				"Отвори ја страницата за нарачки на bitevio"
+			],
+			"Open the order popup with this dish": [
+				"Отвори го прозорецот за нарачка со ова јадење"
+			],
+			"Open this dish in the main menu": [
+				"Отвори го ова јадење во главното мени"
+			],
+			"Order": [
+				"Нарачај"
+			],
+			"Phone and computer font": [
+				"Фонт на телефонот и компјутерот"
+			],
+			"Photo": [
+				"Фотографија"
+			],
+			"Photo shape": [
+				"Облик на фотографијата"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Избери една или повеќе категории, или „Популарно“, и прикажи ги нивните јадења."
+			],
+			"Popular": [
+				"Популарно"
+			],
+			"Price": [
+				"Цена"
+			],
+			"Price colour": [
+				"Боја на цената"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Само вистински оценки, прикажани кога гостите се согласиле и од 5 оценки."
+			],
+			"Reviews": [
+				"Рецензии"
+			],
+			"Right (left on right-to-left sites)": [
+				"Десно (лево на страници оддесно налево)"
+			],
+			"Round": [
+				"Тркалезна"
+			],
+			"Search the menu": [
+				"Пребарај го менито"
+			],
+			"Serif": [
+				"Серифен"
+			],
+			"Shadow": [
+				"Сенка"
+			],
+			"Show": [
+				"Прикажи"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Се појавува кога ќе ги внесеш врските до продавниците на страницата „Изглед“ на овој приклучок."
+			],
+			"Side": [
+				"Страна"
+			],
+			"Solid": [
+				"Полно"
+			],
+			"Space between cards": [
+				"Растојание меѓу картичките"
+			],
+			"Square": [
+				"Квадратна"
+			],
+			"Start": [
+				"Почеток"
+			],
+			"Text in the search box": [
+				"Текст во полето за пребарување"
+			],
+			"Text size": [
+				"Големина на текстот"
+			],
+			"Text weight": [
+				"Дебелина на текстот"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Јадењата означени „Популарно“ или „Истакнато“."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Јадењата што ги означи како „Истакнати“ во bitevio."
+			],
+			"The guest's basket, following them down the page.": [
+				"Кошничката на гостинот, што го следи низ страницата."
+			],
+			"Theme default": [
+				"Стандардно од темата"
+			],
+			"Tiles": [
+				"Плочки"
+			],
+			"While the basket is empty": [
+				"Додека кошничката е празна"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Твојата понуда на денот со одбројување. Скриена кога нема понуда."
+			]
+		}
+	}
+}

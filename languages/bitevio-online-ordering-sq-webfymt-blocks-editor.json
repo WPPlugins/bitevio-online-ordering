@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "sq",
+				"plural-forms": "nplurals=2; plural=(n != 1);"
+			},
+			"Add to order": [
+				"Shto në porosi"
+			],
+			"Alignment": [
+				"Rreshtimi"
+			],
+			"Allergens and nutrition": [
+				"Alergjenët dhe ushqyerja"
+			],
+			"As set in bitevio Ordering": [
+				"Siç është caktuar në bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Siç është caktuar në bitevio Ordering > Shfaqja e menusë"
+			],
+			"Automatic (on for your menu page)": [
+				"Automatike (aktive për faqen e menusë)"
+			],
+			"Banner": [
+				"Baner"
+			],
+			"Black": [
+				"E zezë"
+			],
+			"Book a table": [
+				"Rezervoni një tavolinë"
+			],
+			"Button": [
+				"Butoni"
+			],
+			"Button text": [
+				"Teksti i butonit"
+			],
+			"Categories": [
+				"Kategoritë"
+			],
+			"Category layout": [
+				"Paraqitja e kategorive"
+			],
+			"Centre": [
+				"Në qendër"
+			],
+			"Charcoal": [
+				"Antracit"
+			],
+			"Choose a dish": [
+				"Zgjidhni një pjatë"
+			],
+			"Choose your restaurant": [
+				"Zgjidhni restorantin"
+			],
+			"Colour": [
+				"Ngjyra"
+			],
+			"Columns on wide screens": [
+				"Kolona në ekranet e gjera"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Lidhni fillimisht restorantin: bitevio Ordering në menunë e administrimit."
+			],
+			"Dark brown": [
+				"Kafe e errët"
+			],
+			"Dark grey": [
+				"Gri e errët"
+			],
+			"Dish": [
+				"Pjata"
+			],
+			"Dishes": [
+				"Pjatat"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Nga një skaj në tjetrin në gjithë ekranin. Në Elementor përdorni një seksion me gjerësi të plotë."
+			],
+			"Font": [
+				"Shkronjat"
+			],
+			"Forest green": [
+				"E gjelbër pylli"
+			],
+			"Full width": [
+				"Gjerësi e plotë"
+			],
+			"Gift cards": [
+				"Kartat dhuratë"
+			],
+			"Grid": [
+				"Rrjetë"
+			],
+			"Guest links": [
+				"Lidhje për mysafirët"
+			],
+			"Large": [
+				"Të mëdha"
+			],
+			"Layout": [
+				"Paraqitja"
+			],
+			"Left": [
+				"Majtas"
+			],
+			"List": [
+				"Listë"
+			],
+			"Medium": [
+				"Mesatare"
+			],
+			"Most popular dishes (photo cards)": [
+				"Pjatat më të njohura (karta me foto)"
+			],
+			"No photos": [
+				"Pa foto"
+			],
+			"None ticked = all categories.": [
+				"Asgjë e shënuar = të gjitha kategoritë."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Asgjë e shënuar = të gjitha pjatat në kategoritë e zgjedhura."
+			],
+			"Ocean blue": [
+				"Blu oqeani"
+			],
+			"Off": [
+				"Joaktiv"
+			],
+			"Offer banner": [
+				"Baner oferte"
+			],
+			"On": [
+				"Aktiv"
+			],
+			"One long list (old)": [
+				"Një listë e gjatë (e vjetër)"
+			],
+			"Only the open/closed badge": [
+				"Vetëm shenja hapur/mbyllur"
+			],
+			"Opening hours": [
+				"Orari"
+			],
+			"Opens at": [
+				"Hapet te"
+			],
+			"Order now": [
+				"Porosit tani"
+			],
+			"Order online": [
+				"Porosit online"
+			],
+			"Photo above the text": [
+				"Foto mbi tekstin"
+			],
+			"Photo beside the text": [
+				"Foto pranë tekstit"
+			],
+			"Photo size": [
+				"Madhësia e fotove"
+			],
+			"Plum": [
+				"Kumbulle"
+			],
+			"Right": [
+				"Djathtas"
+			],
+			"Roundness of corners": [
+				"Rrumbullakimi i qosheve"
+			],
+			"Show category names": [
+				"Shfaq emrat e kategorive"
+			],
+			"Show descriptions": [
+				"Shfaq përshkrimet"
+			],
+			"Show photos": [
+				"Shfaq fotot"
+			],
+			"Show the order button": [
+				"Shfaq butonin e porosisë"
+			],
+			"Show the title": [
+				"Shfaq titullin"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Shfaq një ofertë që është aktive tani (e krijuar në panelin e bitevio te Ofertat). Pa asnjë ofertë aktive, vizitorët nuk shohin asgjë."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Shfaq pjatat e zgjedhura në bitevio > Menuja në sajtin tuaj, ose ato të shënuara si E njohur."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Shfaq kartën e besnikërisë kur është aktive në panelin e bitevio. Vlerësimet me yje të mysafirëve nuk shfaqen kurrë këtu: mysafirëve u është thënë se i shihni vetëm ju."
+			],
+			"Small": [
+				"Të vogla"
+			],
+			"Stamp card": [
+				"Karta e besnikërisë"
+			],
+			"Style": [
+				"Stili"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Skeda: pjatat ndryshojnë në vend (e re)"
+			],
+			"Teal": [
+				"Blu e gjelbër"
+			],
+			"Text": [
+				"Teksti"
+			],
+			"Text colour": [
+				"Ngjyra e tekstit"
+			],
+			"The first one that is on": [
+				"E para që është aktive"
+			],
+			"The second one": [
+				"E dyta"
+			],
+			"The theme's font": [
+				"Shkronjat e temës"
+			],
+			"The third one": [
+				"E treta"
+			],
+			"Tomato red": [
+				"E kuqe domate"
+			],
+			"Which offer": [
+				"Cila ofertë"
+			],
+			"Whole menu": [
+				"Gjithë menuja"
+			],
+			"bitevio font (Poppins)": [
+				"Shkronjat e bitevio (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Një klikim filtron Produktet e kategorisë në të njëjtën faqe ose hap menunë te ajo kategori."
+			],
+			"A search box for your menu.": [
+				"Një fushë kërkimi për menunë tuaj."
+			],
+			"Allergens": [
+				"Alergjenët"
+			],
+			"App download buttons": [
+				"Butonat e shkarkimit të aplikacionit"
+			],
+			"Bold": [
+				"I trashë"
+			],
+			"Border colour": [
+				"Ngjyra e kornizës"
+			],
+			"Border style": [
+				"Stili i kornizës"
+			],
+			"Border width": [
+				"Trashësia e kornizës"
+			],
+			"Button colour": [
+				"Ngjyra e butonit"
+			],
+			"Button text colour": [
+				"Ngjyra e tekstit të butonit"
+			],
+			"Card background": [
+				"Sfondi i kartës"
+			],
+			"Category list": [
+				"Lista e kategorive"
+			],
+			"Category products": [
+				"Produktet e kategorisë"
+			],
+			"Chips": [
+				"Etiketa"
+			],
+			"Columns on a computer": [
+				"Kolona në kompjuter"
+			],
+			"Columns on a phone": [
+				"Kolona në telefon"
+			],
+			"Columns on a tablet": [
+				"Kolona në tablet"
+			],
+			"Dashed": [
+				"Me vija"
+			],
+			"Deal of the day": [
+				"Oferta e ditës"
+			],
+			"Description": [
+				"Përshkrimi"
+			],
+			"Design": [
+				"Dizajni"
+			],
+			"Dish search": [
+				"Kërkimi i pjatave"
+			],
+			"Dish slider": [
+				"Rrëshqitësi i pjatave"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Pjata që rrëshqasin anash, me shigjeta."
+			],
+			"Dotted": [
+				"Me pika"
+			],
+			"End": [
+				"Fundi"
+			],
+			"Featured dishes": [
+				"Pjata të veçuara"
+			],
+			"Floating cart": [
+				"Shporta lundruese"
+			],
+			"Heading": [
+				"Titulli"
+			],
+			"Hide": [
+				"Fshihe"
+			],
+			"How many dishes": [
+				"Sa pjata"
+			],
+			"Left (right on right-to-left sites)": [
+				"Majtas (djathtas në faqet nga e djathta në të majtë)"
+			],
+			"Look": [
+				"Pamja"
+			],
+			"None": [
+				"Asnjë"
+			],
+			"Normal": [
+				"Normal"
+			],
+			"On click": [
+				"Në klikim"
+			],
+			"Open now badge": [
+				"Distinktivi «Hapur tani»"
+			],
+			"Open or closed, always up to date.": [
+				"Hapur ose mbyllur, gjithmonë i përditësuar."
+			],
+			"Open the bitevio ordering page": [
+				"Hapni faqen e porosive bitevio"
+			],
+			"Open the order popup with this dish": [
+				"Hapni dritaren e porosisë me këtë pjatë"
+			],
+			"Open this dish in the main menu": [
+				"Hapni këtë pjatë në menunë kryesore"
+			],
+			"Order": [
+				"Porositni"
+			],
+			"Phone and computer font": [
+				"Shkronjat e telefonit dhe kompjuterit"
+			],
+			"Photo": [
+				"Foto"
+			],
+			"Photo shape": [
+				"Forma e fotos"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Zgjidhni një ose më shumë kategori, ose «Të pëlqyerat», dhe shfaqni pjatat e tyre."
+			],
+			"Popular": [
+				"Të pëlqyerat"
+			],
+			"Price": [
+				"Çmimi"
+			],
+			"Price colour": [
+				"Ngjyra e çmimit"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Vetëm vlerësime të vërteta, të shfaqura kur mysafirët pranuan dhe nga 5 vlerësime."
+			],
+			"Reviews": [
+				"Vlerësime"
+			],
+			"Right (left on right-to-left sites)": [
+				"Djathtas (majtas në faqet nga e djathta në të majtë)"
+			],
+			"Round": [
+				"I rrumbullakët"
+			],
+			"Search the menu": [
+				"Kërkoni në menu"
+			],
+			"Serif": [
+				"Me serif"
+			],
+			"Shadow": [
+				"Hija"
+			],
+			"Show": [
+				"Shfaqe"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Shfaqet kur keni shkruar lidhjet e dyqaneve në faqen «Pamja» të kësaj shtojce."
+			],
+			"Side": [
+				"Ana"
+			],
+			"Solid": [
+				"E plotë"
+			],
+			"Space between cards": [
+				"Hapësira mes kartave"
+			],
+			"Square": [
+				"Katror"
+			],
+			"Start": [
+				"Fillimi"
+			],
+			"Text in the search box": [
+				"Teksti në fushën e kërkimit"
+			],
+			"Text size": [
+				"Madhësia e tekstit"
+			],
+			"Text weight": [
+				"Trashësia e tekstit"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Pjatat e shënuara «E pëlqyer» ose «E veçuar»."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Pjatat që i keni shënuar «Të veçuara» në bitevio."
+			],
+			"The guest's basket, following them down the page.": [
+				"Shporta e mysafirit, që e ndjek poshtë faqes."
+			],
+			"Theme default": [
+				"Parazgjedhja e temës"
+			],
+			"Tiles": [
+				"Pllaka"
+			],
+			"While the basket is empty": [
+				"Sa kohë që shporta është bosh"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Oferta juaj e ditës me numërim mbrapsht. E fshehur kur nuk ka ofertë."
+			]
+		}
+	}
+}

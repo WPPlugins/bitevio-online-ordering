@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "uk",
+				"plural-forms": "nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);"
+			},
+			"Add to order": [
+				"Додати до замовлення"
+			],
+			"Alignment": [
+				"Вирівнювання"
+			],
+			"Allergens and nutrition": [
+				"Алергени й харчова цінність"
+			],
+			"As set in bitevio Ordering": [
+				"Як налаштовано в bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Як налаштовано в bitevio Ordering > Показ меню"
+			],
+			"Automatic (on for your menu page)": [
+				"Автоматично (увімкнено для сторінки меню)"
+			],
+			"Banner": [
+				"Банер"
+			],
+			"Black": [
+				"Чорний"
+			],
+			"Book a table": [
+				"Забронювати столик"
+			],
+			"Button": [
+				"Кнопка"
+			],
+			"Button text": [
+				"Текст кнопки"
+			],
+			"Categories": [
+				"Категорії"
+			],
+			"Category layout": [
+				"Макет категорій"
+			],
+			"Centre": [
+				"По центру"
+			],
+			"Charcoal": [
+				"Графітовий"
+			],
+			"Choose a dish": [
+				"Виберіть страву"
+			],
+			"Choose your restaurant": [
+				"Виберіть ресторан"
+			],
+			"Colour": [
+				"Колір"
+			],
+			"Columns on wide screens": [
+				"Стовпці на широких екранах"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Спершу підключіть ресторан: bitevio Ordering у меню адміністратора."
+			],
+			"Dark brown": [
+				"Темно-коричневий"
+			],
+			"Dark grey": [
+				"Темно-сірий"
+			],
+			"Dish": [
+				"Страва"
+			],
+			"Dishes": [
+				"Страви"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Від краю до краю на весь екран. В Elementor використовуйте секцію на всю ширину."
+			],
+			"Font": [
+				"Шрифт"
+			],
+			"Forest green": [
+				"Лісовий зелений"
+			],
+			"Full width": [
+				"На всю ширину"
+			],
+			"Gift cards": [
+				"Подарункові картки"
+			],
+			"Grid": [
+				"Сітка"
+			],
+			"Guest links": [
+				"Посилання для гостей"
+			],
+			"Large": [
+				"Великі"
+			],
+			"Layout": [
+				"Макет"
+			],
+			"Left": [
+				"Ліворуч"
+			],
+			"List": [
+				"Список"
+			],
+			"Medium": [
+				"Середні"
+			],
+			"Most popular dishes (photo cards)": [
+				"Найпопулярніші страви (картки з фото)"
+			],
+			"No photos": [
+				"Без фото"
+			],
+			"None ticked = all categories.": [
+				"Нічого не позначено = усі категорії."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Нічого не позначено = усі страви з вибраних категорій."
+			],
+			"Ocean blue": [
+				"Океанський синій"
+			],
+			"Off": [
+				"Вимк."
+			],
+			"Offer banner": [
+				"Банер акції"
+			],
+			"On": [
+				"Увімк."
+			],
+			"One long list (old)": [
+				"Один довгий список (старе)"
+			],
+			"Only the open/closed badge": [
+				"Лише позначка відчинено/зачинено"
+			],
+			"Opening hours": [
+				"Години роботи"
+			],
+			"Opens at": [
+				"Відкривається на"
+			],
+			"Order now": [
+				"Замовити зараз"
+			],
+			"Order online": [
+				"Замовити онлайн"
+			],
+			"Photo above the text": [
+				"Фото над текстом"
+			],
+			"Photo beside the text": [
+				"Фото поруч із текстом"
+			],
+			"Photo size": [
+				"Розмір фото"
+			],
+			"Plum": [
+				"Сливовий"
+			],
+			"Right": [
+				"Праворуч"
+			],
+			"Roundness of corners": [
+				"Заокругленість кутів"
+			],
+			"Show category names": [
+				"Показувати назви категорій"
+			],
+			"Show descriptions": [
+				"Показувати описи"
+			],
+			"Show photos": [
+				"Показувати фото"
+			],
+			"Show the order button": [
+				"Показати кнопку замовлення"
+			],
+			"Show the title": [
+				"Показувати заголовок"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Показує акцію, яка зараз увімкнена (створену в панелі bitevio в розділі Акції). Якщо жодна акція не ввімкнена, відвідувачі нічого не бачать."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Показує страви, вибрані в bitevio > Меню на вашому сайті, або позначені як Популярне."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Показує вашу картку лояльності, коли її ввімкнено в панелі bitevio. Оцінки гостей у зірках тут ніколи не показуються: гостям сказали, що їх бачите лише ви."
+			],
+			"Small": [
+				"Малі"
+			],
+			"Stamp card": [
+				"Картка лояльності"
+			],
+			"Style": [
+				"Стиль"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Вкладки: страви змінюються на місці (нове)"
+			],
+			"Teal": [
+				"Бірюзовий"
+			],
+			"Text": [
+				"Текст"
+			],
+			"Text colour": [
+				"Колір тексту"
+			],
+			"The first one that is on": [
+				"Перша ввімкнена"
+			],
+			"The second one": [
+				"Друга"
+			],
+			"The theme's font": [
+				"Шрифт теми"
+			],
+			"The third one": [
+				"Третя"
+			],
+			"Tomato red": [
+				"Томатний червоний"
+			],
+			"Which offer": [
+				"Яка акція"
+			],
+			"Whole menu": [
+				"Усе меню"
+			],
+			"bitevio font (Poppins)": [
+				"Шрифт bitevio (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Клік фільтрує Товари категорії на цій самій сторінці або відкриває меню на цій категорії."
+			],
+			"A search box for your menu.": [
+				"Поле пошуку для вашого меню."
+			],
+			"Allergens": [
+				"Алергени"
+			],
+			"App download buttons": [
+				"Кнопки завантаження застосунку"
+			],
+			"Bold": [
+				"Жирний"
+			],
+			"Border colour": [
+				"Колір рамки"
+			],
+			"Border style": [
+				"Стиль рамки"
+			],
+			"Border width": [
+				"Товщина рамки"
+			],
+			"Button colour": [
+				"Колір кнопки"
+			],
+			"Button text colour": [
+				"Колір тексту кнопки"
+			],
+			"Card background": [
+				"Фон картки"
+			],
+			"Category list": [
+				"Список категорій"
+			],
+			"Category products": [
+				"Товари категорії"
+			],
+			"Chips": [
+				"Мітки"
+			],
+			"Columns on a computer": [
+				"Колонки на комп'ютері"
+			],
+			"Columns on a phone": [
+				"Колонки на телефоні"
+			],
+			"Columns on a tablet": [
+				"Колонки на планшеті"
+			],
+			"Dashed": [
+				"Пунктирна"
+			],
+			"Deal of the day": [
+				"Пропозиція дня"
+			],
+			"Description": [
+				"Опис"
+			],
+			"Design": [
+				"Дизайн"
+			],
+			"Dish search": [
+				"Пошук страв"
+			],
+			"Dish slider": [
+				"Слайдер страв"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Страви, що гортаються вбік, зі стрілками."
+			],
+			"Dotted": [
+				"Точкова"
+			],
+			"End": [
+				"Кінець"
+			],
+			"Featured dishes": [
+				"Рекомендовані страви"
+			],
+			"Floating cart": [
+				"Плаваючий кошик"
+			],
+			"Heading": [
+				"Заголовок"
+			],
+			"Hide": [
+				"Сховати"
+			],
+			"How many dishes": [
+				"Скільки страв"
+			],
+			"Left (right on right-to-left sites)": [
+				"Ліворуч (праворуч на сайтах справа наліво)"
+			],
+			"Look": [
+				"Вигляд"
+			],
+			"None": [
+				"Немає"
+			],
+			"Normal": [
+				"Звичайний"
+			],
+			"On click": [
+				"Після кліку"
+			],
+			"Open now badge": [
+				"Значок «Відчинено зараз»"
+			],
+			"Open or closed, always up to date.": [
+				"Відчинено чи зачинено, завжди актуально."
+			],
+			"Open the bitevio ordering page": [
+				"Відкрити сторінку замовлень bitevio"
+			],
+			"Open the order popup with this dish": [
+				"Відкрити вікно замовлення з цією стравою"
+			],
+			"Open this dish in the main menu": [
+				"Відкрити цю страву в головному меню"
+			],
+			"Order": [
+				"Замовити"
+			],
+			"Phone and computer font": [
+				"Шрифт телефона й комп'ютера"
+			],
+			"Photo": [
+				"Фото"
+			],
+			"Photo shape": [
+				"Форма фото"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Виберіть одну чи кілька категорій або «Популярне» і покажіть їхні страви."
+			],
+			"Popular": [
+				"Популярне"
+			],
+			"Price": [
+				"Ціна"
+			],
+			"Price colour": [
+				"Колір ціни"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Лише справжні оцінки, показані за згоди гостей і від 5 оцінок."
+			],
+			"Reviews": [
+				"Відгуки"
+			],
+			"Right (left on right-to-left sites)": [
+				"Праворуч (ліворуч на сайтах справа наліво)"
+			],
+			"Round": [
+				"Кругла"
+			],
+			"Search the menu": [
+				"Пошук у меню"
+			],
+			"Serif": [
+				"Із засічками"
+			],
+			"Shadow": [
+				"Тінь"
+			],
+			"Show": [
+				"Показати"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"З'являється, коли ви впишете посилання на магазини на сторінці «Вигляд» цього плагіна."
+			],
+			"Side": [
+				"Бік"
+			],
+			"Solid": [
+				"Суцільна"
+			],
+			"Space between cards": [
+				"Відстань між картками"
+			],
+			"Square": [
+				"Квадратна"
+			],
+			"Start": [
+				"Початок"
+			],
+			"Text in the search box": [
+				"Текст у полі пошуку"
+			],
+			"Text size": [
+				"Розмір тексту"
+			],
+			"Text weight": [
+				"Товщина тексту"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Страви з позначкою «Популярне» або «Рекомендоване»."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Страви, які ви позначили в bitevio як «Рекомендовані»."
+			],
+			"The guest's basket, following them down the page.": [
+				"Кошик гостя, що супроводжує його сторінкою."
+			],
+			"Theme default": [
+				"Типово з теми"
+			],
+			"Tiles": [
+				"Плитки"
+			],
+			"While the basket is empty": [
+				"Поки кошик порожній"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Ваша пропозиція дня зі зворотним відліком. Прихована, коли пропозиції немає."
+			]
+		}
+	}
+}

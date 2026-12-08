@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "da_DK",
+				"plural-forms": "nplurals=2; plural=(n != 1);"
+			},
+			"Add to order": [
+				"Læg i bestillingen"
+			],
+			"Alignment": [
+				"Justering"
+			],
+			"Allergens and nutrition": [
+				"Allergener og næring"
+			],
+			"As set in bitevio Ordering": [
+				"Som indstillet i bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Som indstillet i bitevio Ordering > Menuvisning"
+			],
+			"Automatic (on for your menu page)": [
+				"Automatisk (til for din menukortside)"
+			],
+			"Banner": [
+				"Banner"
+			],
+			"Black": [
+				"Sort"
+			],
+			"Book a table": [
+				"Book et bord"
+			],
+			"Button": [
+				"Knap"
+			],
+			"Button text": [
+				"Knaptekst"
+			],
+			"Categories": [
+				"Kategorier"
+			],
+			"Category layout": [
+				"Kategorilayout"
+			],
+			"Centre": [
+				"Midte"
+			],
+			"Charcoal": [
+				"Koksgrå"
+			],
+			"Choose a dish": [
+				"Vælg en ret"
+			],
+			"Choose your restaurant": [
+				"Vælg din restaurant"
+			],
+			"Colour": [
+				"Farve"
+			],
+			"Columns on wide screens": [
+				"Kolonner på brede skærme"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Forbind din restaurant først: bitevio Ordering i adminmenuen."
+			],
+			"Dark brown": [
+				"Mørkebrun"
+			],
+			"Dark grey": [
+				"Mørkegrå"
+			],
+			"Dish": [
+				"Ret"
+			],
+			"Dishes": [
+				"Retter"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Kant til kant over hele skærmen. I Elementor, brug en sektion i fuld bredde."
+			],
+			"Font": [
+				"Skrifttype"
+			],
+			"Forest green": [
+				"Skovgrøn"
+			],
+			"Full width": [
+				"Fuld bredde"
+			],
+			"Gift cards": [
+				"Gavekort"
+			],
+			"Grid": [
+				"Gitter"
+			],
+			"Guest links": [
+				"Links til gæster"
+			],
+			"Large": [
+				"Store"
+			],
+			"Layout": [
+				"Layout"
+			],
+			"Left": [
+				"Venstre"
+			],
+			"List": [
+				"Liste"
+			],
+			"Medium": [
+				"Mellem"
+			],
+			"Most popular dishes (photo cards)": [
+				"Mest populære retter (fotokort)"
+			],
+			"No photos": [
+				"Ingen fotos"
+			],
+			"None ticked = all categories.": [
+				"Intet markeret = alle kategorier."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Intet markeret = alle retter i de valgte kategorier."
+			],
+			"Ocean blue": [
+				"Havblå"
+			],
+			"Off": [
+				"Fra"
+			],
+			"Offer banner": [
+				"Tilbudsbanner"
+			],
+			"On": [
+				"Til"
+			],
+			"One long list (old)": [
+				"Én lang liste (gammel)"
+			],
+			"Only the open/closed badge": [
+				"Kun mærket åbent/lukket"
+			],
+			"Opening hours": [
+				"Åbningstider"
+			],
+			"Opens at": [
+				"Åbner ved"
+			],
+			"Order now": [
+				"Bestil nu"
+			],
+			"Order online": [
+				"Bestil online"
+			],
+			"Photo above the text": [
+				"Foto over teksten"
+			],
+			"Photo beside the text": [
+				"Foto ved siden af teksten"
+			],
+			"Photo size": [
+				"Fotostørrelse"
+			],
+			"Plum": [
+				"Blomme"
+			],
+			"Right": [
+				"Højre"
+			],
+			"Roundness of corners": [
+				"Hjørnernes runding"
+			],
+			"Show category names": [
+				"Vis kategorinavne"
+			],
+			"Show descriptions": [
+				"Vis beskrivelser"
+			],
+			"Show photos": [
+				"Vis fotos"
+			],
+			"Show the order button": [
+				"Vis bestillingsknappen"
+			],
+			"Show the title": [
+				"Vis titlen"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Viser et tilbud, der er slået til lige nu (lavet i dit bitevio-dashboard under Tilbud). Er intet tilbud slået til, ser de besøgende intet."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Viser de retter, der er valgt i bitevio > Menukort på dit websted, eller dem, der er markeret som Populær."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Viser dit stempelkort, når det er slået til i dit bitevio-dashboard. Gæsternes stjernebedømmelser vises aldrig her: gæsterne har fået at vide, at kun du ser dem."
+			],
+			"Small": [
+				"Små"
+			],
+			"Stamp card": [
+				"Stempelkort"
+			],
+			"Style": [
+				"Stil"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Faner: retterne skifter på stedet (ny)"
+			],
+			"Teal": [
+				"Blågrøn"
+			],
+			"Text": [
+				"Tekst"
+			],
+			"Text colour": [
+				"Tekstfarve"
+			],
+			"The first one that is on": [
+				"Det første, der er slået til"
+			],
+			"The second one": [
+				"Det andet"
+			],
+			"The theme's font": [
+				"Temaets skrifttype"
+			],
+			"The third one": [
+				"Det tredje"
+			],
+			"Tomato red": [
+				"Tomatrød"
+			],
+			"Which offer": [
+				"Hvilket tilbud"
+			],
+			"Whole menu": [
+				"Hele menukortet"
+			],
+			"bitevio font (Poppins)": [
+				"bitevio-skrifttype (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Et klik filtrerer Kategoriprodukter på samme side eller åbner menuen ved den kategori."
+			],
+			"A search box for your menu.": [
+				"Et søgefelt til din menu."
+			],
+			"Allergens": [
+				"Allergener"
+			],
+			"App download buttons": [
+				"Downloadknapper til appen"
+			],
+			"Bold": [
+				"Fed"
+			],
+			"Border colour": [
+				"Kantfarve"
+			],
+			"Border style": [
+				"Kantstil"
+			],
+			"Border width": [
+				"Kantbredde"
+			],
+			"Button colour": [
+				"Knapfarve"
+			],
+			"Button text colour": [
+				"Knaptekstfarve"
+			],
+			"Card background": [
+				"Kortbaggrund"
+			],
+			"Category list": [
+				"Kategoriliste"
+			],
+			"Category products": [
+				"Kategoriprodukter"
+			],
+			"Chips": [
+				"Etiketter"
+			],
+			"Columns on a computer": [
+				"Kolonner på computer"
+			],
+			"Columns on a phone": [
+				"Kolonner på telefon"
+			],
+			"Columns on a tablet": [
+				"Kolonner på tablet"
+			],
+			"Dashed": [
+				"Stiplet"
+			],
+			"Deal of the day": [
+				"Dagens tilbud"
+			],
+			"Description": [
+				"Beskrivelse"
+			],
+			"Design": [
+				"Design"
+			],
+			"Dish search": [
+				"Retsøgning"
+			],
+			"Dish slider": [
+				"Retskyder"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Retter der glider til siden, med pile."
+			],
+			"Dotted": [
+				"Prikket"
+			],
+			"End": [
+				"Slut"
+			],
+			"Featured dishes": [
+				"Udvalgte retter"
+			],
+			"Floating cart": [
+				"Svævende kurv"
+			],
+			"Heading": [
+				"Overskrift"
+			],
+			"Hide": [
+				"Skjul"
+			],
+			"How many dishes": [
+				"Hvor mange retter"
+			],
+			"Left (right on right-to-left sites)": [
+				"Venstre (højre på sider fra højre mod venstre)"
+			],
+			"Look": [
+				"Udseende"
+			],
+			"None": [
+				"Ingen"
+			],
+			"Normal": [
+				"Normal"
+			],
+			"On click": [
+				"Ved klik"
+			],
+			"Open now badge": [
+				"Mærke \"Åbent nu\""
+			],
+			"Open or closed, always up to date.": [
+				"Åbent eller lukket, altid opdateret."
+			],
+			"Open the bitevio ordering page": [
+				"Åbn bitevios bestillingsside"
+			],
+			"Open the order popup with this dish": [
+				"Åbn bestillingsvinduet med denne ret"
+			],
+			"Open this dish in the main menu": [
+				"Åbn denne ret i hovedmenuen"
+			],
+			"Order": [
+				"Bestil"
+			],
+			"Phone and computer font": [
+				"Telefonens og computerens skrift"
+			],
+			"Photo": [
+				"Foto"
+			],
+			"Photo shape": [
+				"Fotoform"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Vælg en eller flere kategorier, eller \"Populære\", og vis deres retter."
+			],
+			"Popular": [
+				"Populære"
+			],
+			"Price": [
+				"Pris"
+			],
+			"Price colour": [
+				"Prisfarve"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Kun ægte bedømmelser, vist når gæsterne har sagt ja og fra 5 bedømmelser."
+			],
+			"Reviews": [
+				"Anmeldelser"
+			],
+			"Right (left on right-to-left sites)": [
+				"Højre (venstre på sider fra højre mod venstre)"
+			],
+			"Round": [
+				"Rund"
+			],
+			"Search the menu": [
+				"Søg i menuen"
+			],
+			"Serif": [
+				"Serif"
+			],
+			"Shadow": [
+				"Skygge"
+			],
+			"Show": [
+				"Vis"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Vises, når du har skrevet butikslinks på siden \"Udseende\" i dette plugin."
+			],
+			"Side": [
+				"Side"
+			],
+			"Solid": [
+				"Fuld"
+			],
+			"Space between cards": [
+				"Afstand mellem kort"
+			],
+			"Square": [
+				"Kvadratisk"
+			],
+			"Start": [
+				"Start"
+			],
+			"Text in the search box": [
+				"Tekst i søgefeltet"
+			],
+			"Text size": [
+				"Tekststørrelse"
+			],
+			"Text weight": [
+				"Teksttykkelse"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Retterne mærket \"Populær\" eller \"Udvalgt\"."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Retterne, du har mærket som \"Udvalgt\" i bitevio."
+			],
+			"The guest's basket, following them down the page.": [
+				"Gæstens kurv, der følger med ned ad siden."
+			],
+			"Theme default": [
+				"Temaets standard"
+			],
+			"Tiles": [
+				"Fliser"
+			],
+			"While the basket is empty": [
+				"Mens kurven er tom"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Dit dagens tilbud med nedtælling. Skjult, når intet tilbud kører."
+			]
+		}
+	}
+}

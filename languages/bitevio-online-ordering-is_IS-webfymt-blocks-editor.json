@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "is_IS",
+				"plural-forms": "nplurals=2; plural=(n % 10 != 1 || n % 100 == 11);"
+			},
+			"Add to order": [
+				"Bæta við pöntun"
+			],
+			"Alignment": [
+				"Jöfnun"
+			],
+			"Allergens and nutrition": [
+				"Ofnæmisvaldar og næring"
+			],
+			"As set in bitevio Ordering": [
+				"Eins og stillt er í bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Eins og stillt er í bitevio Ordering > Birting matseðils"
+			],
+			"Automatic (on for your menu page)": [
+				"Sjálfvirkt (kveikt fyrir matseðilssíðuna)"
+			],
+			"Banner": [
+				"Borði"
+			],
+			"Black": [
+				"Svartur"
+			],
+			"Book a table": [
+				"Panta borð"
+			],
+			"Button": [
+				"Hnappur"
+			],
+			"Button text": [
+				"Texti á hnappi"
+			],
+			"Categories": [
+				"Flokkar"
+			],
+			"Category layout": [
+				"Uppsetning flokka"
+			],
+			"Centre": [
+				"Miðja"
+			],
+			"Charcoal": [
+				"Kolagrár"
+			],
+			"Choose a dish": [
+				"Veldu rétt"
+			],
+			"Choose your restaurant": [
+				"Veldu veitingastað"
+			],
+			"Colour": [
+				"Litur"
+			],
+			"Columns on wide screens": [
+				"Dálkar á breiðum skjám"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Tengdu veitingastaðinn fyrst: bitevio Ordering í stjórnunarvalmyndinni."
+			],
+			"Dark brown": [
+				"Dökkbrúnn"
+			],
+			"Dark grey": [
+				"Dökkgrár"
+			],
+			"Dish": [
+				"Réttur"
+			],
+			"Dishes": [
+				"Réttir"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Brún í brún yfir allan skjáinn. Í Elementor skaltu nota hluta í fullri breidd."
+			],
+			"Font": [
+				"Letur"
+			],
+			"Forest green": [
+				"Skógargrænn"
+			],
+			"Full width": [
+				"Full breidd"
+			],
+			"Gift cards": [
+				"Gjafakort"
+			],
+			"Grid": [
+				"Reitir"
+			],
+			"Guest links": [
+				"Hlekkir fyrir gesti"
+			],
+			"Large": [
+				"Stórar"
+			],
+			"Layout": [
+				"Uppsetning"
+			],
+			"Left": [
+				"Vinstri"
+			],
+			"List": [
+				"Listi"
+			],
+			"Medium": [
+				"Miðlungs"
+			],
+			"Most popular dishes (photo cards)": [
+				"Vinsælustu réttirnir (myndaspjöld)"
+			],
+			"No photos": [
+				"Engar myndir"
+			],
+			"None ticked = all categories.": [
+				"Ekkert merkt = allir flokkar."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Ekkert merkt = allir réttir í völdum flokkum."
+			],
+			"Ocean blue": [
+				"Sjávarblár"
+			],
+			"Off": [
+				"Slökkt"
+			],
+			"Offer banner": [
+				"Tilboðsborði"
+			],
+			"On": [
+				"Kveikt"
+			],
+			"One long list (old)": [
+				"Einn langur listi (gamalt)"
+			],
+			"Only the open/closed badge": [
+				"Aðeins merkið opið/lokað"
+			],
+			"Opening hours": [
+				"Opnunartímar"
+			],
+			"Opens at": [
+				"Opnast við"
+			],
+			"Order now": [
+				"Panta núna"
+			],
+			"Order online": [
+				"Panta á netinu"
+			],
+			"Photo above the text": [
+				"Mynd fyrir ofan textann"
+			],
+			"Photo beside the text": [
+				"Mynd við hlið textans"
+			],
+			"Photo size": [
+				"Stærð mynda"
+			],
+			"Plum": [
+				"Plómulitur"
+			],
+			"Right": [
+				"Hægri"
+			],
+			"Roundness of corners": [
+				"Rúnun horna"
+			],
+			"Show category names": [
+				"Sýna heiti flokka"
+			],
+			"Show descriptions": [
+				"Sýna lýsingar"
+			],
+			"Show photos": [
+				"Sýna myndir"
+			],
+			"Show the order button": [
+				"Sýna pöntunarhnappinn"
+			],
+			"Show the title": [
+				"Sýna titilinn"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Sýnir tilboð sem er virkt núna (búið til í bitevio-stjórnborðinu undir Tilboð). Ef ekkert tilboð er virkt sjá gestir ekkert."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Sýnir réttina sem eru valdir í bitevio > Matseðill á vefnum, eða þá sem eru merktir Vinsælt."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Sýnir stimpilkortið þegar kveikt er á því í bitevio-stjórnborðinu. Stjörnueinkunnir gesta birtast aldrei hér: gestum var sagt að aðeins þú sæir þær."
+			],
+			"Small": [
+				"Litlar"
+			],
+			"Stamp card": [
+				"Stimpilkort"
+			],
+			"Style": [
+				"Stíll"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Flipar: réttirnir skipta um á staðnum (nýtt)"
+			],
+			"Teal": [
+				"Blágrænn"
+			],
+			"Text": [
+				"Texti"
+			],
+			"Text colour": [
+				"Litur texta"
+			],
+			"The first one that is on": [
+				"Það fyrsta sem er virkt"
+			],
+			"The second one": [
+				"Annað"
+			],
+			"The theme's font": [
+				"Letur þemans"
+			],
+			"The third one": [
+				"Þriðja"
+			],
+			"Tomato red": [
+				"Tómatrauður"
+			],
+			"Which offer": [
+				"Hvaða tilboð"
+			],
+			"Whole menu": [
+				"Allur matseðillinn"
+			],
+			"bitevio font (Poppins)": [
+				"bitevio-letur (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Smellur síar Vörur flokks á sömu síðu eða opnar matseðilinn við þann flokk."
+			],
+			"A search box for your menu.": [
+				"Leitarreitur fyrir matseðilinn þinn."
+			],
+			"Allergens": [
+				"Ofnæmisvaldar"
+			],
+			"App download buttons": [
+				"Hnappar til að sækja appið"
+			],
+			"Bold": [
+				"Feitletrað"
+			],
+			"Border colour": [
+				"Litur ramma"
+			],
+			"Border style": [
+				"Stíll ramma"
+			],
+			"Border width": [
+				"Breidd ramma"
+			],
+			"Button colour": [
+				"Litur hnapps"
+			],
+			"Button text colour": [
+				"Textalitur hnapps"
+			],
+			"Card background": [
+				"Bakgrunnur korts"
+			],
+			"Category list": [
+				"Flokkalisti"
+			],
+			"Category products": [
+				"Vörur flokks"
+			],
+			"Chips": [
+				"Merki"
+			],
+			"Columns on a computer": [
+				"Dálkar í tölvu"
+			],
+			"Columns on a phone": [
+				"Dálkar í síma"
+			],
+			"Columns on a tablet": [
+				"Dálkar í spjaldtölvu"
+			],
+			"Dashed": [
+				"Strikað"
+			],
+			"Deal of the day": [
+				"Tilboð dagsins"
+			],
+			"Description": [
+				"Lýsing"
+			],
+			"Design": [
+				"Útlit"
+			],
+			"Dish search": [
+				"Réttaleit"
+			],
+			"Dish slider": [
+				"Réttarenna"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Réttir sem renna til hliðar, með örvum."
+			],
+			"Dotted": [
+				"Punktað"
+			],
+			"End": [
+				"Endir"
+			],
+			"Featured dishes": [
+				"Valdir réttir"
+			],
+			"Floating cart": [
+				"Fljótandi karfa"
+			],
+			"Heading": [
+				"Fyrirsögn"
+			],
+			"Hide": [
+				"Fela"
+			],
+			"How many dishes": [
+				"Hve margir réttir"
+			],
+			"Left (right on right-to-left sites)": [
+				"Vinstri (hægri á síðum frá hægri til vinstri)"
+			],
+			"Look": [
+				"Útlit"
+			],
+			"None": [
+				"Ekkert"
+			],
+			"Normal": [
+				"Venjulegt"
+			],
+			"On click": [
+				"Við smell"
+			],
+			"Open now badge": [
+				"Merki „Opið núna“"
+			],
+			"Open or closed, always up to date.": [
+				"Opið eða lokað, alltaf uppfært."
+			],
+			"Open the bitevio ordering page": [
+				"Opna pöntunarsíðu bitevio"
+			],
+			"Open the order popup with this dish": [
+				"Opna pöntunargluggann með þessum rétti"
+			],
+			"Open this dish in the main menu": [
+				"Opna þennan rétt í aðalmatseðlinum"
+			],
+			"Order": [
+				"Panta"
+			],
+			"Phone and computer font": [
+				"Letur síma og tölvu"
+			],
+			"Photo": [
+				"Mynd"
+			],
+			"Photo shape": [
+				"Lögun myndar"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Veldu einn eða fleiri flokka, eða „Vinsælt“, og sýndu rétti þeirra."
+			],
+			"Popular": [
+				"Vinsælt"
+			],
+			"Price": [
+				"Verð"
+			],
+			"Price colour": [
+				"Litur verðs"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Aðeins raunverulegar einkunnir, sýndar þegar gestir samþykktu og frá 5 einkunnum."
+			],
+			"Reviews": [
+				"Umsagnir"
+			],
+			"Right (left on right-to-left sites)": [
+				"Hægri (vinstri á síðum frá hægri til vinstri)"
+			],
+			"Round": [
+				"Kringlótt"
+			],
+			"Search the menu": [
+				"Leita í matseðlinum"
+			],
+			"Serif": [
+				"Með þverstrikum"
+			],
+			"Shadow": [
+				"Skuggi"
+			],
+			"Show": [
+				"Sýna"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Birtist þegar þú hefur skrifað tengla verslananna á síðuna „Útlit“ í þessari viðbót."
+			],
+			"Side": [
+				"Hlið"
+			],
+			"Solid": [
+				"Heilt"
+			],
+			"Space between cards": [
+				"Bil milli korta"
+			],
+			"Square": [
+				"Ferningur"
+			],
+			"Start": [
+				"Upphaf"
+			],
+			"Text in the search box": [
+				"Texti í leitarreitnum"
+			],
+			"Text size": [
+				"Textastærð"
+			],
+			"Text weight": [
+				"Þykkt texta"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Réttirnir merktir „Vinsælt“ eða „Valið“."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Réttirnir sem þú merktir „Valið“ í bitevio."
+			],
+			"The guest's basket, following them down the page.": [
+				"Karfa gestsins sem fylgir niður síðuna."
+			],
+			"Theme default": [
+				"Sjálfgefið þema"
+			],
+			"Tiles": [
+				"Reitir"
+			],
+			"While the basket is empty": [
+				"Á meðan karfan er tóm"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Tilboð dagsins með niðurtalningu. Falið þegar ekkert tilboð er í gangi."
+			]
+		}
+	}
+}

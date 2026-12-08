@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "ga",
+				"plural-forms": "nplurals=5; plural=(n == 1) ? 0 : ((n == 2) ? 1 : ((n >= 3 && n <= 6) ? 2 : ((n >= 7 && n <= 10) ? 3 : 4)));"
+			},
+			"Add to order": [
+				"Cuir leis an ordú"
+			],
+			"Alignment": [
+				"Ailíniú"
+			],
+			"Allergens and nutrition": [
+				"Ailléirginí agus cothú"
+			],
+			"As set in bitevio Ordering": [
+				"Mar atá socraithe in bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Mar atá socraithe in bitevio Ordering > Taispeáint an bhiachláir"
+			],
+			"Automatic (on for your menu page)": [
+				"Uathoibríoch (air do leathanach an bhiachláir)"
+			],
+			"Banner": [
+				"Meirge"
+			],
+			"Black": [
+				"Dubh"
+			],
+			"Book a table": [
+				"Cuir bord in áirithe"
+			],
+			"Button": [
+				"Cnaipe"
+			],
+			"Button text": [
+				"Téacs an chnaipe"
+			],
+			"Categories": [
+				"Catagóirí"
+			],
+			"Category layout": [
+				"Leagan amach na gcatagóirí"
+			],
+			"Centre": [
+				"Lár"
+			],
+			"Charcoal": [
+				"Gualliath"
+			],
+			"Choose a dish": [
+				"Roghnaigh mias"
+			],
+			"Choose your restaurant": [
+				"Roghnaigh do bhialann"
+			],
+			"Colour": [
+				"Dath"
+			],
+			"Columns on wide screens": [
+				"Colúin ar scáileáin leathana"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Ceangail do bhialann ar dtús: bitevio Ordering sa roghchlár riaracháin."
+			],
+			"Dark brown": [
+				"Donn dorcha"
+			],
+			"Dark grey": [
+				"Liath dorcha"
+			],
+			"Dish": [
+				"Mias"
+			],
+			"Dishes": [
+				"Miasa"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Ó imeall go himeall trasna an scáileáin ar fad. In Elementor, úsáid rannán leithead iomlán."
+			],
+			"Font": [
+				"Cló"
+			],
+			"Forest green": [
+				"Glas foraoise"
+			],
+			"Full width": [
+				"Leithead iomlán"
+			],
+			"Gift cards": [
+				"Cártaí bronntanais"
+			],
+			"Grid": [
+				"Greille"
+			],
+			"Guest links": [
+				"Naisc d'aíonna"
+			],
+			"Large": [
+				"Mór"
+			],
+			"Layout": [
+				"Leagan amach"
+			],
+			"Left": [
+				"Clé"
+			],
+			"List": [
+				"Liosta"
+			],
+			"Medium": [
+				"Meánach"
+			],
+			"Most popular dishes (photo cards)": [
+				"Na miasa is mó éileamh (cártaí grianghraf)"
+			],
+			"No photos": [
+				"Gan grianghraif"
+			],
+			"None ticked = all categories.": [
+				"Dada ticeáilte = gach catagóir."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Dada ticeáilte = gach mias sna catagóirí roghnaithe."
+			],
+			"Ocean blue": [
+				"Gorm aigéin"
+			],
+			"Off": [
+				"As"
+			],
+			"Offer banner": [
+				"Meirge tairisceana"
+			],
+			"On": [
+				"Air"
+			],
+			"One long list (old)": [
+				"Liosta fada amháin (sean)"
+			],
+			"Only the open/closed badge": [
+				"An suaitheantas ar oscailt/dúnta amháin"
+			],
+			"Opening hours": [
+				"Uaireanta oscailte"
+			],
+			"Opens at": [
+				"Osclaíonn ag"
+			],
+			"Order now": [
+				"Ordaigh anois"
+			],
+			"Order online": [
+				"Ordaigh ar líne"
+			],
+			"Photo above the text": [
+				"Grianghraf os cionn an téacs"
+			],
+			"Photo beside the text": [
+				"Grianghraf in aice leis an téacs"
+			],
+			"Photo size": [
+				"Méid na ngrianghraf"
+			],
+			"Plum": [
+				"Pluma"
+			],
+			"Right": [
+				"Deas"
+			],
+			"Roundness of corners": [
+				"Cruinneas na gcúinní"
+			],
+			"Show category names": [
+				"Taispeáin ainmneacha catagóire"
+			],
+			"Show descriptions": [
+				"Taispeáin cur síos"
+			],
+			"Show photos": [
+				"Taispeáin grianghraif"
+			],
+			"Show the order button": [
+				"Taispeáin an cnaipe ordaithe"
+			],
+			"Show the title": [
+				"Taispeáin an teideal"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Taispeánann sé tairiscint atá casta air anois (déanta i do dheais bitevio faoi Tairiscintí). Gan aon tairiscint casta air, ní fheiceann cuairteoirí aon rud."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Taispeánann sé na miasa a roghnaíodh in bitevio > Biachlár ar do shuíomh, nó na cinn marcáilte Móréilimh."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Taispeánann sé do chárta stampaí nuair atá sé casta air i do dheais bitevio. Ní thaispeántar rátálacha réalta aíonna anseo riamh: dúradh le haíonna nach bhfeiceann ach tusa iad."
+			],
+			"Small": [
+				"Beag"
+			],
+			"Stamp card": [
+				"Cárta stampaí"
+			],
+			"Style": [
+				"Stíl"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Cluaisíní: athraíonn na miasa san áit (nua)"
+			],
+			"Teal": [
+				"Glasghorm"
+			],
+			"Text": [
+				"Téacs"
+			],
+			"Text colour": [
+				"Dath an téacs"
+			],
+			"The first one that is on": [
+				"An chéad cheann atá casta air"
+			],
+			"The second one": [
+				"An dara ceann"
+			],
+			"The theme's font": [
+				"Cló an téama"
+			],
+			"The third one": [
+				"An tríú ceann"
+			],
+			"Tomato red": [
+				"Dearg trátaí"
+			],
+			"Which offer": [
+				"Cén tairiscint"
+			],
+			"Whole menu": [
+				"An biachlár ar fad"
+			],
+			"bitevio font (Poppins)": [
+				"Cló bitevio (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Scagann cliceáil na Táirgí catagóire ar an leathanach céanna, nó osclaíonn sé an biachlár ag an gcatagóir sin."
+			],
+			"A search box for your menu.": [
+				"Bosca cuardaigh do do bhiachlár."
+			],
+			"Allergens": [
+				"Ailléirginí"
+			],
+			"App download buttons": [
+				"Cnaipí íoslódála na haipe"
+			],
+			"Bold": [
+				"Trom"
+			],
+			"Border colour": [
+				"Dath na himlíne"
+			],
+			"Border style": [
+				"Stíl na himlíne"
+			],
+			"Border width": [
+				"Leithead na himlíne"
+			],
+			"Button colour": [
+				"Dath an chnaipe"
+			],
+			"Button text colour": [
+				"Dath téacs an chnaipe"
+			],
+			"Card background": [
+				"Cúlra an chárta"
+			],
+			"Category list": [
+				"Liosta catagóirí"
+			],
+			"Category products": [
+				"Táirgí catagóire"
+			],
+			"Chips": [
+				"Lipéid"
+			],
+			"Columns on a computer": [
+				"Colúin ar ríomhaire"
+			],
+			"Columns on a phone": [
+				"Colúin ar fhón"
+			],
+			"Columns on a tablet": [
+				"Colúin ar thaibléad"
+			],
+			"Dashed": [
+				"Briste"
+			],
+			"Deal of the day": [
+				"Tairiscint an lae"
+			],
+			"Description": [
+				"Cur síos"
+			],
+			"Design": [
+				"Dearadh"
+			],
+			"Dish search": [
+				"Cuardach miasa"
+			],
+			"Dish slider": [
+				"Sleamhnán miasa"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Miasa a shleamhnaíonn i leataobh, le saigheada."
+			],
+			"Dotted": [
+				"Poncaithe"
+			],
+			"End": [
+				"Deireadh"
+			],
+			"Featured dishes": [
+				"Miasa roghnaithe"
+			],
+			"Floating cart": [
+				"Ciseán snámhach"
+			],
+			"Heading": [
+				"Ceannteideal"
+			],
+			"Hide": [
+				"Folaigh"
+			],
+			"How many dishes": [
+				"Cé mhéad mias"
+			],
+			"Left (right on right-to-left sites)": [
+				"Clé (deas ar shuíomhanna ó dheis go clé)"
+			],
+			"Look": [
+				"Cuma"
+			],
+			"None": [
+				"Dada"
+			],
+			"Normal": [
+				"Gnáth"
+			],
+			"On click": [
+				"Ar chliceáil"
+			],
+			"Open now badge": [
+				"Suaitheantas \"Ar oscailt anois\""
+			],
+			"Open or closed, always up to date.": [
+				"Ar oscailt nó dúnta, i gcónaí cothrom le dáta."
+			],
+			"Open the bitevio ordering page": [
+				"Oscail leathanach ordaithe bitevio"
+			],
+			"Open the order popup with this dish": [
+				"Oscail fuinneog an ordaithe leis an mias seo"
+			],
+			"Open this dish in the main menu": [
+				"Oscail an mias seo sa phríomhbhiachlár"
+			],
+			"Order": [
+				"Ordaigh"
+			],
+			"Phone and computer font": [
+				"Cló an fhóin agus an ríomhaire"
+			],
+			"Photo": [
+				"Grianghraf"
+			],
+			"Photo shape": [
+				"Cruth an ghrianghraf"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Roghnaigh catagóir amháin nó níos mó, nó \"Coitianta\", agus taispeáin a miasa."
+			],
+			"Popular": [
+				"Coitianta"
+			],
+			"Price": [
+				"Praghas"
+			],
+			"Price colour": [
+				"Dath an phraghais"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Rátálacha fíora amháin, taispeánta nuair a d'aontaigh aíonna agus ó 5 rátáil."
+			],
+			"Reviews": [
+				"Léirmheasanna"
+			],
+			"Right (left on right-to-left sites)": [
+				"Deas (clé ar shuíomhanna ó dheis go clé)"
+			],
+			"Round": [
+				"Cruinn"
+			],
+			"Search the menu": [
+				"Cuardaigh an biachlár"
+			],
+			"Serif": [
+				"Searifeach"
+			],
+			"Shadow": [
+				"Scáth"
+			],
+			"Show": [
+				"Taispeáin"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Taispeántar é nuair a scríobh tú naisc na siopaí ar an leathanach \"Cuma\" den bhreiseán seo."
+			],
+			"Side": [
+				"Taobh"
+			],
+			"Solid": [
+				"Soladach"
+			],
+			"Space between cards": [
+				"Spás idir cártaí"
+			],
+			"Square": [
+				"Cearnach"
+			],
+			"Start": [
+				"Tús"
+			],
+			"Text in the search box": [
+				"Téacs sa bhosca cuardaigh"
+			],
+			"Text size": [
+				"Méid an téacs"
+			],
+			"Text weight": [
+				"Tiús an téacs"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Na miasa le lipéad \"Coitianta\" nó \"Roghnaithe\"."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Na miasa a mharcáil tú mar \"Roghnaithe\" in bitevio."
+			],
+			"The guest's basket, following them down the page.": [
+				"Ciseán an aoi, a leanann é síos an leathanach."
+			],
+			"Theme default": [
+				"Réamhshocrú an téama"
+			],
+			"Tiles": [
+				"Tíleanna"
+			],
+			"While the basket is empty": [
+				"Fad atá an ciseán folamh"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Do thairiscint an lae le comhaireamh síos. Folaithe nuair nach bhfuil tairiscint ar siúl."
+			]
+		}
+	}
+}

@@ -1,0 +1,154 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "webfymt/hours",
+	"category": "widgets",
+	"textdomain": "bitevio-online-ordering",
+	"editorScript": "webfymt-blocks-editor",
+	"editorStyle": "webfymt-editor",
+	"title": "Opening hours",
+	"description": "Your opening hours for online orders, with \"open now\" or when you open next.",
+	"icon": "clock",
+	"keywords": [
+		"webfymt",
+		"bitevio",
+		"hours",
+		"open"
+	],
+	"attributes": {
+		"title": {
+			"type": "boolean",
+			"default": true
+		},
+		"color": {
+			"type": "string",
+			"default": ""
+		},
+		"text_color": {
+			"type": "string",
+			"default": ""
+		},
+		"radius": {
+			"type": "string",
+			"default": ""
+		},
+		"font": {
+			"type": "string",
+			"default": ""
+		},
+		"photo_size": {
+			"type": "string",
+			"default": ""
+		},
+		"badge": {
+			"type": "boolean",
+			"default": false
+		},
+		"fullWidth": {
+			"type": "boolean"
+		},
+		"cols_desktop": {
+			"type": "string",
+			"default": ""
+		},
+		"cols_tablet": {
+			"type": "string",
+			"default": ""
+		},
+		"cols_phone": {
+			"type": "string",
+			"default": ""
+		},
+		"gap": {
+			"type": "string",
+			"default": ""
+		},
+		"card_bg": {
+			"type": "string",
+			"default": ""
+		},
+		"ink": {
+			"type": "string",
+			"default": ""
+		},
+		"price_color": {
+			"type": "string",
+			"default": ""
+		},
+		"button_color": {
+			"type": "string",
+			"default": ""
+		},
+		"button_text_color": {
+			"type": "string",
+			"default": ""
+		},
+		"button_label": {
+			"type": "string",
+			"default": ""
+		},
+		"border_width": {
+			"type": "string",
+			"default": ""
+		},
+		"border_style": {
+			"type": "string",
+			"default": ""
+		},
+		"border_color": {
+			"type": "string",
+			"default": ""
+		},
+		"shadow": {
+			"type": "string",
+			"default": ""
+		},
+		"font_family": {
+			"type": "string",
+			"default": ""
+		},
+		"font_size": {
+			"type": "string",
+			"default": ""
+		},
+		"font_weight": {
+			"type": "string",
+			"default": ""
+		},
+		"image_shape": {
+			"type": "string",
+			"default": ""
+		},
+		"show_photo": {
+			"type": "string",
+			"default": ""
+		},
+		"show_description": {
+			"type": "string",
+			"default": ""
+		},
+		"show_price": {
+			"type": "string",
+			"default": ""
+		},
+		"show_button": {
+			"type": "string",
+			"default": ""
+		},
+		"show_allergens": {
+			"type": "string",
+			"default": ""
+		},
+		"click": {
+			"type": "string",
+			"default": ""
+		}
+	},
+	"supports": {
+		"html": false,
+		"align": [
+			"wide",
+			"full"
+		]
+	}
+}

@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "cs_CZ",
+				"plural-forms": "nplurals=3; plural=(n == 1) ? 0 : ((n >= 2 && n <= 4) ? 1 : 2);"
+			},
+			"Add to order": [
+				"Přidat do objednávky"
+			],
+			"Alignment": [
+				"Zarovnání"
+			],
+			"Allergens and nutrition": [
+				"Alergeny a výživa"
+			],
+			"As set in bitevio Ordering": [
+				"Podle nastavení bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Podle nastavení bitevio Ordering > Zobrazení menu"
+			],
+			"Automatic (on for your menu page)": [
+				"Automaticky (zapnuto pro stránku s menu)"
+			],
+			"Banner": [
+				"Banner"
+			],
+			"Black": [
+				"Černá"
+			],
+			"Book a table": [
+				"Rezervovat stůl"
+			],
+			"Button": [
+				"Tlačítko"
+			],
+			"Button text": [
+				"Text tlačítka"
+			],
+			"Categories": [
+				"Kategorie"
+			],
+			"Category layout": [
+				"Rozvržení kategorií"
+			],
+			"Centre": [
+				"Na střed"
+			],
+			"Charcoal": [
+				"Antracitová"
+			],
+			"Choose a dish": [
+				"Vyberte jídlo"
+			],
+			"Choose your restaurant": [
+				"Vyberte restauraci"
+			],
+			"Colour": [
+				"Barva"
+			],
+			"Columns on wide screens": [
+				"Sloupce na širokých obrazovkách"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Nejprve propojte restauraci: bitevio Ordering v menu administrace."
+			],
+			"Dark brown": [
+				"Tmavě hnědá"
+			],
+			"Dark grey": [
+				"Tmavě šedá"
+			],
+			"Dish": [
+				"Jídlo"
+			],
+			"Dishes": [
+				"Jídla"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Od okraje k okraji přes celou obrazovku. V Elementoru použijte sekci na celou šířku."
+			],
+			"Font": [
+				"Písmo"
+			],
+			"Forest green": [
+				"Lesní zelená"
+			],
+			"Full width": [
+				"Celá šířka"
+			],
+			"Gift cards": [
+				"Dárkové poukazy"
+			],
+			"Grid": [
+				"Mřížka"
+			],
+			"Guest links": [
+				"Odkazy pro hosty"
+			],
+			"Large": [
+				"Velké"
+			],
+			"Layout": [
+				"Rozvržení"
+			],
+			"Left": [
+				"Vlevo"
+			],
+			"List": [
+				"Seznam"
+			],
+			"Medium": [
+				"Střední"
+			],
+			"Most popular dishes (photo cards)": [
+				"Nejoblíbenější jídla (karty s fotkou)"
+			],
+			"No photos": [
+				"Bez fotek"
+			],
+			"None ticked = all categories.": [
+				"Nic nezaškrtnuto = všechny kategorie."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Nic nezaškrtnuto = všechna jídla ve vybraných kategoriích."
+			],
+			"Ocean blue": [
+				"Oceánská modrá"
+			],
+			"Off": [
+				"Vypnuto"
+			],
+			"Offer banner": [
+				"Banner nabídky"
+			],
+			"On": [
+				"Zapnuto"
+			],
+			"One long list (old)": [
+				"Jeden dlouhý seznam (staré)"
+			],
+			"Only the open/closed badge": [
+				"Jen štítek otevřeno/zavřeno"
+			],
+			"Opening hours": [
+				"Otevírací doba"
+			],
+			"Opens at": [
+				"Otevře se u"
+			],
+			"Order now": [
+				"Objednat teď"
+			],
+			"Order online": [
+				"Objednat online"
+			],
+			"Photo above the text": [
+				"Fotka nad textem"
+			],
+			"Photo beside the text": [
+				"Fotka vedle textu"
+			],
+			"Photo size": [
+				"Velikost fotek"
+			],
+			"Plum": [
+				"Švestková"
+			],
+			"Right": [
+				"Vpravo"
+			],
+			"Roundness of corners": [
+				"Zaoblení rohů"
+			],
+			"Show category names": [
+				"Zobrazit názvy kategorií"
+			],
+			"Show descriptions": [
+				"Zobrazit popisy"
+			],
+			"Show photos": [
+				"Zobrazit fotky"
+			],
+			"Show the order button": [
+				"Zobrazit objednávkové tlačítko"
+			],
+			"Show the title": [
+				"Zobrazit nadpis"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Ukazuje nabídku, která je právě zapnutá (vytvořenou v panelu bitevio v části Nabídky). Když není zapnutá žádná nabídka, návštěvníci nic nevidí."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Ukazuje jídla vybraná v bitevio > Menu na vašem webu, nebo ta označená jako Oblíbené."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Ukazuje vaši věrnostní kartu, když je zapnutá v panelu bitevio. Hvězdičková hodnocení hostů se zde nikdy neukazují: hosté vědí, že je vidíte jen vy."
+			],
+			"Small": [
+				"Malé"
+			],
+			"Stamp card": [
+				"Věrnostní karta"
+			],
+			"Style": [
+				"Styl"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Karty: jídla se mění na místě (nové)"
+			],
+			"Teal": [
+				"Modrozelená"
+			],
+			"Text": [
+				"Text"
+			],
+			"Text colour": [
+				"Barva textu"
+			],
+			"The first one that is on": [
+				"První zapnutá"
+			],
+			"The second one": [
+				"Druhá"
+			],
+			"The theme's font": [
+				"Písmo šablony"
+			],
+			"The third one": [
+				"Třetí"
+			],
+			"Tomato red": [
+				"Rajčatově červená"
+			],
+			"Which offer": [
+				"Která nabídka"
+			],
+			"Whole menu": [
+				"Celé menu"
+			],
+			"bitevio font (Poppins)": [
+				"Písmo bitevio (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Kliknutí vyfiltruje Produkty kategorie na stejné stránce, nebo otevře menu u této kategorie."
+			],
+			"A search box for your menu.": [
+				"Vyhledávací pole pro vaše menu."
+			],
+			"Allergens": [
+				"Alergeny"
+			],
+			"App download buttons": [
+				"Tlačítka pro stažení aplikace"
+			],
+			"Bold": [
+				"Tučné"
+			],
+			"Border colour": [
+				"Barva okraje"
+			],
+			"Border style": [
+				"Styl okraje"
+			],
+			"Border width": [
+				"Šířka okraje"
+			],
+			"Button colour": [
+				"Barva tlačítka"
+			],
+			"Button text colour": [
+				"Barva textu tlačítka"
+			],
+			"Card background": [
+				"Pozadí karty"
+			],
+			"Category list": [
+				"Seznam kategorií"
+			],
+			"Category products": [
+				"Produkty kategorie"
+			],
+			"Chips": [
+				"Štítky"
+			],
+			"Columns on a computer": [
+				"Sloupce na počítači"
+			],
+			"Columns on a phone": [
+				"Sloupce na telefonu"
+			],
+			"Columns on a tablet": [
+				"Sloupce na tabletu"
+			],
+			"Dashed": [
+				"Čárkovaný"
+			],
+			"Deal of the day": [
+				"Nabídka dne"
+			],
+			"Description": [
+				"Popis"
+			],
+			"Design": [
+				"Vzhled"
+			],
+			"Dish search": [
+				"Hledání jídel"
+			],
+			"Dish slider": [
+				"Posuvník jídel"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Jídla, která se posouvají do strany, se šipkami."
+			],
+			"Dotted": [
+				"Tečkovaný"
+			],
+			"End": [
+				"Konec"
+			],
+			"Featured dishes": [
+				"Doporučená jídla"
+			],
+			"Floating cart": [
+				"Plovoucí košík"
+			],
+			"Heading": [
+				"Nadpis"
+			],
+			"Hide": [
+				"Skrýt"
+			],
+			"How many dishes": [
+				"Kolik jídel"
+			],
+			"Left (right on right-to-left sites)": [
+				"Vlevo (vpravo na webech zprava doleva)"
+			],
+			"Look": [
+				"Vzhled"
+			],
+			"None": [
+				"Žádný"
+			],
+			"Normal": [
+				"Normální"
+			],
+			"On click": [
+				"Po kliknutí"
+			],
+			"Open now badge": [
+				"Štítek „Nyní otevřeno“"
+			],
+			"Open or closed, always up to date.": [
+				"Otevřeno, nebo zavřeno, vždy aktuální."
+			],
+			"Open the bitevio ordering page": [
+				"Otevřít objednávkovou stránku bitevio"
+			],
+			"Open the order popup with this dish": [
+				"Otevřít okno objednávky s tímto jídlem"
+			],
+			"Open this dish in the main menu": [
+				"Otevřít toto jídlo v hlavním menu"
+			],
+			"Order": [
+				"Objednat"
+			],
+			"Phone and computer font": [
+				"Písmo telefonu a počítače"
+			],
+			"Photo": [
+				"Fotka"
+			],
+			"Photo shape": [
+				"Tvar fotky"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Vyberte jednu nebo více kategorií, nebo „Oblíbené“, a zobrazte jejich jídla."
+			],
+			"Popular": [
+				"Oblíbené"
+			],
+			"Price": [
+				"Cena"
+			],
+			"Price colour": [
+				"Barva ceny"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Jen skutečná hodnocení, zobrazená po souhlasu hostů a od 5 hodnocení."
+			],
+			"Reviews": [
+				"Hodnocení"
+			],
+			"Right (left on right-to-left sites)": [
+				"Vpravo (vlevo na webech zprava doleva)"
+			],
+			"Round": [
+				"Kulatý"
+			],
+			"Search the menu": [
+				"Hledat v menu"
+			],
+			"Serif": [
+				"Patkové"
+			],
+			"Shadow": [
+				"Stín"
+			],
+			"Show": [
+				"Zobrazit"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Zobrazí se, když vyplníte odkazy na obchody na stránce „Vzhled“ tohoto pluginu."
+			],
+			"Side": [
+				"Strana"
+			],
+			"Solid": [
+				"Plný"
+			],
+			"Space between cards": [
+				"Mezera mezi kartami"
+			],
+			"Square": [
+				"Čtverec"
+			],
+			"Start": [
+				"Začátek"
+			],
+			"Text in the search box": [
+				"Text ve vyhledávacím poli"
+			],
+			"Text size": [
+				"Velikost textu"
+			],
+			"Text weight": [
+				"Tloušťka textu"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Jídla označená jako „Oblíbené“ nebo „Doporučené“."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Jídla, která jste v bitevio označili jako „Doporučené“."
+			],
+			"The guest's basket, following them down the page.": [
+				"Košík hosta, který ho provází po stránce."
+			],
+			"Theme default": [
+				"Výchozí podle šablony"
+			],
+			"Tiles": [
+				"Dlaždice"
+			],
+			"While the basket is empty": [
+				"Dokud je košík prázdný"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Vaše nabídka dne s odpočtem. Skrytá, když žádná nabídka neběží."
+			]
+		}
+	}
+}

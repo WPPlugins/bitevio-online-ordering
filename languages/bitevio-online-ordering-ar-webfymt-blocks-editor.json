@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "ar",
+				"plural-forms": "nplurals=6; plural=(n == 0) ? 0 : ((n == 1) ? 1 : ((n == 2) ? 2 : ((n % 100 >= 3 && n % 100 <= 10) ? 3 : ((n % 100 >= 11 && n % 100 <= 99) ? 4 : 5))));"
+			},
+			"Add to order": [
+				"أضيفوا إلى الطلب"
+			],
+			"Alignment": [
+				"المحاذاة"
+			],
+			"Allergens and nutrition": [
+				"مسببات الحساسية والقيم الغذائية"
+			],
+			"As set in bitevio Ordering": [
+				"كما في إعدادات bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"كما في إعدادات bitevio Ordering > عرض القائمة"
+			],
+			"Automatic (on for your menu page)": [
+				"تلقائي (مُشغّل لصفحة القائمة)"
+			],
+			"Banner": [
+				"اللافتة"
+			],
+			"Black": [
+				"أسود"
+			],
+			"Book a table": [
+				"احجزوا طاولة"
+			],
+			"Button": [
+				"الزر"
+			],
+			"Button text": [
+				"نص الزر"
+			],
+			"Categories": [
+				"الفئات"
+			],
+			"Category layout": [
+				"تخطيط الفئات"
+			],
+			"Centre": [
+				"وسط"
+			],
+			"Charcoal": [
+				"فحمي"
+			],
+			"Choose a dish": [
+				"اختاروا طبقًا"
+			],
+			"Choose your restaurant": [
+				"اختاروا مطعمكم"
+			],
+			"Colour": [
+				"اللون"
+			],
+			"Columns on wide screens": [
+				"الأعمدة في الشاشات العريضة"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"اربطوا مطعمكم أولًا: bitevio Ordering في قائمة الإدارة."
+			],
+			"Dark brown": [
+				"بني داكن"
+			],
+			"Dark grey": [
+				"رمادي داكن"
+			],
+			"Dish": [
+				"الطبق"
+			],
+			"Dishes": [
+				"الأطباق"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"من الحافة إلى الحافة على الشاشة كاملة. في Elementor استخدموا قسمًا بالعرض الكامل."
+			],
+			"Font": [
+				"الخط"
+			],
+			"Forest green": [
+				"أخضر غابة"
+			],
+			"Full width": [
+				"العرض الكامل"
+			],
+			"Gift cards": [
+				"بطاقات الهدايا"
+			],
+			"Grid": [
+				"شبكة"
+			],
+			"Guest links": [
+				"روابط للضيوف"
+			],
+			"Large": [
+				"كبيرة"
+			],
+			"Layout": [
+				"التخطيط"
+			],
+			"Left": [
+				"يسار"
+			],
+			"List": [
+				"قائمة"
+			],
+			"Medium": [
+				"متوسطة"
+			],
+			"Most popular dishes (photo cards)": [
+				"الأطباق الأكثر طلبًا (بطاقات صور)"
+			],
+			"No photos": [
+				"بلا صور"
+			],
+			"None ticked = all categories.": [
+				"لا تحديد = كل الفئات."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"لا تحديد = كل الأطباق في الفئات المختارة."
+			],
+			"Ocean blue": [
+				"أزرق محيطي"
+			],
+			"Off": [
+				"إيقاف"
+			],
+			"Offer banner": [
+				"لافتة العرض"
+			],
+			"On": [
+				"تشغيل"
+			],
+			"One long list (old)": [
+				"قائمة طويلة واحدة (قديم)"
+			],
+			"Only the open/closed badge": [
+				"شارة مفتوح/مغلق فقط"
+			],
+			"Opening hours": [
+				"ساعات العمل"
+			],
+			"Opens at": [
+				"يفتح عند"
+			],
+			"Order now": [
+				"اطلبوا الآن"
+			],
+			"Order online": [
+				"اطلبوا عبر الإنترنت"
+			],
+			"Photo above the text": [
+				"الصورة فوق النص"
+			],
+			"Photo beside the text": [
+				"الصورة بجانب النص"
+			],
+			"Photo size": [
+				"حجم الصور"
+			],
+			"Plum": [
+				"برقوقي"
+			],
+			"Right": [
+				"يمين"
+			],
+			"Roundness of corners": [
+				"استدارة الزوايا"
+			],
+			"Show category names": [
+				"إظهار أسماء الفئات"
+			],
+			"Show descriptions": [
+				"إظهار الأوصاف"
+			],
+			"Show photos": [
+				"إظهار الصور"
+			],
+			"Show the order button": [
+				"إظهار زر الطلب"
+			],
+			"Show the title": [
+				"إظهار العنوان"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"تعرض عرضًا مُشغّلًا الآن (أُنشئ في لوحة bitevio ضمن العروض). إن لم يكن هناك عرض مُشغّل، لا يرى الزوار شيئًا."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"تعرض الأطباق المختارة في bitevio > القائمة على موقعكم، أو الموسومة «شائع»."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"تعرض بطاقة الأختام عندما تكون مُشغّلة في لوحة bitevio. تقييمات الضيوف بالنجوم لا تظهر هنا أبدًا: قيل للضيوف إنكم وحدكم ترونها."
+			],
+			"Small": [
+				"صغيرة"
+			],
+			"Stamp card": [
+				"بطاقة الأختام"
+			],
+			"Style": [
+				"النمط"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"تبويبات: تتغير الأطباق في مكانها (جديد)"
+			],
+			"Teal": [
+				"أزرق مخضر"
+			],
+			"Text": [
+				"النص"
+			],
+			"Text colour": [
+				"لون النص"
+			],
+			"The first one that is on": [
+				"أول عرض مُشغّل"
+			],
+			"The second one": [
+				"الثاني"
+			],
+			"The theme's font": [
+				"خط القالب"
+			],
+			"The third one": [
+				"الثالث"
+			],
+			"Tomato red": [
+				"أحمر طماطم"
+			],
+			"Which offer": [
+				"أي عرض"
+			],
+			"Whole menu": [
+				"القائمة كاملة"
+			],
+			"bitevio font (Poppins)": [
+				"خط bitevio (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"النقر يصفّي منتجات الفئة في الصفحة نفسها، أو يفتح القائمة عند تلك الفئة."
+			],
+			"A search box for your menu.": [
+				"مربع بحث لقائمتكم."
+			],
+			"Allergens": [
+				"مسببات الحساسية"
+			],
+			"App download buttons": [
+				"أزرار تنزيل التطبيق"
+			],
+			"Bold": [
+				"عريض"
+			],
+			"Border colour": [
+				"لون الإطار"
+			],
+			"Border style": [
+				"نمط الإطار"
+			],
+			"Border width": [
+				"عرض الإطار"
+			],
+			"Button colour": [
+				"لون الزر"
+			],
+			"Button text colour": [
+				"لون نص الزر"
+			],
+			"Card background": [
+				"خلفية البطاقة"
+			],
+			"Category list": [
+				"قائمة الفئات"
+			],
+			"Category products": [
+				"منتجات الفئة"
+			],
+			"Chips": [
+				"شارات"
+			],
+			"Columns on a computer": [
+				"الأعمدة على الحاسوب"
+			],
+			"Columns on a phone": [
+				"الأعمدة على الهاتف"
+			],
+			"Columns on a tablet": [
+				"الأعمدة على الجهاز اللوحي"
+			],
+			"Dashed": [
+				"متقطع"
+			],
+			"Deal of the day": [
+				"عرض اليوم"
+			],
+			"Description": [
+				"الوصف"
+			],
+			"Design": [
+				"التصميم"
+			],
+			"Dish search": [
+				"البحث عن الأطباق"
+			],
+			"Dish slider": [
+				"شريط الأطباق المنزلق"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"أطباق تنزلق جانبًا، مع أسهم."
+			],
+			"Dotted": [
+				"منقّط"
+			],
+			"End": [
+				"النهاية"
+			],
+			"Featured dishes": [
+				"أطباق مميزة"
+			],
+			"Floating cart": [
+				"سلة عائمة"
+			],
+			"Heading": [
+				"العنوان"
+			],
+			"Hide": [
+				"إخفاء"
+			],
+			"How many dishes": [
+				"كم طبقًا"
+			],
+			"Left (right on right-to-left sites)": [
+				"اليسار (اليمين في المواقع من اليمين إلى اليسار)"
+			],
+			"Look": [
+				"المظهر"
+			],
+			"None": [
+				"لا شيء"
+			],
+			"Normal": [
+				"عادي"
+			],
+			"On click": [
+				"عند النقر"
+			],
+			"Open now badge": [
+				"شارة «مفتوح الآن»"
+			],
+			"Open or closed, always up to date.": [
+				"مفتوح أو مغلق، محدّث دائمًا."
+			],
+			"Open the bitevio ordering page": [
+				"فتح صفحة الطلب في bitevio"
+			],
+			"Open the order popup with this dish": [
+				"فتح نافذة الطلب مع هذا الطبق"
+			],
+			"Open this dish in the main menu": [
+				"فتح هذا الطبق في القائمة الرئيسية"
+			],
+			"Order": [
+				"اطلبوا"
+			],
+			"Phone and computer font": [
+				"خط الهاتف والحاسوب"
+			],
+			"Photo": [
+				"الصورة"
+			],
+			"Photo shape": [
+				"شكل الصورة"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"اختاروا فئة أو أكثر، أو «الأكثر طلبًا»، واعرضوا أطباقها."
+			],
+			"Popular": [
+				"الأكثر طلبًا"
+			],
+			"Price": [
+				"السعر"
+			],
+			"Price colour": [
+				"لون السعر"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"تقييمات حقيقية فقط، تُعرض عندما يوافق الضيوف ومن 5 تقييمات."
+			],
+			"Reviews": [
+				"التقييمات"
+			],
+			"Right (left on right-to-left sites)": [
+				"اليمين (اليسار في المواقع من اليمين إلى اليسار)"
+			],
+			"Round": [
+				"دائري"
+			],
+			"Search the menu": [
+				"ابحثوا في القائمة"
+			],
+			"Serif": [
+				"خط مذيّل"
+			],
+			"Shadow": [
+				"الظل"
+			],
+			"Show": [
+				"إظهار"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"يظهر عندما تكتبون روابط المتاجر في صفحة «المظهر» لهذه الإضافة."
+			],
+			"Side": [
+				"الجانب"
+			],
+			"Solid": [
+				"متصل"
+			],
+			"Space between cards": [
+				"المسافة بين البطاقات"
+			],
+			"Square": [
+				"مربع"
+			],
+			"Start": [
+				"البداية"
+			],
+			"Text in the search box": [
+				"النص في مربع البحث"
+			],
+			"Text size": [
+				"حجم النص"
+			],
+			"Text weight": [
+				"سماكة النص"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"الأطباق الموسومة «الأكثر طلبًا» أو «مميز»."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"الأطباق التي وسمتموها «مميزة» في bitevio."
+			],
+			"The guest's basket, following them down the page.": [
+				"سلة الضيف التي تتبعه في الصفحة."
+			],
+			"Theme default": [
+				"افتراضي القالب"
+			],
+			"Tiles": [
+				"مربعات"
+			],
+			"While the basket is empty": [
+				"ما دامت السلة فارغة"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"عرض اليوم مع عدّ تنازلي. مخفي عندما لا يكون هناك عرض."
+			]
+		}
+	}
+}

@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "mt_MT",
+				"plural-forms": "nplurals=4; plural=(n == 1) ? 0 : ((n == 0 || n % 100 >= 2 && n % 100 <= 10) ? 1 : ((n % 100 >= 11 && n % 100 <= 19) ? 2 : 3));"
+			},
+			"Add to order": [
+				"Żid mal-ordni"
+			],
+			"Alignment": [
+				"Allinjament"
+			],
+			"Allergens and nutrition": [
+				"Allerġeni u nutrizzjoni"
+			],
+			"As set in bitevio Ordering": [
+				"Kif issettjat f'bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Kif issettjat f'bitevio Ordering > Wiri tal-menu"
+			],
+			"Automatic (on for your menu page)": [
+				"Awtomatiku (mixgħul għall-paġna tal-menu)"
+			],
+			"Banner": [
+				"Banner"
+			],
+			"Black": [
+				"Iswed"
+			],
+			"Book a table": [
+				"Ibbukkja mejda"
+			],
+			"Button": [
+				"Buttuna"
+			],
+			"Button text": [
+				"Test tal-buttuna"
+			],
+			"Categories": [
+				"Kategoriji"
+			],
+			"Category layout": [
+				"Tqassim tal-kategoriji"
+			],
+			"Centre": [
+				"Ċentru"
+			],
+			"Charcoal": [
+				"Griż faħam"
+			],
+			"Choose a dish": [
+				"Agħżel platt"
+			],
+			"Choose your restaurant": [
+				"Agħżel ir-ristorant tiegħek"
+			],
+			"Colour": [
+				"Kulur"
+			],
+			"Columns on wide screens": [
+				"Kolonni fuq skrins wesgħin"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"L-ewwel qabbad ir-ristorant tiegħek: bitevio Ordering fil-menu tal-amministrazzjoni."
+			],
+			"Dark brown": [
+				"Kannella skur"
+			],
+			"Dark grey": [
+				"Griż skur"
+			],
+			"Dish": [
+				"Platt"
+			],
+			"Dishes": [
+				"Platti"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Minn tarf għal tarf fuq l-iskrin kollu. F'Elementor, uża sezzjoni b'wisa' sħiħ."
+			],
+			"Font": [
+				"Font"
+			],
+			"Forest green": [
+				"Aħdar foresta"
+			],
+			"Full width": [
+				"Wisa' sħiħ"
+			],
+			"Gift cards": [
+				"Gift cards"
+			],
+			"Grid": [
+				"Grilja"
+			],
+			"Guest links": [
+				"Links għall-klijenti"
+			],
+			"Large": [
+				"Kbar"
+			],
+			"Layout": [
+				"Tqassim"
+			],
+			"Left": [
+				"Xellug"
+			],
+			"List": [
+				"Lista"
+			],
+			"Medium": [
+				"Medji"
+			],
+			"Most popular dishes (photo cards)": [
+				"L-aktar platti popolari (kards b'ritratti)"
+			],
+			"No photos": [
+				"Bla ritratti"
+			],
+			"None ticked = all categories.": [
+				"Xejn immarkat = il-kategoriji kollha."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Xejn immarkat = il-platti kollha fil-kategoriji magħżula."
+			],
+			"Ocean blue": [
+				"Blu oċean"
+			],
+			"Off": [
+				"Mitfi"
+			],
+			"Offer banner": [
+				"Banner tal-offerta"
+			],
+			"On": [
+				"Mixgħul"
+			],
+			"One long list (old)": [
+				"Lista twila waħda (qadim)"
+			],
+			"Only the open/closed badge": [
+				"Il-badge miftuħ/magħluq biss"
+			],
+			"Opening hours": [
+				"Ħinijiet tal-ftuħ"
+			],
+			"Opens at": [
+				"Jiftaħ fuq"
+			],
+			"Order now": [
+				"Ordna issa"
+			],
+			"Order online": [
+				"Ordna online"
+			],
+			"Photo above the text": [
+				"Ritratt fuq it-test"
+			],
+			"Photo beside the text": [
+				"Ritratt ħdejn it-test"
+			],
+			"Photo size": [
+				"Daqs tar-ritratti"
+			],
+			"Plum": [
+				"Għanbaqar"
+			],
+			"Right": [
+				"Lemin"
+			],
+			"Roundness of corners": [
+				"Kemm huma ttundjati l-kantunieri"
+			],
+			"Show category names": [
+				"Uri l-ismijiet tal-kategoriji"
+			],
+			"Show descriptions": [
+				"Uri d-deskrizzjonijiet"
+			],
+			"Show photos": [
+				"Uri r-ritratti"
+			],
+			"Show the order button": [
+				"Uri l-buttuna tal-ordnijiet"
+			],
+			"Show the title": [
+				"Uri t-titlu"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Juri offerta li hija mixgħula bħalissa (magħmula fid-dashboard ta' bitevio taħt Offerti). Jekk l-ebda offerta ma tkun mixgħula, il-viżitaturi ma jaraw xejn."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Juri l-platti magħżula f'bitevio > Menu fuq is-sit tiegħek, jew dawk immarkati Popolari."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Juri l-karta tal-bolli tiegħek meta tkun mixgħula fid-dashboard ta' bitevio. Il-klassifikazzjonijiet bl-istilel tal-klijenti qatt ma jintwerew hawn: il-klijenti ngħataw x'jifhmu li tarahom int biss."
+			],
+			"Small": [
+				"Żgħar"
+			],
+			"Stamp card": [
+				"Karta tal-bolli"
+			],
+			"Style": [
+				"Stil"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Tabs: il-platti jinbidlu f'posthom (ġdid)"
+			],
+			"Teal": [
+				"Teal"
+			],
+			"Text": [
+				"Test"
+			],
+			"Text colour": [
+				"Kulur tat-test"
+			],
+			"The first one that is on": [
+				"L-ewwel waħda mixgħula"
+			],
+			"The second one": [
+				"It-tieni"
+			],
+			"The theme's font": [
+				"Il-font tat-tema"
+			],
+			"The third one": [
+				"It-tielet"
+			],
+			"Tomato red": [
+				"Aħmar tadam"
+			],
+			"Which offer": [
+				"Liema offerta"
+			],
+			"Whole menu": [
+				"Il-menu kollu"
+			],
+			"bitevio font (Poppins)": [
+				"Font ta' bitevio (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Klikk jiffiltra l-Prodotti tal-kategorija fl-istess paġna, jew jiftaħ il-menu f'dik il-kategorija."
+			],
+			"A search box for your menu.": [
+				"Kaxxa tat-tiftix għall-menu tiegħek."
+			],
+			"Allergens": [
+				"Allerġeni"
+			],
+			"App download buttons": [
+				"Buttuni biex tniżżel l-app"
+			],
+			"Bold": [
+				"Grassett"
+			],
+			"Border colour": [
+				"Kulur tal-bordura"
+			],
+			"Border style": [
+				"Stil tal-bordura"
+			],
+			"Border width": [
+				"Wisa' tal-bordura"
+			],
+			"Button colour": [
+				"Kulur tal-buttuna"
+			],
+			"Button text colour": [
+				"Kulur tat-test tal-buttuna"
+			],
+			"Card background": [
+				"Sfond tal-karta"
+			],
+			"Category list": [
+				"Lista tal-kategoriji"
+			],
+			"Category products": [
+				"Prodotti tal-kategorija"
+			],
+			"Chips": [
+				"Tikketti"
+			],
+			"Columns on a computer": [
+				"Kolonni fuq kompjuter"
+			],
+			"Columns on a phone": [
+				"Kolonni fuq mowbajl"
+			],
+			"Columns on a tablet": [
+				"Kolonni fuq tablet"
+			],
+			"Dashed": [
+				"Bi strixxi"
+			],
+			"Deal of the day": [
+				"Offerta tal-jum"
+			],
+			"Description": [
+				"Deskrizzjoni"
+			],
+			"Design": [
+				"Disinn"
+			],
+			"Dish search": [
+				"Tiftix tal-platti"
+			],
+			"Dish slider": [
+				"Slider tal-platti"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Platti li jiżżerżqu fil-ġenb, bi vleġeġ."
+			],
+			"Dotted": [
+				"Bit-tikek"
+			],
+			"End": [
+				"Tmiem"
+			],
+			"Featured dishes": [
+				"Platti magħżula"
+			],
+			"Floating cart": [
+				"Basket li jżomm f'wiċċ l-ilma"
+			],
+			"Heading": [
+				"Titlu"
+			],
+			"Hide": [
+				"Aħbi"
+			],
+			"How many dishes": [
+				"Kemm-il platt"
+			],
+			"Left (right on right-to-left sites)": [
+				"Xellug (lemin fuq siti mil-lemin għax-xellug)"
+			],
+			"Look": [
+				"Dehra"
+			],
+			"None": [
+				"Xejn"
+			],
+			"Normal": [
+				"Normali"
+			],
+			"On click": [
+				"Meta tikklikkja"
+			],
+			"Open now badge": [
+				"Badge \"Miftuħ issa\""
+			],
+			"Open or closed, always up to date.": [
+				"Miftuħ jew magħluq, dejjem aġġornat."
+			],
+			"Open the bitevio ordering page": [
+				"Iftaħ il-paġna tal-ordnijiet ta' bitevio"
+			],
+			"Open the order popup with this dish": [
+				"Iftaħ it-tieqa tal-ordni b'dan il-platt"
+			],
+			"Open this dish in the main menu": [
+				"Iftaħ dan il-platt fil-menu ewlieni"
+			],
+			"Order": [
+				"Ordna"
+			],
+			"Phone and computer font": [
+				"Font tal-mowbajl u tal-kompjuter"
+			],
+			"Photo": [
+				"Ritratt"
+			],
+			"Photo shape": [
+				"Forma tar-ritratt"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Agħżel kategorija waħda jew aktar, jew \"Popolari\", u uri l-platti tagħhom."
+			],
+			"Popular": [
+				"Popolari"
+			],
+			"Price": [
+				"Prezz"
+			],
+			"Price colour": [
+				"Kulur tal-prezz"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Klassifikazzjonijiet veri biss, murija meta l-mistednin qablu u minn 5 'il fuq."
+			],
+			"Reviews": [
+				"Reviżjonijiet"
+			],
+			"Right (left on right-to-left sites)": [
+				"Lemin (xellug fuq siti mil-lemin għax-xellug)"
+			],
+			"Round": [
+				"Tond"
+			],
+			"Search the menu": [
+				"Fittex fil-menu"
+			],
+			"Serif": [
+				"Serif"
+			],
+			"Shadow": [
+				"Dell"
+			],
+			"Show": [
+				"Uri"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Jidher meta tikteb il-links tal-ħwienet fil-paġna \"Dehra\" ta' dan il-plugin."
+			],
+			"Side": [
+				"Naħa"
+			],
+			"Solid": [
+				"Solidu"
+			],
+			"Space between cards": [
+				"Spazju bejn il-karti"
+			],
+			"Square": [
+				"Kwadru"
+			],
+			"Start": [
+				"Bidu"
+			],
+			"Text in the search box": [
+				"Test fil-kaxxa tat-tiftix"
+			],
+			"Text size": [
+				"Daqs tat-test"
+			],
+			"Text weight": [
+				"Ħxuna tat-test"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Il-platti mmarkati \"Popolari\" jew \"Magħżul\"."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Il-platti li mmarkajt bħala \"Magħżula\" f'bitevio."
+			],
+			"The guest's basket, following them down the page.": [
+				"Il-basket tal-mistieden, li jsegwih 'l isfel fil-paġna."
+			],
+			"Theme default": [
+				"Default tat-tema"
+			],
+			"Tiles": [
+				"Madum"
+			],
+			"While the basket is empty": [
+				"Sakemm il-basket ikun vojt"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"L-offerta tal-jum tiegħek b'għadd 'il isfel. Moħbija meta ma jkunx hemm offerta."
+			]
+		}
+	}
+}

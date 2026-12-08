@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "lv",
+				"plural-forms": "nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= 19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);"
+			},
+			"Add to order": [
+				"Pievienot pasūtījumam"
+			],
+			"Alignment": [
+				"Līdzinājums"
+			],
+			"Allergens and nutrition": [
+				"Alergēni un uzturvērtība"
+			],
+			"As set in bitevio Ordering": [
+				"Kā iestatīts bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Kā iestatīts bitevio Ordering > Ēdienkartes attēlojums"
+			],
+			"Automatic (on for your menu page)": [
+				"Automātiski (ieslēgts ēdienkartes lapai)"
+			],
+			"Banner": [
+				"Baneris"
+			],
+			"Black": [
+				"Melna"
+			],
+			"Book a table": [
+				"Rezervēt galdiņu"
+			],
+			"Button": [
+				"Poga"
+			],
+			"Button text": [
+				"Pogas teksts"
+			],
+			"Categories": [
+				"Kategorijas"
+			],
+			"Category layout": [
+				"Kategoriju izkārtojums"
+			],
+			"Centre": [
+				"Centrā"
+			],
+			"Charcoal": [
+				"Ogļu pelēka"
+			],
+			"Choose a dish": [
+				"Izvēlieties ēdienu"
+			],
+			"Choose your restaurant": [
+				"Izvēlieties restorānu"
+			],
+			"Colour": [
+				"Krāsa"
+			],
+			"Columns on wide screens": [
+				"Kolonnas platos ekrānos"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Vispirms savienojiet restorānu: bitevio Ordering administrēšanas izvēlnē."
+			],
+			"Dark brown": [
+				"Tumši brūna"
+			],
+			"Dark grey": [
+				"Tumši pelēka"
+			],
+			"Dish": [
+				"Ēdiens"
+			],
+			"Dishes": [
+				"Ēdieni"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"No malas līdz malai pa visu ekrānu. Elementor izmantojiet pilna platuma sadaļu."
+			],
+			"Font": [
+				"Fonts"
+			],
+			"Forest green": [
+				"Meža zaļa"
+			],
+			"Full width": [
+				"Pilns platums"
+			],
+			"Gift cards": [
+				"Dāvanu kartes"
+			],
+			"Grid": [
+				"Režģis"
+			],
+			"Guest links": [
+				"Saites viesiem"
+			],
+			"Large": [
+				"Lieli"
+			],
+			"Layout": [
+				"Izkārtojums"
+			],
+			"Left": [
+				"Pa kreisi"
+			],
+			"List": [
+				"Saraksts"
+			],
+			"Medium": [
+				"Vidēji"
+			],
+			"Most popular dishes (photo cards)": [
+				"Populārākie ēdieni (kartītes ar fotoattēlu)"
+			],
+			"No photos": [
+				"Bez fotoattēliem"
+			],
+			"None ticked = all categories.": [
+				"Nekas nav atzīmēts = visas kategorijas."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Nekas nav atzīmēts = visi izvēlēto kategoriju ēdieni."
+			],
+			"Ocean blue": [
+				"Okeāna zila"
+			],
+			"Off": [
+				"Izslēgts"
+			],
+			"Offer banner": [
+				"Piedāvājuma baneris"
+			],
+			"On": [
+				"Ieslēgts"
+			],
+			"One long list (old)": [
+				"Viens garš saraksts (vecs)"
+			],
+			"Only the open/closed badge": [
+				"Tikai nozīmīte atvērts/slēgts"
+			],
+			"Opening hours": [
+				"Darba laiks"
+			],
+			"Opens at": [
+				"Atver pie"
+			],
+			"Order now": [
+				"Pasūtīt tagad"
+			],
+			"Order online": [
+				"Pasūtīt tiešsaistē"
+			],
+			"Photo above the text": [
+				"Fotoattēls virs teksta"
+			],
+			"Photo beside the text": [
+				"Fotoattēls blakus tekstam"
+			],
+			"Photo size": [
+				"Fotoattēlu izmērs"
+			],
+			"Plum": [
+				"Plūmju"
+			],
+			"Right": [
+				"Pa labi"
+			],
+			"Roundness of corners": [
+				"Stūru noapaļojums"
+			],
+			"Show category names": [
+				"Rādīt kategoriju nosaukumus"
+			],
+			"Show descriptions": [
+				"Rādīt aprakstus"
+			],
+			"Show photos": [
+				"Rādīt fotoattēlus"
+			],
+			"Show the order button": [
+				"Rādīt pasūtīšanas pogu"
+			],
+			"Show the title": [
+				"Rādīt virsrakstu"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Rāda pašlaik ieslēgtu piedāvājumu (izveidotu bitevio panelī sadaļā Piedāvājumi). Ja neviens piedāvājums nav ieslēgts, apmeklētāji neko neredz."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Rāda ēdienus, kas izvēlēti bitevio > Ēdienkarte jūsu vietnē, vai atzīmētos kā Populārs."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Rāda jūsu lojalitātes karti, kad tā ieslēgta bitevio panelī. Viesu zvaigžņu vērtējumi šeit nekad netiek rādīti: viesiem pateikts, ka tos redzat tikai jūs."
+			],
+			"Small": [
+				"Mazi"
+			],
+			"Stamp card": [
+				"Lojalitātes karte"
+			],
+			"Style": [
+				"Stils"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Cilnes: ēdieni mainās uz vietas (jauns)"
+			],
+			"Teal": [
+				"Zilganzaļa"
+			],
+			"Text": [
+				"Teksts"
+			],
+			"Text colour": [
+				"Teksta krāsa"
+			],
+			"The first one that is on": [
+				"Pirmais ieslēgtais"
+			],
+			"The second one": [
+				"Otrais"
+			],
+			"The theme's font": [
+				"Motīva fonts"
+			],
+			"The third one": [
+				"Trešais"
+			],
+			"Tomato red": [
+				"Tomātu sarkana"
+			],
+			"Which offer": [
+				"Kurš piedāvājums"
+			],
+			"Whole menu": [
+				"Visa ēdienkarte"
+			],
+			"bitevio font (Poppins)": [
+				"bitevio fonts (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Klikšķis filtrē Kategorijas produktus tajā pašā lapā vai atver ēdienkarti pie šīs kategorijas."
+			],
+			"A search box for your menu.": [
+				"Meklēšanas lauks jūsu ēdienkartei."
+			],
+			"Allergens": [
+				"Alergēni"
+			],
+			"App download buttons": [
+				"Lietotnes lejupielādes pogas"
+			],
+			"Bold": [
+				"Treknraksts"
+			],
+			"Border colour": [
+				"Apmales krāsa"
+			],
+			"Border style": [
+				"Apmales stils"
+			],
+			"Border width": [
+				"Apmales biezums"
+			],
+			"Button colour": [
+				"Pogas krāsa"
+			],
+			"Button text colour": [
+				"Pogas teksta krāsa"
+			],
+			"Card background": [
+				"Kartītes fons"
+			],
+			"Category list": [
+				"Kategoriju saraksts"
+			],
+			"Category products": [
+				"Kategorijas produkti"
+			],
+			"Chips": [
+				"Birkas"
+			],
+			"Columns on a computer": [
+				"Kolonnas datorā"
+			],
+			"Columns on a phone": [
+				"Kolonnas tālrunī"
+			],
+			"Columns on a tablet": [
+				"Kolonnas planšetē"
+			],
+			"Dashed": [
+				"Svītrots"
+			],
+			"Deal of the day": [
+				"Dienas piedāvājums"
+			],
+			"Description": [
+				"Apraksts"
+			],
+			"Design": [
+				"Dizains"
+			],
+			"Dish search": [
+				"Ēdienu meklēšana"
+			],
+			"Dish slider": [
+				"Ēdienu slīdnis"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Ēdieni, kas slīd uz sāniem, ar bultiņām."
+			],
+			"Dotted": [
+				"Punktēts"
+			],
+			"End": [
+				"Beigas"
+			],
+			"Featured dishes": [
+				"Izceltie ēdieni"
+			],
+			"Floating cart": [
+				"Peldošais grozs"
+			],
+			"Heading": [
+				"Virsraksts"
+			],
+			"Hide": [
+				"Paslēpt"
+			],
+			"How many dishes": [
+				"Cik ēdienu"
+			],
+			"Left (right on right-to-left sites)": [
+				"Pa kreisi (pa labi vietnēs no labās uz kreiso)"
+			],
+			"Look": [
+				"Izskats"
+			],
+			"None": [
+				"Neviens"
+			],
+			"Normal": [
+				"Parasts"
+			],
+			"On click": [
+				"Klikšķinot"
+			],
+			"Open now badge": [
+				"Žetons “Atvērts tagad”"
+			],
+			"Open or closed, always up to date.": [
+				"Atvērts vai slēgts, vienmēr aktuāls."
+			],
+			"Open the bitevio ordering page": [
+				"Atvērt bitevio pasūtījumu lapu"
+			],
+			"Open the order popup with this dish": [
+				"Atvērt pasūtījuma logu ar šo ēdienu"
+			],
+			"Open this dish in the main menu": [
+				"Atvērt šo ēdienu galvenajā ēdienkartē"
+			],
+			"Order": [
+				"Pasūtīt"
+			],
+			"Phone and computer font": [
+				"Tālruņa un datora fonts"
+			],
+			"Photo": [
+				"Fotoattēls"
+			],
+			"Photo shape": [
+				"Fotoattēla forma"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Izvēlieties vienu vai vairākas kategorijas vai “Populārie” un parādiet to ēdienus."
+			],
+			"Popular": [
+				"Populārie"
+			],
+			"Price": [
+				"Cena"
+			],
+			"Price colour": [
+				"Cenas krāsa"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Tikai īsti vērtējumi, rādīti, kad viesi piekrituši, un no 5 vērtējumiem."
+			],
+			"Reviews": [
+				"Atsauksmes"
+			],
+			"Right (left on right-to-left sites)": [
+				"Pa labi (pa kreisi vietnēs no labās uz kreiso)"
+			],
+			"Round": [
+				"Apaļa"
+			],
+			"Search the menu": [
+				"Meklēt ēdienkartē"
+			],
+			"Serif": [
+				"Ar serifiem"
+			],
+			"Shadow": [
+				"Ēna"
+			],
+			"Show": [
+				"Rādīt"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Parādās, kad esat ierakstījis veikalu saites šī spraudņa lapā “Izskats”."
+			],
+			"Side": [
+				"Puse"
+			],
+			"Solid": [
+				"Vienlaidu"
+			],
+			"Space between cards": [
+				"Atstarpe starp kartītēm"
+			],
+			"Square": [
+				"Kvadrātveida"
+			],
+			"Start": [
+				"Sākums"
+			],
+			"Text in the search box": [
+				"Teksts meklēšanas laukā"
+			],
+			"Text size": [
+				"Teksta lielums"
+			],
+			"Text weight": [
+				"Teksta biezums"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Ēdieni ar atzīmi “Populārs” vai “Izcelts”."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Ēdieni, kurus bitevio atzīmējāt kā “Izceltus”."
+			],
+			"The guest's basket, following them down the page.": [
+				"Viesa grozs, kas seko viņam lapā uz leju."
+			],
+			"Theme default": [
+				"Motīva noklusējums"
+			],
+			"Tiles": [
+				"Flīzes"
+			],
+			"While the basket is empty": [
+				"Kamēr grozs ir tukšs"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Jūsu dienas piedāvājums ar atpakaļskaitīšanu. Paslēpts, kad piedāvājuma nav."
+			]
+		}
+	}
+}

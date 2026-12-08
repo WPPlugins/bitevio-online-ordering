@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "et",
+				"plural-forms": "nplurals=2; plural=(n != 1);"
+			},
+			"Add to order": [
+				"Lisa tellimusse"
+			],
+			"Alignment": [
+				"Joondus"
+			],
+			"Allergens and nutrition": [
+				"Allergeenid ja toitumine"
+			],
+			"As set in bitevio Ordering": [
+				"Nagu bitevio Orderingu seadetes"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Nagu bitevio Orderingu seadetes > Menüü kuvamine"
+			],
+			"Automatic (on for your menu page)": [
+				"Automaatne (sees sinu menüülehel)"
+			],
+			"Banner": [
+				"Bänner"
+			],
+			"Black": [
+				"Must"
+			],
+			"Book a table": [
+				"Broneeri laud"
+			],
+			"Button": [
+				"Nupp"
+			],
+			"Button text": [
+				"Nupu tekst"
+			],
+			"Categories": [
+				"Kategooriad"
+			],
+			"Category layout": [
+				"Kategooriate paigutus"
+			],
+			"Centre": [
+				"Keskel"
+			],
+			"Charcoal": [
+				"Söehall"
+			],
+			"Choose a dish": [
+				"Vali roog"
+			],
+			"Choose your restaurant": [
+				"Vali oma restoran"
+			],
+			"Colour": [
+				"Värv"
+			],
+			"Columns on wide screens": [
+				"Veerud laiadel ekraanidel"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Ühenda kõigepealt oma restoran: bitevio Ordering haldusmenüüs."
+			],
+			"Dark brown": [
+				"Tumepruun"
+			],
+			"Dark grey": [
+				"Tumehall"
+			],
+			"Dish": [
+				"Roog"
+			],
+			"Dishes": [
+				"Road"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Servast servani üle kogu ekraani. Elementoris kasuta täislaiusega sektsiooni."
+			],
+			"Font": [
+				"Font"
+			],
+			"Forest green": [
+				"Metsaroheline"
+			],
+			"Full width": [
+				"Täislaius"
+			],
+			"Gift cards": [
+				"Kinkekaardid"
+			],
+			"Grid": [
+				"Ruudustik"
+			],
+			"Guest links": [
+				"Lingid külalistele"
+			],
+			"Large": [
+				"Suured"
+			],
+			"Layout": [
+				"Paigutus"
+			],
+			"Left": [
+				"Vasakul"
+			],
+			"List": [
+				"Loend"
+			],
+			"Medium": [
+				"Keskmised"
+			],
+			"Most popular dishes (photo cards)": [
+				"Populaarseimad road (fotokaardid)"
+			],
+			"No photos": [
+				"Fotodeta"
+			],
+			"None ticked = all categories.": [
+				"Midagi pole märgitud = kõik kategooriad."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Midagi pole märgitud = kõik valitud kategooriate road."
+			],
+			"Ocean blue": [
+				"Ookeanisinine"
+			],
+			"Off": [
+				"Väljas"
+			],
+			"Offer banner": [
+				"Pakkumise bänner"
+			],
+			"On": [
+				"Sees"
+			],
+			"One long list (old)": [
+				"Üks pikk loend (vana)"
+			],
+			"Only the open/closed badge": [
+				"Ainult märk avatud/suletud"
+			],
+			"Opening hours": [
+				"Lahtiolekuajad"
+			],
+			"Opens at": [
+				"Avaneb roa juures"
+			],
+			"Order now": [
+				"Telli kohe"
+			],
+			"Order online": [
+				"Telli veebis"
+			],
+			"Photo above the text": [
+				"Foto teksti kohal"
+			],
+			"Photo beside the text": [
+				"Foto teksti kõrval"
+			],
+			"Photo size": [
+				"Fotode suurus"
+			],
+			"Plum": [
+				"Ploomililla"
+			],
+			"Right": [
+				"Paremal"
+			],
+			"Roundness of corners": [
+				"Nurkade ümarus"
+			],
+			"Show category names": [
+				"Näita kategooriate nimesid"
+			],
+			"Show descriptions": [
+				"Näita kirjeldusi"
+			],
+			"Show photos": [
+				"Näita fotosid"
+			],
+			"Show the order button": [
+				"Näita tellimisnuppu"
+			],
+			"Show the title": [
+				"Näita pealkirja"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Näitab praegu sisselülitatud pakkumist (loodud bitevio töölaual jaotises Pakkumised). Kui ükski pakkumine pole sees, ei näe külastajad midagi."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Näitab roogi, mis on valitud jaotises bitevio > Menüü sinu saidil, või märkega Populaarne roogi."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Näitab sinu templikaarti, kui see on bitevio töölaual sisse lülitatud. Külaliste tärnhinnanguid ei näidata siin kunagi: külalistele on öeldud, et neid näed ainult sina."
+			],
+			"Small": [
+				"Väikesed"
+			],
+			"Stamp card": [
+				"Templikaart"
+			],
+			"Style": [
+				"Stiil"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Vahekaardid: road vahetuvad kohapeal (uus)"
+			],
+			"Teal": [
+				"Sinakasroheline"
+			],
+			"Text": [
+				"Tekst"
+			],
+			"Text colour": [
+				"Teksti värv"
+			],
+			"The first one that is on": [
+				"Esimene sisselülitatud"
+			],
+			"The second one": [
+				"Teine"
+			],
+			"The theme's font": [
+				"Teema font"
+			],
+			"The third one": [
+				"Kolmas"
+			],
+			"Tomato red": [
+				"Tomatipunane"
+			],
+			"Which offer": [
+				"Milline pakkumine"
+			],
+			"Whole menu": [
+				"Kogu menüü"
+			],
+			"bitevio font (Poppins)": [
+				"bitevio font (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Klõps filtreerib samal lehel Kategooria tooteid või avab menüü selle kategooria juurest."
+			],
+			"A search box for your menu.": [
+				"Otsingukast sinu menüü jaoks."
+			],
+			"Allergens": [
+				"Allergeenid"
+			],
+			"App download buttons": [
+				"Rakenduse allalaadimisnupud"
+			],
+			"Bold": [
+				"Paks"
+			],
+			"Border colour": [
+				"Äärise värv"
+			],
+			"Border style": [
+				"Äärise stiil"
+			],
+			"Border width": [
+				"Äärise paksus"
+			],
+			"Button colour": [
+				"Nupu värv"
+			],
+			"Button text colour": [
+				"Nupu teksti värv"
+			],
+			"Card background": [
+				"Kaardi taust"
+			],
+			"Category list": [
+				"Kategooriate loend"
+			],
+			"Category products": [
+				"Kategooria tooted"
+			],
+			"Chips": [
+				"Sildid"
+			],
+			"Columns on a computer": [
+				"Veerud arvutis"
+			],
+			"Columns on a phone": [
+				"Veerud telefonis"
+			],
+			"Columns on a tablet": [
+				"Veerud tahvelarvutis"
+			],
+			"Dashed": [
+				"Kriipsjoon"
+			],
+			"Deal of the day": [
+				"Päeva pakkumine"
+			],
+			"Description": [
+				"Kirjeldus"
+			],
+			"Design": [
+				"Kujundus"
+			],
+			"Dish search": [
+				"Roogade otsing"
+			],
+			"Dish slider": [
+				"Roogade liugur"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Küljele libisevad road, nooltega."
+			],
+			"Dotted": [
+				"Punktiir"
+			],
+			"End": [
+				"Lõpp"
+			],
+			"Featured dishes": [
+				"Esile tõstetud road"
+			],
+			"Floating cart": [
+				"Hõljuv ostukorv"
+			],
+			"Heading": [
+				"Pealkiri"
+			],
+			"Hide": [
+				"Peida"
+			],
+			"How many dishes": [
+				"Mitu rooga"
+			],
+			"Left (right on right-to-left sites)": [
+				"Vasak (paremal paremalt vasakule lehtedel)"
+			],
+			"Look": [
+				"Välimus"
+			],
+			"None": [
+				"Puudub"
+			],
+			"Normal": [
+				"Tavaline"
+			],
+			"On click": [
+				"Klõpsamisel"
+			],
+			"Open now badge": [
+				"Märk „Praegu avatud”"
+			],
+			"Open or closed, always up to date.": [
+				"Avatud või suletud, alati ajakohane."
+			],
+			"Open the bitevio ordering page": [
+				"Ava bitevio tellimislehekülg"
+			],
+			"Open the order popup with this dish": [
+				"Ava tellimisaken selle roaga"
+			],
+			"Open this dish in the main menu": [
+				"Ava see roog peamenüüs"
+			],
+			"Order": [
+				"Telli"
+			],
+			"Phone and computer font": [
+				"Telefoni ja arvuti kiri"
+			],
+			"Photo": [
+				"Foto"
+			],
+			"Photo shape": [
+				"Foto kuju"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Vali üks või mitu kategooriat või „Populaarsed” ja näita nende roogi."
+			],
+			"Popular": [
+				"Populaarsed"
+			],
+			"Price": [
+				"Hind"
+			],
+			"Price colour": [
+				"Hinna värv"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Ainult päris hinnangud, näidatud külaliste nõusolekul ja alates 5 hinnangust."
+			],
+			"Reviews": [
+				"Arvustused"
+			],
+			"Right (left on right-to-left sites)": [
+				"Parem (vasakul paremalt vasakule lehtedel)"
+			],
+			"Round": [
+				"Ümmargune"
+			],
+			"Search the menu": [
+				"Otsi menüüst"
+			],
+			"Serif": [
+				"Seriifidega"
+			],
+			"Shadow": [
+				"Vari"
+			],
+			"Show": [
+				"Näita"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Ilmub, kui oled poodide lingid selle plugina lehele „Välimus” kirjutanud."
+			],
+			"Side": [
+				"Pool"
+			],
+			"Solid": [
+				"Pidev"
+			],
+			"Space between cards": [
+				"Vahe kaartide vahel"
+			],
+			"Square": [
+				"Ruut"
+			],
+			"Start": [
+				"Algus"
+			],
+			"Text in the search box": [
+				"Tekst otsingukastis"
+			],
+			"Text size": [
+				"Teksti suurus"
+			],
+			"Text weight": [
+				"Teksti paksus"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Road märgisega „Populaarne” või „Esile tõstetud”."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Road, mille märkisid bitevios „Esile tõstetud”."
+			],
+			"The guest's basket, following them down the page.": [
+				"Külalise ostukorv, mis liigub lehel temaga kaasa."
+			],
+			"Theme default": [
+				"Teema vaikimisi"
+			],
+			"Tiles": [
+				"Paanid"
+			],
+			"While the basket is empty": [
+				"Kuni ostukorv on tühi"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Sinu päeva pakkumine tagasiloendusega. Peidetud, kui pakkumist pole."
+			]
+		}
+	}
+}

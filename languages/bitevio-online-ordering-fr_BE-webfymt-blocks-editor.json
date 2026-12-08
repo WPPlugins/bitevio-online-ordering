@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "fr_BE",
+				"plural-forms": "nplurals=2; plural=(n > 1);"
+			},
+			"Add to order": [
+				"Ajouter à la commande"
+			],
+			"Alignment": [
+				"Alignement"
+			],
+			"Allergens and nutrition": [
+				"Allergènes et nutrition"
+			],
+			"As set in bitevio Ordering": [
+				"Comme dans bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Comme dans bitevio Ordering > Affichage de la carte"
+			],
+			"Automatic (on for your menu page)": [
+				"Automatique (activé pour votre page de carte)"
+			],
+			"Banner": [
+				"Bannière"
+			],
+			"Black": [
+				"Noir"
+			],
+			"Book a table": [
+				"Réserver une table"
+			],
+			"Button": [
+				"Bouton"
+			],
+			"Button text": [
+				"Texte du bouton"
+			],
+			"Categories": [
+				"Catégories"
+			],
+			"Category layout": [
+				"Mise en page des catégories"
+			],
+			"Centre": [
+				"Centre"
+			],
+			"Charcoal": [
+				"Anthracite"
+			],
+			"Choose a dish": [
+				"Choisissez un plat"
+			],
+			"Choose your restaurant": [
+				"Choisissez votre restaurant"
+			],
+			"Colour": [
+				"Couleur"
+			],
+			"Columns on wide screens": [
+				"Colonnes sur grands écrans"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Connectez d'abord votre restaurant : bitevio Ordering dans le menu d'administration."
+			],
+			"Dark brown": [
+				"Brun foncé"
+			],
+			"Dark grey": [
+				"Gris foncé"
+			],
+			"Dish": [
+				"Plat"
+			],
+			"Dishes": [
+				"Plats"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"D'un bord à l'autre de l'écran. Dans Elementor, utilisez une section pleine largeur."
+			],
+			"Font": [
+				"Police"
+			],
+			"Forest green": [
+				"Vert forêt"
+			],
+			"Full width": [
+				"Pleine largeur"
+			],
+			"Gift cards": [
+				"Cartes cadeaux"
+			],
+			"Grid": [
+				"Grille"
+			],
+			"Guest links": [
+				"Liens pour les clients"
+			],
+			"Large": [
+				"Grandes"
+			],
+			"Layout": [
+				"Mise en page"
+			],
+			"Left": [
+				"Gauche"
+			],
+			"List": [
+				"Liste"
+			],
+			"Medium": [
+				"Moyennes"
+			],
+			"Most popular dishes (photo cards)": [
+				"Plats les plus populaires (cartes photo)"
+			],
+			"No photos": [
+				"Sans photos"
+			],
+			"None ticked = all categories.": [
+				"Aucune case cochée = toutes les catégories."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Aucune case cochée = tous les plats des catégories choisies."
+			],
+			"Ocean blue": [
+				"Bleu océan"
+			],
+			"Off": [
+				"Désactivé"
+			],
+			"Offer banner": [
+				"Bannière d'offre"
+			],
+			"On": [
+				"Activé"
+			],
+			"One long list (old)": [
+				"Une longue liste (ancien)"
+			],
+			"Only the open/closed badge": [
+				"Seulement le badge ouvert/fermé"
+			],
+			"Opening hours": [
+				"Horaires d'ouverture"
+			],
+			"Opens at": [
+				"S'ouvre sur"
+			],
+			"Order now": [
+				"Commander maintenant"
+			],
+			"Order online": [
+				"Commander en ligne"
+			],
+			"Photo above the text": [
+				"Photo au-dessus du texte"
+			],
+			"Photo beside the text": [
+				"Photo à côté du texte"
+			],
+			"Photo size": [
+				"Taille des photos"
+			],
+			"Plum": [
+				"Prune"
+			],
+			"Right": [
+				"Droite"
+			],
+			"Roundness of corners": [
+				"Arrondi des coins"
+			],
+			"Show category names": [
+				"Afficher les noms des catégories"
+			],
+			"Show descriptions": [
+				"Afficher les descriptions"
+			],
+			"Show photos": [
+				"Afficher les photos"
+			],
+			"Show the order button": [
+				"Afficher le bouton de commande"
+			],
+			"Show the title": [
+				"Afficher le titre"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Affiche une offre active en ce moment (créée dans votre tableau de bord bitevio, sous Offres). Sans offre active, les visiteurs ne voient rien."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Affiche les plats choisis dans bitevio > La carte sur votre site, ou ceux marqués Populaire."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Affiche votre carte de fidélité quand elle est activée dans votre tableau de bord bitevio. Les notes en étoiles des clients ne s'affichent jamais ici : on leur a dit que ces notes restent privées."
+			],
+			"Small": [
+				"Petites"
+			],
+			"Stamp card": [
+				"Carte de fidélité"
+			],
+			"Style": [
+				"Style"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Onglets : les plats changent sur place (nouveau)"
+			],
+			"Teal": [
+				"Bleu canard"
+			],
+			"Text": [
+				"Texte"
+			],
+			"Text colour": [
+				"Couleur du texte"
+			],
+			"The first one that is on": [
+				"La première active"
+			],
+			"The second one": [
+				"La deuxième"
+			],
+			"The theme's font": [
+				"La police du thème"
+			],
+			"The third one": [
+				"La troisième"
+			],
+			"Tomato red": [
+				"Rouge tomate"
+			],
+			"Which offer": [
+				"Quelle offre"
+			],
+			"Whole menu": [
+				"Toute la carte"
+			],
+			"bitevio font (Poppins)": [
+				"Police bitevio (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Un clic filtre les Produits de catégorie sur la même page ou ouvre le menu à cette catégorie."
+			],
+			"A search box for your menu.": [
+				"Un champ de recherche pour votre menu."
+			],
+			"Allergens": [
+				"Allergènes"
+			],
+			"App download buttons": [
+				"Boutons de téléchargement de l'app"
+			],
+			"Bold": [
+				"Gras"
+			],
+			"Border colour": [
+				"Couleur de la bordure"
+			],
+			"Border style": [
+				"Style de la bordure"
+			],
+			"Border width": [
+				"Épaisseur de la bordure"
+			],
+			"Button colour": [
+				"Couleur du bouton"
+			],
+			"Button text colour": [
+				"Couleur du texte du bouton"
+			],
+			"Card background": [
+				"Fond de la carte"
+			],
+			"Category list": [
+				"Liste des catégories"
+			],
+			"Category products": [
+				"Produits de catégorie"
+			],
+			"Chips": [
+				"Pastilles"
+			],
+			"Columns on a computer": [
+				"Colonnes sur ordinateur"
+			],
+			"Columns on a phone": [
+				"Colonnes sur téléphone"
+			],
+			"Columns on a tablet": [
+				"Colonnes sur tablette"
+			],
+			"Dashed": [
+				"Tirets"
+			],
+			"Deal of the day": [
+				"Offre du jour"
+			],
+			"Description": [
+				"Description"
+			],
+			"Design": [
+				"Design"
+			],
+			"Dish search": [
+				"Recherche de plats"
+			],
+			"Dish slider": [
+				"Carrousel de plats"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Des plats qui défilent sur le côté, avec des flèches."
+			],
+			"Dotted": [
+				"Pointillés"
+			],
+			"End": [
+				"Fin"
+			],
+			"Featured dishes": [
+				"Plats mis en avant"
+			],
+			"Floating cart": [
+				"Panier flottant"
+			],
+			"Heading": [
+				"Titre"
+			],
+			"Hide": [
+				"Masquer"
+			],
+			"How many dishes": [
+				"Combien de plats"
+			],
+			"Left (right on right-to-left sites)": [
+				"Gauche (droite sur les sites de droite à gauche)"
+			],
+			"Look": [
+				"Apparence"
+			],
+			"None": [
+				"Aucun"
+			],
+			"Normal": [
+				"Normal"
+			],
+			"On click": [
+				"Au clic"
+			],
+			"Open now badge": [
+				"Badge « Ouvert maintenant »"
+			],
+			"Open or closed, always up to date.": [
+				"Ouvert ou fermé, toujours à jour."
+			],
+			"Open the bitevio ordering page": [
+				"Ouvrir la page de commande bitevio"
+			],
+			"Open the order popup with this dish": [
+				"Ouvrir la fenêtre de commande avec ce plat"
+			],
+			"Open this dish in the main menu": [
+				"Ouvrir ce plat dans le menu principal"
+			],
+			"Order": [
+				"Commander"
+			],
+			"Phone and computer font": [
+				"Police du téléphone et de l'ordinateur"
+			],
+			"Photo": [
+				"Photo"
+			],
+			"Photo shape": [
+				"Forme de la photo"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Choisissez une ou plusieurs catégories, ou « Populaires », et affichez leurs plats."
+			],
+			"Popular": [
+				"Populaires"
+			],
+			"Price": [
+				"Prix"
+			],
+			"Price colour": [
+				"Couleur du prix"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Uniquement de vrais avis, affichés quand les clients ont accepté et à partir de 5 avis."
+			],
+			"Reviews": [
+				"Avis"
+			],
+			"Right (left on right-to-left sites)": [
+				"Droite (gauche sur les sites de droite à gauche)"
+			],
+			"Round": [
+				"Ronde"
+			],
+			"Search the menu": [
+				"Rechercher dans le menu"
+			],
+			"Serif": [
+				"Avec empattements"
+			],
+			"Shadow": [
+				"Ombre"
+			],
+			"Show": [
+				"Afficher"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"S'affiche quand vous avez saisi les liens des stores sur la page « Apparence » de ce plugin."
+			],
+			"Side": [
+				"Côté"
+			],
+			"Solid": [
+				"Plein"
+			],
+			"Space between cards": [
+				"Espace entre les cartes"
+			],
+			"Square": [
+				"Carrée"
+			],
+			"Start": [
+				"Début"
+			],
+			"Text in the search box": [
+				"Texte du champ de recherche"
+			],
+			"Text size": [
+				"Taille du texte"
+			],
+			"Text weight": [
+				"Graisse du texte"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Les plats marqués « Populaire » ou « Mis en avant »."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Les plats que vous avez marqués « Mis en avant » dans bitevio."
+			],
+			"The guest's basket, following them down the page.": [
+				"Le panier du client, qui le suit sur la page."
+			],
+			"Theme default": [
+				"Par défaut du thème"
+			],
+			"Tiles": [
+				"Tuiles"
+			],
+			"While the basket is empty": [
+				"Tant que le panier est vide"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Votre offre du jour avec compte à rebours. Masquée quand aucune offre n'est en cours."
+			]
+		}
+	}
+}

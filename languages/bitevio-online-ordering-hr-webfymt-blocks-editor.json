@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "hr",
+				"plural-forms": "nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);"
+			},
+			"Add to order": [
+				"Dodaj u narudžbu"
+			],
+			"Alignment": [
+				"Poravnanje"
+			],
+			"Allergens and nutrition": [
+				"Alergeni i nutritivne vrijednosti"
+			],
+			"As set in bitevio Ordering": [
+				"Prema postavkama bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Prema postavkama bitevio Ordering > Prikaz jelovnika"
+			],
+			"Automatic (on for your menu page)": [
+				"Automatski (uključeno za stranicu s jelovnikom)"
+			],
+			"Banner": [
+				"Natpis"
+			],
+			"Black": [
+				"Crna"
+			],
+			"Book a table": [
+				"Rezerviraj stol"
+			],
+			"Button": [
+				"Gumb"
+			],
+			"Button text": [
+				"Tekst gumba"
+			],
+			"Categories": [
+				"Kategorije"
+			],
+			"Category layout": [
+				"Raspored kategorija"
+			],
+			"Centre": [
+				"Sredina"
+			],
+			"Charcoal": [
+				"Antracit"
+			],
+			"Choose a dish": [
+				"Odaberi jelo"
+			],
+			"Choose your restaurant": [
+				"Odaberi restoran"
+			],
+			"Colour": [
+				"Boja"
+			],
+			"Columns on wide screens": [
+				"Stupci na širokim zaslonima"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Najprije poveži restoran: bitevio Ordering u administracijskom izborniku."
+			],
+			"Dark brown": [
+				"Tamnosmeđa"
+			],
+			"Dark grey": [
+				"Tamnosiva"
+			],
+			"Dish": [
+				"Jelo"
+			],
+			"Dishes": [
+				"Jela"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Od ruba do ruba preko cijelog zaslona. U Elementoru koristi sekciju pune širine."
+			],
+			"Font": [
+				"Font"
+			],
+			"Forest green": [
+				"Šumsko zelena"
+			],
+			"Full width": [
+				"Puna širina"
+			],
+			"Gift cards": [
+				"Poklon-bonovi"
+			],
+			"Grid": [
+				"Mreža"
+			],
+			"Guest links": [
+				"Poveznice za goste"
+			],
+			"Large": [
+				"Velike"
+			],
+			"Layout": [
+				"Raspored"
+			],
+			"Left": [
+				"Lijevo"
+			],
+			"List": [
+				"Popis"
+			],
+			"Medium": [
+				"Srednje"
+			],
+			"Most popular dishes (photo cards)": [
+				"Najpopularnija jela (kartice s fotografijom)"
+			],
+			"No photos": [
+				"Bez fotografija"
+			],
+			"None ticked = all categories.": [
+				"Ništa označeno = sve kategorije."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Ništa označeno = sva jela u odabranim kategorijama."
+			],
+			"Ocean blue": [
+				"Oceansko plava"
+			],
+			"Off": [
+				"Isključeno"
+			],
+			"Offer banner": [
+				"Natpis s ponudom"
+			],
+			"On": [
+				"Uključeno"
+			],
+			"One long list (old)": [
+				"Jedan dugi popis (staro)"
+			],
+			"Only the open/closed badge": [
+				"Samo oznaka otvoreno/zatvoreno"
+			],
+			"Opening hours": [
+				"Radno vrijeme"
+			],
+			"Opens at": [
+				"Otvara se kod"
+			],
+			"Order now": [
+				"Naruči sada"
+			],
+			"Order online": [
+				"Naruči online"
+			],
+			"Photo above the text": [
+				"Fotografija iznad teksta"
+			],
+			"Photo beside the text": [
+				"Fotografija uz tekst"
+			],
+			"Photo size": [
+				"Veličina fotografija"
+			],
+			"Plum": [
+				"Šljiva"
+			],
+			"Right": [
+				"Desno"
+			],
+			"Roundness of corners": [
+				"Zaobljenost kutova"
+			],
+			"Show category names": [
+				"Prikaži nazive kategorija"
+			],
+			"Show descriptions": [
+				"Prikaži opise"
+			],
+			"Show photos": [
+				"Prikaži fotografije"
+			],
+			"Show the order button": [
+				"Prikaži gumb za naručivanje"
+			],
+			"Show the title": [
+				"Prikaži naslov"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Prikazuje ponudu koja je trenutačno uključena (izrađenu na bitevio nadzornoj ploči pod Ponude). Ako nijedna ponuda nije uključena, posjetitelji ne vide ništa."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Prikazuje jela odabrana u bitevio > Jelovnik na web-stranici ili ona označena kao Popularno."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Prikazuje karticu vjernosti kad je uključena na bitevio nadzornoj ploči. Ocjene gostiju zvjezdicama ovdje se nikada ne prikazuju: gostima je rečeno da ih vidiš samo ti."
+			],
+			"Small": [
+				"Male"
+			],
+			"Stamp card": [
+				"Kartica vjernosti"
+			],
+			"Style": [
+				"Stil"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Kartice: jela se mijenjaju na mjestu (novo)"
+			],
+			"Teal": [
+				"Plavozelena"
+			],
+			"Text": [
+				"Tekst"
+			],
+			"Text colour": [
+				"Boja teksta"
+			],
+			"The first one that is on": [
+				"Prva uključena"
+			],
+			"The second one": [
+				"Druga"
+			],
+			"The theme's font": [
+				"Font teme"
+			],
+			"The third one": [
+				"Treća"
+			],
+			"Tomato red": [
+				"Rajčica crvena"
+			],
+			"Which offer": [
+				"Koja ponuda"
+			],
+			"Whole menu": [
+				"Cijeli jelovnik"
+			],
+			"bitevio font (Poppins)": [
+				"bitevio font (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Klik filtrira Proizvode kategorije na istoj stranici ili otvara jelovnik kod te kategorije."
+			],
+			"A search box for your menu.": [
+				"Polje za pretraživanje tvog jelovnika."
+			],
+			"Allergens": [
+				"Alergeni"
+			],
+			"App download buttons": [
+				"Gumbi za preuzimanje aplikacije"
+			],
+			"Bold": [
+				"Podebljano"
+			],
+			"Border colour": [
+				"Boja obruba"
+			],
+			"Border style": [
+				"Stil obruba"
+			],
+			"Border width": [
+				"Debljina obruba"
+			],
+			"Button colour": [
+				"Boja gumba"
+			],
+			"Button text colour": [
+				"Boja teksta gumba"
+			],
+			"Card background": [
+				"Pozadina kartice"
+			],
+			"Category list": [
+				"Popis kategorija"
+			],
+			"Category products": [
+				"Proizvodi kategorije"
+			],
+			"Chips": [
+				"Oznake"
+			],
+			"Columns on a computer": [
+				"Stupci na računalu"
+			],
+			"Columns on a phone": [
+				"Stupci na mobitelu"
+			],
+			"Columns on a tablet": [
+				"Stupci na tabletu"
+			],
+			"Dashed": [
+				"Isprekidano"
+			],
+			"Deal of the day": [
+				"Ponuda dana"
+			],
+			"Description": [
+				"Opis"
+			],
+			"Design": [
+				"Dizajn"
+			],
+			"Dish search": [
+				"Pretraživanje jela"
+			],
+			"Dish slider": [
+				"Klizač jela"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Jela koja klize u stranu, sa strelicama."
+			],
+			"Dotted": [
+				"Točkasto"
+			],
+			"End": [
+				"Kraj"
+			],
+			"Featured dishes": [
+				"Istaknuta jela"
+			],
+			"Floating cart": [
+				"Plutajuća košarica"
+			],
+			"Heading": [
+				"Naslov"
+			],
+			"Hide": [
+				"Sakrij"
+			],
+			"How many dishes": [
+				"Koliko jela"
+			],
+			"Left (right on right-to-left sites)": [
+				"Lijevo (desno na stranicama zdesna nalijevo)"
+			],
+			"Look": [
+				"Izgled"
+			],
+			"None": [
+				"Nijedan"
+			],
+			"Normal": [
+				"Normalno"
+			],
+			"On click": [
+				"Na klik"
+			],
+			"Open now badge": [
+				"Oznaka „Sada otvoreno”"
+			],
+			"Open or closed, always up to date.": [
+				"Otvoreno ili zatvoreno, uvijek ažurno."
+			],
+			"Open the bitevio ordering page": [
+				"Otvori bitevio stranicu za narudžbe"
+			],
+			"Open the order popup with this dish": [
+				"Otvori prozor za narudžbu s ovim jelom"
+			],
+			"Open this dish in the main menu": [
+				"Otvori ovo jelo u glavnom jelovniku"
+			],
+			"Order": [
+				"Naruči"
+			],
+			"Phone and computer font": [
+				"Font mobitela i računala"
+			],
+			"Photo": [
+				"Fotografija"
+			],
+			"Photo shape": [
+				"Oblik fotografije"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Odaberi jednu ili više kategorija, ili „Popularno”, i prikaži njihova jela."
+			],
+			"Popular": [
+				"Popularno"
+			],
+			"Price": [
+				"Cijena"
+			],
+			"Price colour": [
+				"Boja cijene"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Samo stvarne ocjene, prikazane kad su gosti pristali i od 5 ocjena."
+			],
+			"Reviews": [
+				"Recenzije"
+			],
+			"Right (left on right-to-left sites)": [
+				"Desno (lijevo na stranicama zdesna nalijevo)"
+			],
+			"Round": [
+				"Okrugla"
+			],
+			"Search the menu": [
+				"Pretraži jelovnik"
+			],
+			"Serif": [
+				"Serifni"
+			],
+			"Shadow": [
+				"Sjena"
+			],
+			"Show": [
+				"Prikaži"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Pojavljuje se kad upišeš poveznice trgovina na stranici „Izgled” ovog dodatka."
+			],
+			"Side": [
+				"Strana"
+			],
+			"Solid": [
+				"Puno"
+			],
+			"Space between cards": [
+				"Razmak između kartica"
+			],
+			"Square": [
+				"Kvadratna"
+			],
+			"Start": [
+				"Početak"
+			],
+			"Text in the search box": [
+				"Tekst u polju za pretraživanje"
+			],
+			"Text size": [
+				"Veličina teksta"
+			],
+			"Text weight": [
+				"Debljina teksta"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Jela označena kao „Popularno” ili „Istaknuto”."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Jela koja si u bitevio označio kao „Istaknuta”."
+			],
+			"The guest's basket, following them down the page.": [
+				"Košarica gosta koja ga prati niz stranicu."
+			],
+			"Theme default": [
+				"Zadano u temi"
+			],
+			"Tiles": [
+				"Pločice"
+			],
+			"While the basket is empty": [
+				"Dok je košarica prazna"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Tvoja ponuda dana s odbrojavanjem. Skrivena kad nema ponude."
+			]
+		}
+	}
+}

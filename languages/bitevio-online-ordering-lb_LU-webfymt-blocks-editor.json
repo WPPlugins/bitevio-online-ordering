@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "lb_LU",
+				"plural-forms": "nplurals=2; plural=(n != 1);"
+			},
+			"Add to order": [
+				"An d'Bestellung"
+			],
+			"Alignment": [
+				"Ausriichtung"
+			],
+			"Allergens and nutrition": [
+				"Allergenen an Ernärung"
+			],
+			"As set in bitevio Ordering": [
+				"Wéi a bitevio Ordering agestallt"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Wéi a bitevio Ordering agestallt > Kaartenusiicht"
+			],
+			"Automatic (on for your menu page)": [
+				"Automatesch (un fir Är Kaartesäit)"
+			],
+			"Banner": [
+				"Banner"
+			],
+			"Black": [
+				"Schwaarz"
+			],
+			"Book a table": [
+				"En Dësch reservéieren"
+			],
+			"Button": [
+				"Knäppchen"
+			],
+			"Button text": [
+				"Text vum Knäppchen"
+			],
+			"Categories": [
+				"Kategorien"
+			],
+			"Category layout": [
+				"Layout vun de Kategorien"
+			],
+			"Centre": [
+				"Mëtt"
+			],
+			"Charcoal": [
+				"Anthrazit"
+			],
+			"Choose a dish": [
+				"Eng Plat wielen"
+			],
+			"Choose your restaurant": [
+				"Wielt Äert Restaurant"
+			],
+			"Colour": [
+				"Faarf"
+			],
+			"Columns on wide screens": [
+				"Kolonnen op breeden Ecranen"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Verbannt fir d'éischt Äert Restaurant: bitevio Ordering am Admin-Menü."
+			],
+			"Dark brown": [
+				"Donkelbrong"
+			],
+			"Dark grey": [
+				"Donkelgro"
+			],
+			"Dish": [
+				"Plat"
+			],
+			"Dishes": [
+				"Platen"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Vu Rand zu Rand iwwer de ganzen Ecran. Benotzt an Elementor eng Sektioun mat voller Breet."
+			],
+			"Font": [
+				"Schrëft"
+			],
+			"Forest green": [
+				"Bëschgréng"
+			],
+			"Full width": [
+				"Voll Breet"
+			],
+			"Gift cards": [
+				"Kaddosbongen"
+			],
+			"Grid": [
+				"Gitter"
+			],
+			"Guest links": [
+				"Linke fir Gäscht"
+			],
+			"Large": [
+				"Grouss"
+			],
+			"Layout": [
+				"Layout"
+			],
+			"Left": [
+				"Lénks"
+			],
+			"List": [
+				"Lëscht"
+			],
+			"Medium": [
+				"Mëttel"
+			],
+			"Most popular dishes (photo cards)": [
+				"Déi beléiftste Platen (Fotokaarten)"
+			],
+			"No photos": [
+				"Keng Fotoen"
+			],
+			"None ticked = all categories.": [
+				"Näischt ugekräizt = all Kategorien."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Näischt ugekräizt = all Platen aus de gewielte Kategorien."
+			],
+			"Ocean blue": [
+				"Ozeanblo"
+			],
+			"Off": [
+				"Aus"
+			],
+			"Offer banner": [
+				"Offerbanner"
+			],
+			"On": [
+				"Un"
+			],
+			"One long list (old)": [
+				"Eng laang Lëscht (al)"
+			],
+			"Only the open/closed badge": [
+				"Nëmmen de Badge op/zou"
+			],
+			"Opening hours": [
+				"Ëffnungszäiten"
+			],
+			"Opens at": [
+				"Geet op bei"
+			],
+			"Order now": [
+				"Elo bestellen"
+			],
+			"Order online": [
+				"Online bestellen"
+			],
+			"Photo above the text": [
+				"Foto iwwer dem Text"
+			],
+			"Photo beside the text": [
+				"Foto nieft dem Text"
+			],
+			"Photo size": [
+				"Gréisst vun de Fotoen"
+			],
+			"Plum": [
+				"Promm"
+			],
+			"Right": [
+				"Riets"
+			],
+			"Roundness of corners": [
+				"Ronnung vun den Ecken"
+			],
+			"Show category names": [
+				"Nimm vun de Kategorie weisen"
+			],
+			"Show descriptions": [
+				"Beschreiwunge weisen"
+			],
+			"Show photos": [
+				"Fotoe weisen"
+			],
+			"Show the order button": [
+				"Bestellknäppchen weisen"
+			],
+			"Show the title": [
+				"Titel weisen"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Weist eng Offer, déi elo un ass (an Ärem bitevio-Dashboard ënner Offeren erstallt). Wann keng Offer un ass, gesinn d'Visiteuren näischt."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Weist d'Platen, déi a bitevio > Kaart op Ärer Websäit gewielt goufen, oder déi als Beléift markéiert."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Weist Är Stempelkaart, wa se an Ärem bitevio-Dashboard ageschalt ass. Stäre-Bewäertunge vu Gäscht ginn hei ni gewisen: de Gäscht gouf gesot, datt nëmmen Dir se gesitt."
+			],
+			"Small": [
+				"Kleng"
+			],
+			"Stamp card": [
+				"Stempelkaart"
+			],
+			"Style": [
+				"Stil"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Tabs: d'Platen wiesselen op der Plaz (nei)"
+			],
+			"Teal": [
+				"Petrol"
+			],
+			"Text": [
+				"Text"
+			],
+			"Text colour": [
+				"Textfaarf"
+			],
+			"The first one that is on": [
+				"Déi éischt, déi un ass"
+			],
+			"The second one": [
+				"Déi zweet"
+			],
+			"The theme's font": [
+				"D'Schrëft vum Theme"
+			],
+			"The third one": [
+				"Déi drëtt"
+			],
+			"Tomato red": [
+				"Tomatenrout"
+			],
+			"Which offer": [
+				"Wéi eng Offer"
+			],
+			"Whole menu": [
+				"Ganz Kaart"
+			],
+			"bitevio font (Poppins)": [
+				"bitevio-Schrëft (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"E Klick filtert d'Kategorie-Produkter op derselwechter Säit oder mécht d'Menü bei där Kategorie op."
+			],
+			"A search box for your menu.": [
+				"E Sichfeld fir Äert Menü."
+			],
+			"Allergens": [
+				"Allergener"
+			],
+			"App download buttons": [
+				"Knäppercher fir d'App erofzelueden"
+			],
+			"Bold": [
+				"Fett"
+			],
+			"Border colour": [
+				"Faarf vum Rand"
+			],
+			"Border style": [
+				"Stil vum Rand"
+			],
+			"Border width": [
+				"Breet vum Rand"
+			],
+			"Button colour": [
+				"Faarf vum Knäppchen"
+			],
+			"Button text colour": [
+				"Textfaarf vum Knäppchen"
+			],
+			"Card background": [
+				"Hannergrond vun der Kaart"
+			],
+			"Category list": [
+				"Kategorielëscht"
+			],
+			"Category products": [
+				"Kategorie-Produkter"
+			],
+			"Chips": [
+				"Etiketten"
+			],
+			"Columns on a computer": [
+				"Kolonnen um Computer"
+			],
+			"Columns on a phone": [
+				"Kolonnen um Handy"
+			],
+			"Columns on a tablet": [
+				"Kolonnen um Tablet"
+			],
+			"Dashed": [
+				"Gestrachelt"
+			],
+			"Deal of the day": [
+				"Offer vum Dag"
+			],
+			"Description": [
+				"Beschreiwung"
+			],
+			"Design": [
+				"Design"
+			],
+			"Dish search": [
+				"Platesich"
+			],
+			"Dish slider": [
+				"Platen-Slider"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Platen, déi op d'Säit rutschen, mat Feiler."
+			],
+			"Dotted": [
+				"Gepunkt"
+			],
+			"End": [
+				"Enn"
+			],
+			"Featured dishes": [
+				"Recommandéiert Platen"
+			],
+			"Floating cart": [
+				"Schwiewende Kuerf"
+			],
+			"Heading": [
+				"Iwwerschrëft"
+			],
+			"Hide": [
+				"Verstoppen"
+			],
+			"How many dishes": [
+				"Wéi vill Platen"
+			],
+			"Left (right on right-to-left sites)": [
+				"Lénks (riets op Säite vu riets no lénks)"
+			],
+			"Look": [
+				"Ausgesinn"
+			],
+			"None": [
+				"Keen"
+			],
+			"Normal": [
+				"Normal"
+			],
+			"On click": [
+				"Beim Klick"
+			],
+			"Open now badge": [
+				"Badge „Elo op“"
+			],
+			"Open or closed, always up to date.": [
+				"Op oder zou, ëmmer aktuell."
+			],
+			"Open the bitevio ordering page": [
+				"D'bitevio-Bestellsäit opmaachen"
+			],
+			"Open the order popup with this dish": [
+				"D'Bestellfënster mat dëser Plat opmaachen"
+			],
+			"Open this dish in the main menu": [
+				"Dës Plat am Haaptmenü opmaachen"
+			],
+			"Order": [
+				"Bestellen"
+			],
+			"Phone and computer font": [
+				"Schrëft vum Handy a Computer"
+			],
+			"Photo": [
+				"Foto"
+			],
+			"Photo shape": [
+				"Form vun der Foto"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Wielt eng oder méi Kategorien, oder „Beléift“, a weist hir Platen."
+			],
+			"Popular": [
+				"Beléift"
+			],
+			"Price": [
+				"Präis"
+			],
+			"Price colour": [
+				"Präisfaarf"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Nëmme richteg Bewäertungen, ugewisen wann d'Gäscht averstane waren an ab 5 Bewäertungen."
+			],
+			"Reviews": [
+				"Bewäertungen"
+			],
+			"Right (left on right-to-left sites)": [
+				"Riets (lénks op Säite vu riets no lénks)"
+			],
+			"Round": [
+				"Ronn"
+			],
+			"Search the menu": [
+				"Am Menü sichen"
+			],
+			"Serif": [
+				"Serif"
+			],
+			"Shadow": [
+				"Schied"
+			],
+			"Show": [
+				"Weisen"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Erschéngt, wann Dir d'Store-Linken op der Säit „Ausgesinn“ vun dësem Plugin aginn hutt."
+			],
+			"Side": [
+				"Säit"
+			],
+			"Solid": [
+				"Duerchgezunn"
+			],
+			"Space between cards": [
+				"Ofstand tëscht de Kaarten"
+			],
+			"Square": [
+				"Véiereckeg"
+			],
+			"Start": [
+				"Ufank"
+			],
+			"Text in the search box": [
+				"Text am Sichfeld"
+			],
+			"Text size": [
+				"Textgréisst"
+			],
+			"Text weight": [
+				"Textdicht"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"D'Platen, déi als „Beléift“ oder „Recommandéiert“ markéiert sinn."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"D'Platen, déi Dir an bitevio als „Recommandéiert“ markéiert hutt."
+			],
+			"The guest's basket, following them down the page.": [
+				"De Kuerf vum Gaascht, deen him op der Säit nogeet."
+			],
+			"Theme default": [
+				"Standard vum Theme"
+			],
+			"Tiles": [
+				"Kacheln"
+			],
+			"While the basket is empty": [
+				"Soulaang de Kuerf eidel ass"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Är Offer vum Dag mat Countdown. Verstoppt, wann keng Offer leeft."
+			]
+		}
+	}
+}

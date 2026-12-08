@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-24 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "el",
+				"plural-forms": "nplurals=2; plural=(n != 1);"
+			},
+			"Add to order": [
+				"Προσθήκη στην παραγγελία"
+			],
+			"Alignment": [
+				"Στοίχιση"
+			],
+			"Allergens and nutrition": [
+				"Αλλεργιογόνα και διατροφή"
+			],
+			"As set in bitevio Ordering": [
+				"Όπως στο bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Όπως ορίστηκε στο bitevio Ordering > Εμφάνιση μενού"
+			],
+			"Automatic (on for your menu page)": [
+				"Αυτόματα (ενεργό στη σελίδα μενού σας)"
+			],
+			"Banner": [
+				"Banner"
+			],
+			"Black": [
+				"Μαύρο"
+			],
+			"Book a table": [
+				"Κράτηση τραπεζιού"
+			],
+			"Button": [
+				"Κουμπί"
+			],
+			"Button text": [
+				"Κείμενο κουμπιού"
+			],
+			"Categories": [
+				"Κατηγορίες"
+			],
+			"Category layout": [
+				"Διάταξη κατηγοριών"
+			],
+			"Centre": [
+				"Κέντρο"
+			],
+			"Charcoal": [
+				"Ανθρακί"
+			],
+			"Choose a dish": [
+				"Επιλέξτε πιάτο"
+			],
+			"Choose your restaurant": [
+				"Επιλέξτε εστιατόριο"
+			],
+			"Colour": [
+				"Χρώμα"
+			],
+			"Columns on wide screens": [
+				"Στήλες σε φαρδιές οθόνες"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Συνδέστε πρώτα το εστιατόριό σας: bitevio Ordering στο μενού διαχείρισης."
+			],
+			"Dark brown": [
+				"Σκούρο καφέ"
+			],
+			"Dark grey": [
+				"Σκούρο γκρι"
+			],
+			"Dish": [
+				"Πιάτο"
+			],
+			"Dishes": [
+				"Πιάτα"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Από άκρη σε άκρη σε όλη την οθόνη. Στο Elementor, χρησιμοποιήστε ενότητα πλήρους πλάτους."
+			],
+			"Font": [
+				"Γραμματοσειρά"
+			],
+			"Forest green": [
+				"Πράσινο δάσους"
+			],
+			"Full width": [
+				"Πλήρες πλάτος"
+			],
+			"Gift cards": [
+				"Δωροκάρτες"
+			],
+			"Grid": [
+				"Πλέγμα"
+			],
+			"Guest links": [
+				"Σύνδεσμοι για πελάτες"
+			],
+			"Large": [
+				"Μεγάλες"
+			],
+			"Layout": [
+				"Διάταξη"
+			],
+			"Left": [
+				"Αριστερά"
+			],
+			"List": [
+				"Λίστα"
+			],
+			"Medium": [
+				"Μεσαίες"
+			],
+			"Most popular dishes (photo cards)": [
+				"Τα πιο δημοφιλή πιάτα (κάρτες με φωτογραφία)"
+			],
+			"No photos": [
+				"Χωρίς φωτογραφίες"
+			],
+			"None ticked = all categories.": [
+				"Καμία επιλογή = όλες οι κατηγορίες."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Καμία επιλογή = κάθε πιάτο των επιλεγμένων κατηγοριών."
+			],
+			"Ocean blue": [
+				"Μπλε ωκεανού"
+			],
+			"Off": [
+				"Ανενεργό"
+			],
+			"Offer banner": [
+				"Banner προσφοράς"
+			],
+			"On": [
+				"Ενεργό"
+			],
+			"One long list (old)": [
+				"Μία μεγάλη λίστα (παλιό)"
+			],
+			"Only the open/closed badge": [
+				"Μόνο η ένδειξη Ανοιχτά/Κλειστά"
+			],
+			"Opening hours": [
+				"Ωράριο λειτουργίας"
+			],
+			"Opens at": [
+				"Ανοίγει στο"
+			],
+			"Order now": [
+				"Παραγγελία τώρα"
+			],
+			"Order online": [
+				"Παραγγελία online"
+			],
+			"Photo above the text": [
+				"Φωτογραφία πάνω από το κείμενο"
+			],
+			"Photo beside the text": [
+				"Φωτογραφία δίπλα στο κείμενο"
+			],
+			"Photo size": [
+				"Μέγεθος φωτογραφίας"
+			],
+			"Plum": [
+				"Δαμασκηνί"
+			],
+			"Right": [
+				"Δεξιά"
+			],
+			"Roundness of corners": [
+				"Στρογγύλεμα γωνιών"
+			],
+			"Show category names": [
+				"Εμφάνιση ονομάτων κατηγοριών"
+			],
+			"Show descriptions": [
+				"Εμφάνιση περιγραφών"
+			],
+			"Show photos": [
+				"Εμφάνιση φωτογραφιών"
+			],
+			"Show the order button": [
+				"Εμφάνιση κουμπιού παραγγελίας"
+			],
+			"Show the title": [
+				"Εμφάνιση τίτλου"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Εμφανίζει μια προσφορά που ισχύει τώρα (από τον πίνακα ελέγχου bitevio, στις Προσφορές). Αν δεν ισχύει καμία, οι επισκέπτες δεν βλέπουν τίποτα."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Εμφανίζει τα πιάτα που επιλέξατε στο bitevio > Μενού στον ιστότοπό σας ή όσα έχουν σήμανση Δημοφιλές."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Εμφανίζει την κάρτα σφραγίδων σας όταν είναι ενεργή στον πίνακα ελέγχου bitevio. Οι βαθμολογίες των πελατών δεν εμφανίζονται ποτέ εδώ: οι πελάτες ενημερώθηκαν ότι τις βλέπετε μόνο εσείς."
+			],
+			"Small": [
+				"Μικρές"
+			],
+			"Stamp card": [
+				"Κάρτα σφραγίδων"
+			],
+			"Style": [
+				"Στυλ"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Καρτέλες: τα πιάτα αλλάζουν στη θέση τους (νέο)"
+			],
+			"Teal": [
+				"Πετρόλ"
+			],
+			"Text": [
+				"Κείμενο"
+			],
+			"Text colour": [
+				"Χρώμα κειμένου"
+			],
+			"The first one that is on": [
+				"Η πρώτη που ισχύει τώρα"
+			],
+			"The second one": [
+				"Η δεύτερη"
+			],
+			"The theme's font": [
+				"Η γραμματοσειρά του θέματος"
+			],
+			"The third one": [
+				"Η τρίτη"
+			],
+			"Tomato red": [
+				"Κόκκινο ντομάτας"
+			],
+			"Which offer": [
+				"Ποια προσφορά"
+			],
+			"Whole menu": [
+				"Όλο το μενού"
+			],
+			"bitevio font (Poppins)": [
+				"Γραμματοσειρά bitevio (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Ένα κλικ φιλτράρει τα Προϊόντα κατηγορίας στην ίδια σελίδα ή ανοίγει το μενού σε αυτή την κατηγορία."
+			],
+			"A search box for your menu.": [
+				"Ένα πεδίο αναζήτησης για το μενού σας."
+			],
+			"Allergens": [
+				"Αλλεργιογόνα"
+			],
+			"App download buttons": [
+				"Κουμπιά λήψης εφαρμογής"
+			],
+			"Bold": [
+				"Έντονα"
+			],
+			"Border colour": [
+				"Χρώμα περιγράμματος"
+			],
+			"Border style": [
+				"Στυλ περιγράμματος"
+			],
+			"Border width": [
+				"Πάχος περιγράμματος"
+			],
+			"Button colour": [
+				"Χρώμα κουμπιού"
+			],
+			"Button text colour": [
+				"Χρώμα κειμένου κουμπιού"
+			],
+			"Card background": [
+				"Φόντο κάρτας"
+			],
+			"Category list": [
+				"Λίστα κατηγοριών"
+			],
+			"Category products": [
+				"Προϊόντα κατηγορίας"
+			],
+			"Chips": [
+				"Ετικέτες"
+			],
+			"Columns on a computer": [
+				"Στήλες σε υπολογιστή"
+			],
+			"Columns on a phone": [
+				"Στήλες σε κινητό"
+			],
+			"Columns on a tablet": [
+				"Στήλες σε tablet"
+			],
+			"Dashed": [
+				"Διακεκομμένο"
+			],
+			"Deal of the day": [
+				"Προσφορά της ημέρας"
+			],
+			"Description": [
+				"Περιγραφή"
+			],
+			"Design": [
+				"Σχεδίαση"
+			],
+			"Dish search": [
+				"Αναζήτηση πιάτων"
+			],
+			"Dish slider": [
+				"Slider πιάτων"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Πιάτα που κυλούν στο πλάι, με βέλη."
+			],
+			"Dotted": [
+				"Με τελείες"
+			],
+			"End": [
+				"Τέλος"
+			],
+			"Featured dishes": [
+				"Προτεινόμενα πιάτα"
+			],
+			"Floating cart": [
+				"Πλωτό καλάθι"
+			],
+			"Heading": [
+				"Επικεφαλίδα"
+			],
+			"Hide": [
+				"Απόκρυψη"
+			],
+			"How many dishes": [
+				"Πόσα πιάτα"
+			],
+			"Left (right on right-to-left sites)": [
+				"Αριστερά (δεξιά σε ιστότοπους από δεξιά προς αριστερά)"
+			],
+			"Look": [
+				"Εμφάνιση"
+			],
+			"None": [
+				"Κανένα"
+			],
+			"Normal": [
+				"Κανονικά"
+			],
+			"On click": [
+				"Στο κλικ"
+			],
+			"Open now badge": [
+				"Σήμα «Ανοιχτά τώρα»"
+			],
+			"Open or closed, always up to date.": [
+				"Ανοιχτά ή κλειστά, πάντα ενημερωμένο."
+			],
+			"Open the bitevio ordering page": [
+				"Άνοιγμα της σελίδας παραγγελιών bitevio"
+			],
+			"Open the order popup with this dish": [
+				"Άνοιγμα του παραθύρου παραγγελίας με αυτό το πιάτο"
+			],
+			"Open this dish in the main menu": [
+				"Άνοιγμα αυτού του πιάτου στο κύριο μενού"
+			],
+			"Order": [
+				"Παραγγελία"
+			],
+			"Phone and computer font": [
+				"Γραμματοσειρά κινητού και υπολογιστή"
+			],
+			"Photo": [
+				"Φωτογραφία"
+			],
+			"Photo shape": [
+				"Σχήμα φωτογραφίας"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Επιλέξτε μία ή περισσότερες κατηγορίες ή «Δημοφιλή» και εμφανίστε τα πιάτα τους."
+			],
+			"Popular": [
+				"Δημοφιλή"
+			],
+			"Price": [
+				"Τιμή"
+			],
+			"Price colour": [
+				"Χρώμα τιμής"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Μόνο πραγματικές αξιολογήσεις, όταν οι πελάτες συμφώνησαν και από 5 αξιολογήσεις."
+			],
+			"Reviews": [
+				"Αξιολογήσεις"
+			],
+			"Right (left on right-to-left sites)": [
+				"Δεξιά (αριστερά σε ιστότοπους από δεξιά προς αριστερά)"
+			],
+			"Round": [
+				"Στρογγυλό"
+			],
+			"Search the menu": [
+				"Αναζήτηση στο μενού"
+			],
+			"Serif": [
+				"Serif"
+			],
+			"Shadow": [
+				"Σκιά"
+			],
+			"Show": [
+				"Εμφάνιση"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Εμφανίζεται όταν έχετε γράψει τους συνδέσμους καταστημάτων στη σελίδα «Εμφάνιση» αυτού του πρόσθετου."
+			],
+			"Side": [
+				"Πλευρά"
+			],
+			"Solid": [
+				"Συμπαγές"
+			],
+			"Space between cards": [
+				"Απόσταση μεταξύ καρτών"
+			],
+			"Square": [
+				"Τετράγωνο"
+			],
+			"Start": [
+				"Αρχή"
+			],
+			"Text in the search box": [
+				"Κείμενο στο πεδίο αναζήτησης"
+			],
+			"Text size": [
+				"Μέγεθος κειμένου"
+			],
+			"Text weight": [
+				"Πάχος κειμένου"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Τα πιάτα με την ένδειξη «Δημοφιλή» ή «Προτεινόμενα»."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Τα πιάτα που σημειώσατε ως «Προτεινόμενα» στο bitevio."
+			],
+			"The guest's basket, following them down the page.": [
+				"Το καλάθι του πελάτη, που τον ακολουθεί στη σελίδα."
+			],
+			"Theme default": [
+				"Προεπιλογή θέματος"
+			],
+			"Tiles": [
+				"Πλακίδια"
+			],
+			"While the basket is empty": [
+				"Όσο το καλάθι είναι άδειο"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Η προσφορά της ημέρας με αντίστροφη μέτρηση. Κρυμμένη όταν δεν τρέχει προσφορά."
+			]
+		}
+	}
+}

@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "nl_NL_formal",
+				"plural-forms": "nplurals=2; plural=(n != 1);"
+			},
+			"Add to order": [
+				"Toevoegen aan bestelling"
+			],
+			"Alignment": [
+				"Uitlijning"
+			],
+			"Allergens and nutrition": [
+				"Allergenen en voeding"
+			],
+			"As set in bitevio Ordering": [
+				"Zoals ingesteld in bitevio Ordering"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Zoals ingesteld in bitevio Ordering > Menuweergave"
+			],
+			"Automatic (on for your menu page)": [
+				"Automatisch (aan voor uw menukaartpagina)"
+			],
+			"Banner": [
+				"Banner"
+			],
+			"Black": [
+				"Zwart"
+			],
+			"Book a table": [
+				"Tafel reserveren"
+			],
+			"Button": [
+				"Knop"
+			],
+			"Button text": [
+				"Knoptekst"
+			],
+			"Categories": [
+				"Categorieën"
+			],
+			"Category layout": [
+				"Indeling van de categorieën"
+			],
+			"Centre": [
+				"Midden"
+			],
+			"Charcoal": [
+				"Antraciet"
+			],
+			"Choose a dish": [
+				"Kies een gerecht"
+			],
+			"Choose your restaurant": [
+				"Kies je restaurant"
+			],
+			"Colour": [
+				"Kleur"
+			],
+			"Columns on wide screens": [
+				"Kolommen op brede schermen"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Koppel eerst uw restaurant: bitevio Ordering in het beheermenu."
+			],
+			"Dark brown": [
+				"Donkerbruin"
+			],
+			"Dark grey": [
+				"Donkergrijs"
+			],
+			"Dish": [
+				"Gerecht"
+			],
+			"Dishes": [
+				"Gerechten"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Van rand tot rand over het hele scherm. Gebruik in Elementor een sectie over de volle breedte."
+			],
+			"Font": [
+				"Lettertype"
+			],
+			"Forest green": [
+				"Bosgroen"
+			],
+			"Full width": [
+				"Volle breedte"
+			],
+			"Gift cards": [
+				"Cadeaukaarten"
+			],
+			"Grid": [
+				"Raster"
+			],
+			"Guest links": [
+				"Links voor gasten"
+			],
+			"Large": [
+				"Groot"
+			],
+			"Layout": [
+				"Indeling"
+			],
+			"Left": [
+				"Links"
+			],
+			"List": [
+				"Lijst"
+			],
+			"Medium": [
+				"Middel"
+			],
+			"Most popular dishes (photo cards)": [
+				"Populairste gerechten (fotokaarten)"
+			],
+			"No photos": [
+				"Geen foto's"
+			],
+			"None ticked = all categories.": [
+				"Niets aangevinkt = alle categorieën."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Niets aangevinkt = alle gerechten in de gekozen categorieën."
+			],
+			"Ocean blue": [
+				"Oceaanblauw"
+			],
+			"Off": [
+				"Uit"
+			],
+			"Offer banner": [
+				"Aanbiedingsbanner"
+			],
+			"On": [
+				"Aan"
+			],
+			"One long list (old)": [
+				"Eén lange lijst (oud)"
+			],
+			"Only the open/closed badge": [
+				"Alleen het label open/gesloten"
+			],
+			"Opening hours": [
+				"Openingstijden"
+			],
+			"Opens at": [
+				"Opent bij"
+			],
+			"Order now": [
+				"Nu bestellen"
+			],
+			"Order online": [
+				"Online bestellen"
+			],
+			"Photo above the text": [
+				"Foto boven de tekst"
+			],
+			"Photo beside the text": [
+				"Foto naast de tekst"
+			],
+			"Photo size": [
+				"Fotogrootte"
+			],
+			"Plum": [
+				"Pruim"
+			],
+			"Right": [
+				"Rechts"
+			],
+			"Roundness of corners": [
+				"Ronding van de hoeken"
+			],
+			"Show category names": [
+				"Categorienamen tonen"
+			],
+			"Show descriptions": [
+				"Beschrijvingen tonen"
+			],
+			"Show photos": [
+				"Foto's tonen"
+			],
+			"Show the order button": [
+				"De bestelknop tonen"
+			],
+			"Show the title": [
+				"De titel tonen"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Toont een aanbieding die nu aan staat (gemaakt in uw bitevio-dashboard bij Aanbiedingen). Staat er geen aanbieding aan, dan zien bezoekers niets."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Toont de gerechten die in bitevio > Menukaart op uw site zijn gekozen, of de gerechten gemarkeerd als Populair."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Toont uw stempelkaart als die aan staat in uw bitevio-dashboard. Sterbeoordelingen van gasten worden hier nooit getoond: gasten is verteld dat alleen u ze ziet."
+			],
+			"Small": [
+				"Klein"
+			],
+			"Stamp card": [
+				"Stempelkaart"
+			],
+			"Style": [
+				"Stijl"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Tabbladen: de gerechten wisselen ter plekke (nieuw)"
+			],
+			"Teal": [
+				"Petrol"
+			],
+			"Text": [
+				"Tekst"
+			],
+			"Text colour": [
+				"Tekstkleur"
+			],
+			"The first one that is on": [
+				"De eerste die aan staat"
+			],
+			"The second one": [
+				"De tweede"
+			],
+			"The theme's font": [
+				"Het lettertype van het thema"
+			],
+			"The third one": [
+				"De derde"
+			],
+			"Tomato red": [
+				"Tomatenrood"
+			],
+			"Which offer": [
+				"Welke aanbieding"
+			],
+			"Whole menu": [
+				"Hele menukaart"
+			],
+			"bitevio font (Poppins)": [
+				"bitevio-lettertype (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Een klik filtert de Categorieproducten op dezelfde pagina of opent het menu bij die categorie."
+			],
+			"A search box for your menu.": [
+				"Een zoekvak voor uw menu."
+			],
+			"Allergens": [
+				"Allergenen"
+			],
+			"App download buttons": [
+				"Downloadknoppen voor de app"
+			],
+			"Bold": [
+				"Vet"
+			],
+			"Border colour": [
+				"Randkleur"
+			],
+			"Border style": [
+				"Randstijl"
+			],
+			"Border width": [
+				"Randdikte"
+			],
+			"Button colour": [
+				"Knopkleur"
+			],
+			"Button text colour": [
+				"Tekstkleur van de knop"
+			],
+			"Card background": [
+				"Kaartachtergrond"
+			],
+			"Category list": [
+				"Categorielijst"
+			],
+			"Category products": [
+				"Categorieproducten"
+			],
+			"Chips": [
+				"Labels"
+			],
+			"Columns on a computer": [
+				"Kolommen op een computer"
+			],
+			"Columns on a phone": [
+				"Kolommen op een telefoon"
+			],
+			"Columns on a tablet": [
+				"Kolommen op een tablet"
+			],
+			"Dashed": [
+				"Gestreept"
+			],
+			"Deal of the day": [
+				"Aanbieding van de dag"
+			],
+			"Description": [
+				"Beschrijving"
+			],
+			"Design": [
+				"Ontwerp"
+			],
+			"Dish search": [
+				"Gerechten zoeken"
+			],
+			"Dish slider": [
+				"Gerechtenslider"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Gerechten die opzij schuiven, met pijlen."
+			],
+			"Dotted": [
+				"Gestippeld"
+			],
+			"End": [
+				"Einde"
+			],
+			"Featured dishes": [
+				"Uitgelichte gerechten"
+			],
+			"Floating cart": [
+				"Zwevend winkelmandje"
+			],
+			"Heading": [
+				"Kop"
+			],
+			"Hide": [
+				"Verbergen"
+			],
+			"How many dishes": [
+				"Hoeveel gerechten"
+			],
+			"Left (right on right-to-left sites)": [
+				"Links (rechts op sites van rechts naar links)"
+			],
+			"Look": [
+				"Uiterlijk"
+			],
+			"None": [
+				"Geen"
+			],
+			"Normal": [
+				"Normaal"
+			],
+			"On click": [
+				"Bij een klik"
+			],
+			"Open now badge": [
+				"Badge 'Nu open'"
+			],
+			"Open or closed, always up to date.": [
+				"Open of gesloten, altijd actueel."
+			],
+			"Open the bitevio ordering page": [
+				"De bestelpagina van bitevio openen"
+			],
+			"Open the order popup with this dish": [
+				"Het bestelvenster met dit gerecht openen"
+			],
+			"Open this dish in the main menu": [
+				"Dit gerecht in het hoofdmenu openen"
+			],
+			"Order": [
+				"Bestellen"
+			],
+			"Phone and computer font": [
+				"Lettertype van telefoon en computer"
+			],
+			"Photo": [
+				"Foto"
+			],
+			"Photo shape": [
+				"Fotovorm"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Kies een of meer categorieën, of 'Populair', en toon hun gerechten."
+			],
+			"Popular": [
+				"Populair"
+			],
+			"Price": [
+				"Prijs"
+			],
+			"Price colour": [
+				"Prijskleur"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Alleen echte beoordelingen, getoond als gasten akkoord gingen en vanaf 5 beoordelingen."
+			],
+			"Reviews": [
+				"Beoordelingen"
+			],
+			"Right (left on right-to-left sites)": [
+				"Rechts (links op sites van rechts naar links)"
+			],
+			"Round": [
+				"Rond"
+			],
+			"Search the menu": [
+				"Menu doorzoeken"
+			],
+			"Serif": [
+				"Schreef"
+			],
+			"Shadow": [
+				"Schaduw"
+			],
+			"Show": [
+				"Tonen"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Verschijnt als u uw storelinks op de pagina 'Uiterlijk' van deze plugin hebt ingevuld."
+			],
+			"Side": [
+				"Kant"
+			],
+			"Solid": [
+				"Doorgetrokken"
+			],
+			"Space between cards": [
+				"Ruimte tussen kaarten"
+			],
+			"Square": [
+				"Vierkant"
+			],
+			"Start": [
+				"Begin"
+			],
+			"Text in the search box": [
+				"Tekst in het zoekvak"
+			],
+			"Text size": [
+				"Tekstgrootte"
+			],
+			"Text weight": [
+				"Tekstdikte"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"De gerechten met het label 'Populair' of 'Uitgelicht'."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"De gerechten die u in bitevio als 'Uitgelicht' hebt gemarkeerd."
+			],
+			"The guest's basket, following them down the page.": [
+				"Het mandje van de gast, dat meeschuift over de pagina."
+			],
+			"Theme default": [
+				"Standaard van het thema"
+			],
+			"Tiles": [
+				"Tegels"
+			],
+			"While the basket is empty": [
+				"Zolang het mandje leeg is"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Uw aanbieding van de dag met aftelling. Verborgen als er geen aanbieding loopt."
+			]
+		}
+	}
+}

@@ -1,0 +1,470 @@
+{
+	"translation-revision-date": "2026-11-28 12:00+0000",
+	"generator": "bitevio",
+	"domain": "messages",
+	"locale_data": {
+		"messages": {
+			"": {
+				"domain": "messages",
+				"lang": "lt_LT",
+				"plural-forms": "nplurals=3; plural=(n % 10 == 1 && (n % 100 < 11 || n % 100 > 19)) ? 0 : ((n % 10 >= 2 && n % 10 <= 9 && (n % 100 < 11 || n % 100 > 19)) ? 1 : 2);"
+			},
+			"Add to order": [
+				"Įdėti į užsakymą"
+			],
+			"Alignment": [
+				"Lygiuotė"
+			],
+			"Allergens and nutrition": [
+				"Alergenai ir maistingumas"
+			],
+			"As set in bitevio Ordering": [
+				"Pagal bitevio Ordering nustatymus"
+			],
+			"As set in bitevio Ordering > Menu display": [
+				"Pagal bitevio Ordering nustatymus > Meniu rodymas"
+			],
+			"Automatic (on for your menu page)": [
+				"Automatiškai (įjungta meniu puslapiui)"
+			],
+			"Banner": [
+				"Reklamjuostė"
+			],
+			"Black": [
+				"Juoda"
+			],
+			"Book a table": [
+				"Rezervuoti staliuką"
+			],
+			"Button": [
+				"Mygtukas"
+			],
+			"Button text": [
+				"Mygtuko tekstas"
+			],
+			"Categories": [
+				"Kategorijos"
+			],
+			"Category layout": [
+				"Kategorijų išdėstymas"
+			],
+			"Centre": [
+				"Centre"
+			],
+			"Charcoal": [
+				"Anglies pilka"
+			],
+			"Choose a dish": [
+				"Pasirinkite patiekalą"
+			],
+			"Choose your restaurant": [
+				"Pasirinkite restoraną"
+			],
+			"Colour": [
+				"Spalva"
+			],
+			"Columns on wide screens": [
+				"Stulpeliai plačiuose ekranuose"
+			],
+			"Connect your restaurant first: bitevio Ordering in the admin menu.": [
+				"Pirmiausia prijunkite restoraną: bitevio Ordering administravimo meniu."
+			],
+			"Dark brown": [
+				"Tamsiai ruda"
+			],
+			"Dark grey": [
+				"Tamsiai pilka"
+			],
+			"Dish": [
+				"Patiekalas"
+			],
+			"Dishes": [
+				"Patiekalai"
+			],
+			"Edge to edge across the whole screen. In Elementor, use a full-width section.": [
+				"Nuo krašto iki krašto per visą ekraną. Elementor naudokite viso pločio sekciją."
+			],
+			"Font": [
+				"Šriftas"
+			],
+			"Forest green": [
+				"Miško žalia"
+			],
+			"Full width": [
+				"Visas plotis"
+			],
+			"Gift cards": [
+				"Dovanų kuponai"
+			],
+			"Grid": [
+				"Tinklelis"
+			],
+			"Guest links": [
+				"Nuorodos svečiams"
+			],
+			"Large": [
+				"Didelės"
+			],
+			"Layout": [
+				"Išdėstymas"
+			],
+			"Left": [
+				"Kairėje"
+			],
+			"List": [
+				"Sąrašas"
+			],
+			"Medium": [
+				"Vidutinės"
+			],
+			"Most popular dishes (photo cards)": [
+				"Populiariausi patiekalai (kortelės su nuotraukomis)"
+			],
+			"No photos": [
+				"Be nuotraukų"
+			],
+			"None ticked = all categories.": [
+				"Nieko nepažymėta = visos kategorijos."
+			],
+			"None ticked = every dish in the chosen categories.": [
+				"Nieko nepažymėta = visi pasirinktų kategorijų patiekalai."
+			],
+			"Ocean blue": [
+				"Vandenyno mėlyna"
+			],
+			"Off": [
+				"Išjungta"
+			],
+			"Offer banner": [
+				"Pasiūlymo reklamjuostė"
+			],
+			"On": [
+				"Įjungta"
+			],
+			"One long list (old)": [
+				"Vienas ilgas sąrašas (sena)"
+			],
+			"Only the open/closed badge": [
+				"Tik ženklelis atidaryta/uždaryta"
+			],
+			"Opening hours": [
+				"Darbo laikas"
+			],
+			"Opens at": [
+				"Atsidaro prie"
+			],
+			"Order now": [
+				"Užsisakyti dabar"
+			],
+			"Order online": [
+				"Užsisakyti internetu"
+			],
+			"Photo above the text": [
+				"Nuotrauka virš teksto"
+			],
+			"Photo beside the text": [
+				"Nuotrauka šalia teksto"
+			],
+			"Photo size": [
+				"Nuotraukų dydis"
+			],
+			"Plum": [
+				"Slyvų"
+			],
+			"Right": [
+				"Dešinėje"
+			],
+			"Roundness of corners": [
+				"Kampų apvalumas"
+			],
+			"Show category names": [
+				"Rodyti kategorijų pavadinimus"
+			],
+			"Show descriptions": [
+				"Rodyti aprašymus"
+			],
+			"Show photos": [
+				"Rodyti nuotraukas"
+			],
+			"Show the order button": [
+				"Rodyti užsakymo mygtuką"
+			],
+			"Show the title": [
+				"Rodyti pavadinimą"
+			],
+			"Shows an offer that is on right now (made in your bitevio dashboard under Offers). With no offer on, visitors see nothing.": [
+				"Rodo šiuo metu įjungtą pasiūlymą (sukurtą bitevio skydelyje, skiltyje Pasiūlymai). Jei neįjungtas joks pasiūlymas, lankytojai nieko nemato."
+			],
+			"Shows the dishes chosen in bitevio > Menu on your site, or the ones marked Popular.": [
+				"Rodo patiekalus, pasirinktus bitevio > Meniu jūsų svetainėje, arba pažymėtus kaip Populiaru."
+			],
+			"Shows your stamp card when it is switched on in your bitevio dashboard. Guest star ratings are never shown here: guests were told only you see them.": [
+				"Rodo jūsų lojalumo kortelę, kai ji įjungta bitevio skydelyje. Svečių įvertinimai žvaigždutėmis čia niekada nerodomi: svečiams pasakyta, kad juos matote tik jūs."
+			],
+			"Small": [
+				"Mažos"
+			],
+			"Stamp card": [
+				"Lojalumo kortelė"
+			],
+			"Style": [
+				"Stilius"
+			],
+			"Tabs: the dishes change in place (new)": [
+				"Skirtukai: patiekalai keičiasi vietoje (nauja)"
+			],
+			"Teal": [
+				"Žalsvai mėlyna"
+			],
+			"Text": [
+				"Tekstas"
+			],
+			"Text colour": [
+				"Teksto spalva"
+			],
+			"The first one that is on": [
+				"Pirmasis įjungtas"
+			],
+			"The second one": [
+				"Antrasis"
+			],
+			"The theme's font": [
+				"Temos šriftas"
+			],
+			"The third one": [
+				"Trečiasis"
+			],
+			"Tomato red": [
+				"Pomidorų raudona"
+			],
+			"Which offer": [
+				"Kuris pasiūlymas"
+			],
+			"Whole menu": [
+				"Visas meniu"
+			],
+			"bitevio font (Poppins)": [
+				"bitevio šriftas (Poppins)"
+			],
+			"A click filters the Category products on the same page, or opens the menu at that category.": [
+				"Paspaudimas filtruoja Kategorijos produktus tame pačiame puslapyje arba atidaro meniu ties ta kategorija."
+			],
+			"A search box for your menu.": [
+				"Paieškos laukas jūsų meniu."
+			],
+			"Allergens": [
+				"Alergenai"
+			],
+			"App download buttons": [
+				"Programėlės atsisiuntimo mygtukai"
+			],
+			"Bold": [
+				"Paryškintas"
+			],
+			"Border colour": [
+				"Rėmelio spalva"
+			],
+			"Border style": [
+				"Rėmelio stilius"
+			],
+			"Border width": [
+				"Rėmelio storis"
+			],
+			"Button colour": [
+				"Mygtuko spalva"
+			],
+			"Button text colour": [
+				"Mygtuko teksto spalva"
+			],
+			"Card background": [
+				"Kortelės fonas"
+			],
+			"Category list": [
+				"Kategorijų sąrašas"
+			],
+			"Category products": [
+				"Kategorijos produktai"
+			],
+			"Chips": [
+				"Žymos"
+			],
+			"Columns on a computer": [
+				"Stulpeliai kompiuteryje"
+			],
+			"Columns on a phone": [
+				"Stulpeliai telefone"
+			],
+			"Columns on a tablet": [
+				"Stulpeliai planšetėje"
+			],
+			"Dashed": [
+				"Brūkšninis"
+			],
+			"Deal of the day": [
+				"Dienos pasiūlymas"
+			],
+			"Description": [
+				"Aprašymas"
+			],
+			"Design": [
+				"Dizainas"
+			],
+			"Dish search": [
+				"Patiekalų paieška"
+			],
+			"Dish slider": [
+				"Patiekalų slankiklis"
+			],
+			"Dishes that slide sideways, with arrows.": [
+				"Patiekalai, slenkantys į šoną, su rodyklėmis."
+			],
+			"Dotted": [
+				"Taškinis"
+			],
+			"End": [
+				"Pabaiga"
+			],
+			"Featured dishes": [
+				"Išskirti patiekalai"
+			],
+			"Floating cart": [
+				"Plaukiojantis krepšelis"
+			],
+			"Heading": [
+				"Antraštė"
+			],
+			"Hide": [
+				"Slėpti"
+			],
+			"How many dishes": [
+				"Kiek patiekalų"
+			],
+			"Left (right on right-to-left sites)": [
+				"Kairė (dešinė svetainėse iš dešinės į kairę)"
+			],
+			"Look": [
+				"Išvaizda"
+			],
+			"None": [
+				"Nė vieno"
+			],
+			"Normal": [
+				"Įprastas"
+			],
+			"On click": [
+				"Paspaudus"
+			],
+			"Open now badge": [
+				"Ženklelis „Dabar atidaryta“"
+			],
+			"Open or closed, always up to date.": [
+				"Atidaryta ar uždaryta, visada atnaujinta."
+			],
+			"Open the bitevio ordering page": [
+				"Atidaryti bitevio užsakymų puslapį"
+			],
+			"Open the order popup with this dish": [
+				"Atidaryti užsakymo langą su šiuo patiekalu"
+			],
+			"Open this dish in the main menu": [
+				"Atidaryti šį patiekalą pagrindiniame meniu"
+			],
+			"Order": [
+				"Užsakyti"
+			],
+			"Phone and computer font": [
+				"Telefono ir kompiuterio šriftas"
+			],
+			"Photo": [
+				"Nuotrauka"
+			],
+			"Photo shape": [
+				"Nuotraukos forma"
+			],
+			"Pick one or more categories, or Popular, and show their dishes.": [
+				"Pasirinkite vieną ar kelias kategorijas arba „Populiarūs“ ir parodykite jų patiekalus."
+			],
+			"Popular": [
+				"Populiarūs"
+			],
+			"Price": [
+				"Kaina"
+			],
+			"Price colour": [
+				"Kainos spalva"
+			],
+			"Real ratings only, shown when guests agreed and from 5 ratings on.": [
+				"Tik tikri įvertinimai, rodomi svečiams sutikus ir nuo 5 įvertinimų."
+			],
+			"Reviews": [
+				"Atsiliepimai"
+			],
+			"Right (left on right-to-left sites)": [
+				"Dešinė (kairė svetainėse iš dešinės į kairę)"
+			],
+			"Round": [
+				"Apvali"
+			],
+			"Search the menu": [
+				"Ieškoti meniu"
+			],
+			"Serif": [
+				"Su užraitais"
+			],
+			"Shadow": [
+				"Šešėlis"
+			],
+			"Show": [
+				"Rodyti"
+			],
+			"Shown when you typed your store links on the Look page of this plugin.": [
+				"Rodoma, kai įrašote parduotuvių nuorodas šio įskiepio puslapyje „Išvaizda“."
+			],
+			"Side": [
+				"Pusė"
+			],
+			"Solid": [
+				"Ištisinis"
+			],
+			"Space between cards": [
+				"Tarpas tarp kortelių"
+			],
+			"Square": [
+				"Kvadratinė"
+			],
+			"Start": [
+				"Pradžia"
+			],
+			"Text in the search box": [
+				"Tekstas paieškos lauke"
+			],
+			"Text size": [
+				"Teksto dydis"
+			],
+			"Text weight": [
+				"Teksto storis"
+			],
+			"The dishes labelled Popular or Featured.": [
+				"Patiekalai, pažymėti „Populiarus“ arba „Išskirtas“."
+			],
+			"The dishes you marked as Featured in bitevio.": [
+				"Patiekalai, kuriuos bitevio pažymėjote kaip „Išskirtus“."
+			],
+			"The guest's basket, following them down the page.": [
+				"Svečio krepšelis, sekantis jį puslapiu žemyn."
+			],
+			"Theme default": [
+				"Temos numatytasis"
+			],
+			"Tiles": [
+				"Plytelės"
+			],
+			"While the basket is empty": [
+				"Kol krepšelis tuščias"
+			],
+			"Your deal of the day with a countdown. Hidden when no deal runs.": [
+				"Jūsų dienos pasiūlymas su atgaliniu skaičiavimu. Paslėptas, kai pasiūlymo nėra."
+			]
+		}
+	}
+}
